@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 from pathlib import Path
-from shutil import copyfile
 
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER, TA_LEFT
@@ -23,7 +22,6 @@ from reportlab.pdfbase.ttfonts import TTFont
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "output" / "pdf" / "viking-agm-technical-capability.pdf"
 PUBLIC = ROOT / "public" / "downloads" / "viking-agm-technical-capability.pdf"
 FONT_PATH = Path("/System/Library/Fonts/Supplemental/Arial Unicode.ttf")
 
@@ -266,11 +264,10 @@ def bullet_cards(styles, entries, columns=2):
 def build_pdf():
     register_fonts()
     styles = build_styles()
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     PUBLIC.parent.mkdir(parents=True, exist_ok=True)
 
     doc = BaseDocTemplate(
-        str(OUTPUT),
+        str(PUBLIC),
         pagesize=A4,
         leftMargin=18 * mm,
         rightMargin=18 * mm,
@@ -598,8 +595,6 @@ def build_pdf():
     )
 
     doc.build(story)
-    copyfile(OUTPUT, PUBLIC)
-    print(f"Wrote {OUTPUT}")
     print(f"Wrote {PUBLIC}")
 
 

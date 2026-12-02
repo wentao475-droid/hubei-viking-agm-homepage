@@ -138,4 +138,5 @@ jobs:
 
             wait_for_status http://127.0.0.1:3001/health 200
             wait_for_status http://127.0.0.1:3001/admin 200
+            wait_for_status http://127.0.0.1:3001/api/mcp/crm-read 401
             curl --fail --silent --show-error http://127.0.0.1:3001/health'

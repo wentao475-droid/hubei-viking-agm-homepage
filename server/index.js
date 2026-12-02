@@ -20,6 +20,7 @@ import {
 import { applyLeadGradeMigration } from "./lead-grade-migration.js";
 import { migrateCrm } from "./crm-store.js";
 import { crmRoutes } from "./crm-routes.js";
+import { crmReadMcpRouter } from "./crm-mcp-http.js";
 import { migrateGradeDefinitions } from "./lead-grades.js";
 
 dotenv.config();
@@ -253,6 +254,7 @@ const mailer = smtpConfigured
 
 app.disable("x-powered-by");
 app.set("trust proxy", "loopback");
+app.use("/api/mcp/crm-read", crmReadMcpRouter(db, allowedOrigins));
 app.use("/admin/api", express.json({ limit: "96kb" }));
 app.use(express.urlencoded({ extended: false, limit: "32kb" }));
 app.use(express.json({ limit: "32kb" }));

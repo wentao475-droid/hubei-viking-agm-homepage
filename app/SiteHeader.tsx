@@ -197,8 +197,6 @@ export function SiteHeader({
   const [menuOpen, setMenuOpen] = useState(false);
   const t = headerCopy[lang];
   const homeHref = asset(homePath);
-  const hasResources = true;
-  const hasApplications = true;
 
   const navItemsBeforeProducts = [[t.company, `${homeHref}#company`]] as const;
   const navItemsAfterResources = [[t.contact, "#contact"]] as const;
@@ -242,12 +240,8 @@ export function SiteHeader({
           ))}
           <ProductNavDropdown lang={lang} label={t.products} />
           <QualityNavDropdown lang={lang} label={t.quality} />
-          {hasResources && (
-            <ResourcesNavDropdown lang={lang} label={t.resources} />
-          )}
-          {hasApplications && (
-            <ApplicationsNavDropdown lang={lang} label={t.applications} />
-          )}
+          <ResourcesNavDropdown lang={lang} label={t.resources} />
+          <ApplicationsNavDropdown lang={lang} label={t.applications} />
           {navItemsAfterResources.map(([label, href]) => (
             <a
               key={href}
@@ -310,20 +304,16 @@ export function SiteHeader({
               label={t.quality}
               onNavigate={() => setMenuOpen(false)}
             />
-            {hasResources && (
-              <ResourcesNavMobileGroup
-                lang={lang}
-                label={t.resources}
-                onNavigate={() => setMenuOpen(false)}
-              />
-            )}
-            {hasApplications && (
-              <ApplicationsNavMobileGroup
-                lang={lang}
-                label={t.applications}
-                onNavigate={() => setMenuOpen(false)}
-              />
-            )}
+            <ResourcesNavMobileGroup
+              lang={lang}
+              label={t.resources}
+              onNavigate={() => setMenuOpen(false)}
+            />
+            <ApplicationsNavMobileGroup
+              lang={lang}
+              label={t.applications}
+              onNavigate={() => setMenuOpen(false)}
+            />
             {navItemsAfterResources.map(([label, href]) => (
               <a
                 key={href}

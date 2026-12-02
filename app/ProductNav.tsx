@@ -215,10 +215,6 @@ function asset(path: string) {
   return `${basePath}${path}`;
 }
 
-export function productPagePath(lang: SiteLocale) {
-  return asset(productNavItems[lang][0].href);
-}
-
 export function ProductNavDropdown({
   lang,
   label

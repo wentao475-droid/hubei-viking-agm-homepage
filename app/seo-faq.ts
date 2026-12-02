@@ -1,14 +1,3 @@
-export type FaqLang =
-  | "en"
-  | "zh"
-  | "vi"
-  | "ko"
-  | "ja"
-  | "es"
-  | "pt"
-  | "ru"
-  | "ar";
-
 export const productFaqCopy = {
   en: {
     faqEyebrow: "FAQ",

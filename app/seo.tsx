@@ -3654,7 +3654,6 @@ export function buildAgmSeparatorVrlaApplicationMetadata(
   );
 
   return buildApplicationDetailMetadata(
-    lang,
     current,
     "/applications/agm-separator-for-vrla-battery/",
     "/zh/applications/agm-separator-for-vrla-battery/",
@@ -3669,7 +3668,6 @@ export function buildAgmSeparatorVrlaApplicationMetadata(
 }
 
 function buildApplicationDetailMetadata(
-  lang: SiteLocale,
   current: ApplicationDetailSeo,
   enPath: string,
   zhPath: string,
@@ -3710,7 +3708,6 @@ export function buildAgmSeparatorUpsApplicationMetadata(
   lang: ApplicationLocale
 ): Metadata {
   return buildApplicationDetailMetadata(
-    lang,
     seoContent(
       "agmSeparatorUpsApplication",
       lang,
@@ -3732,7 +3729,6 @@ export function buildAgmSeparatorMotorcycleApplicationMetadata(
   lang: ApplicationLocale
 ): Metadata {
   return buildApplicationDetailMetadata(
-    lang,
     seoContent(
       "agmSeparatorMotorcycleApplication",
       lang,
@@ -3754,7 +3750,6 @@ export function buildAgmSeparatorEnergyStorageApplicationMetadata(
   lang: ApplicationLocale
 ): Metadata {
   return buildApplicationDetailMetadata(
-    lang,
     seoContent(
       "agmSeparatorEnergyStorageApplication",
       lang,

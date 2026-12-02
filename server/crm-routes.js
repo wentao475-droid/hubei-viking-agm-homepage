@@ -13,7 +13,7 @@ export function crmRoutes(db, getSession) {
   const cleanup = setInterval(() => imports.cleanup(), 60000); cleanup.unref();
   const actor = (req) => getSession(req).username;
   const route = (fn) => (req, res, next) => Promise.resolve().then(() => fn(req, res)).catch(next);
-  const write = (req, res, next) => {
+  const write = (req, _res, next) => {
     try {
       const origin = req.get("origin") || (req.get("referer") ? new URL(req.get("referer")).origin : "");
       const proto = req.get("x-forwarded-proto") || req.protocol;

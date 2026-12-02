@@ -1,4 +1,4 @@
-import type { Lang } from "./VikingHome";
+import type { Lang } from "./locales";
 import type { SiteLocale } from "./locales";
 import {
   articleDefinitions,

@@ -28,6 +28,62 @@
 - 草稿 30 分钟失效；主动取消或关闭导入窗口会取消草稿，过期草稿每分钟清理。上传原文件不保存，临时解析行保存在受保护的数据库中；完成后删除暂存行，只保留文件名、时间、操作者和结果摘要。
 - 完成后自动筛选到该批线索，可通过“导入批次”切回全部。人工导入均不发送邮件或飞书通知。
 
+### 使用 MCP 导入线索
+
+在 Agent 的机器上安装服务依赖（`npm ci --prefix server`），然后把 `server/crm-mcp.js` 注册为本地 stdio MCP。以支持 TOML 配置的客户端为例：
+
+```toml
+[mcp_servers.viking_crm_import]
+command = "node"
+args = ["--env-file=/你的私有目录/viking-crm-mcp.env", "/仓库绝对路径/server/crm-mcp.js"]
+```
+
+使用 Node.js 20.19 或以上。私有配置文件应保存在仓库外，仅当前用户可读（`chmod 600`）。设置 `VIKING_CRM_URL` 为目标 CRM 的 HTTPS 根地址（本地测试可使用 `http://127.0.0.1:3001`），将后台账号和密码配置为 `VIKING_CRM_USERNAME`、`VIKING_CRM_PASSWORD`。MCP 会用它们登录现有后台，导入批次仍归该账号。使用已有后台接口，无需在官网增加公开的 MCP 地址。
+
+1. 调用 `crm_import_fields` 获取字段代码、等级及渠道标准。
+2. Agent 从获准使用的表格或资料中提取线索，补齐有依据的信息。调用 `crm_import_preview` 提交结构化行，每批最多 100 条。电话号码等标识符以字符串传入。渠道相同的一批可设置 `default_channel`；空值统一按实际来源填写。
+3. 处理返回的逐行错误。需要补填时取消草稿，再提交修正的预览。确认时把同一预览的 `batch_id`、`token` 和所选有效行传给 `crm_import_confirm`。工具复用现有查重、事务和批次记录，同一批次重试不会重复导入。如预览后数据变化，取消旧草稿并重新预览。
+4. 在 CRM 的导入批次中核对结果。此入口可新增导入记录，已有记录的资料维护仍在后台线索详情中进行。
+
+### 使用只读 MCP 查询所有线索
+
+复用上面的私有配置文件，单独注册查询入口：
+
+```toml
+[mcp_servers.viking_crm_read]
+command = "node"
+args = ["--env-file=/你的私有目录/viking-crm-mcp.env", "/仓库绝对路径/server/crm-mcp.js", "--read-only"]
+```
+
+- `crm_leads_list` 默认包含 A–E 全等级，每页 20 条。可按关键词、渠道代码、等级筛选。列表给出线索概要及筛选条件下的统计。
+- `crm_lead_get` 按 ID 读取联系方式、需求和跟进记录。跟进记录每页 10 条。
+- 该入口仅注册查询工具，并限制 CRM API 请求为线索列表及详情的 GET。后台登录沿用原有账号；只读范围由此入口自身限制。
+
+### 给团队开放远程只读 MCP
+
+询盘 API 发布后，使用 `https://www.vikingagm.com/api/mcp/crm-read`（Streamable HTTP）。每个访问者使用个人 Bearer 令牌，可查询 A–E 全等级、线索详情和跟进；此端点只注册两个查询工具。现有本地导入 MCP 与后台登录照常使用。初始没有有效令牌，匿名查询返回 401。
+
+在部署服务器上操作。每位访问者分别执行一次签发：
+
+```bash
+cd /opt/viking-agm-inquiry
+sudo -u vikingagm /usr/bin/node --env-file=.env manage-crm-mcp-token.js issue "人员或用途标签"
+sudo -u vikingagm /usr/bin/node --env-file=.env manage-crm-mcp-token.js list
+sudo -u vikingagm /usr/bin/node --env-file=.env manage-crm-mcp-token.js revoke "替换为令牌ID"
+```
+
+签发命令只在当次输出 `token`，将它私下交给对应人员；用 `id` 撤销。数据库只保存令牌哈希和管理信息。撤销后下一次请求就会被拒绝，其他人的令牌仍可用。如果从旧备份恢复数据库，重新对照人员清单撤销备份中还有效的旧令牌。
+
+使用者可将下方配置填入自己电脑的 Codex 用户配置 `~/.codex/config.toml`。替换为自己的令牌，保存后重启 Codex。令牌保存在本机私有配置里，不要提交到项目。
+
+```toml
+[mcp_servers.viking_crm_remote]
+url = "https://www.vikingagm.com/api/mcp/crm-read"
+http_headers = { Authorization = "Bearer <个人令牌>" }
+```
+
+测试时先查询线索总数。线上放行前可用 `curl -sS -o /dev/null -w '%{http_code}\n' https://www.vikingagm.com/api/mcp/crm-read` 验证匿名请求返回 401。发布工作流会安装 Nginx 路由并在重启后检查后端匿名请求返回 401。
+
 ## 发布与运维
 
 ### 订单、最终合同与发货

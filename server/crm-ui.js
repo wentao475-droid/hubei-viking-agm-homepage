@@ -273,7 +273,7 @@ function crmClient(preparationFields, invoiceFields) {
         };
       });
       $("edit-order-detail").onclick = () => editOrder(lead.id, order);
-      $("order-contract").onclick = () => uploadContract(lead.id, order);
+      $("order-contract").onclick = () => uploadContract(order);
       $("reload-order-detail").onclick = () => loadOrderDetail(id);
       if (editing) { history.replaceState(null, "", `/admin/orders/${id}`); editOrder(lead.id, order); }
     } catch (error) { $("orders-content").textContent = error.message; notice(error.message, true); }
@@ -464,7 +464,7 @@ function crmClient(preparationFields, invoiceFields) {
       }
     };
   }
-  function uploadContract(inquiryId, order) {
+  function uploadContract(order) {
     $("workspace-content").innerHTML = `<h2 id="workspace-title">${order.contract_filename ? "替换" : "上传"}最终合同 · ${esc(order.order_number)}</h2><p class="muted">每单保留一份最终确认文件；PDF、JPG、PNG 可在线预览，Word 文件可下载查看。最大 10 MiB。</p><form id="contract-form" class="crm-form"><label class="wide"><span>最终合同文件</span><input name="file" type="file" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx" required></label>${order.contract_filename ? `<label class="wide"><span>当前：${esc(order.contract_filename)}。替换后旧文件不再保留，但操作记录保留。</span><input type="checkbox" name="replace" value="true" required aria-label="确认替换旧合同"></label>` : ""}<div id="contract-error" class="error-text wide" role="alert"></div><button class="primary-button" type="submit">保存最终合同</button></form>`;
     showWorkspace();
     $("contract-form").onsubmit = async (event) => {
