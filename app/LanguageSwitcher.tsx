@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useEffect, useId, useRef, useState } from "react";
 import {
   languagePathsFor,
   type SiteLocale
@@ -69,43 +68,13 @@ export function LanguageSwitcher({
 }) {
   const pathname = usePathname() || "/";
   const paths = languagePathsFor(pathname, lang, alternatePath);
-  const [open, setOpen] = useState(false);
-  const containerRef = useRef<HTMLDivElement>(null);
-  const menuId = useId();
   const current = localeCopy[lang];
 
-  useEffect(() => {
-    function closeOnOutsideClick(event: MouseEvent) {
-      if (
-        containerRef.current &&
-        !containerRef.current.contains(event.target as Node)
-      ) {
-        setOpen(false);
-      }
-    }
-
-    document.addEventListener("mousedown", closeOnOutsideClick);
-    return () => document.removeEventListener("mousedown", closeOnOutsideClick);
-  }, []);
-
   return (
-    <div
-      ref={containerRef}
-      className="relative"
-      onKeyDown={(event) => {
-        if (event.key === "Escape") {
-          setOpen(false);
-        }
-      }}
-    >
-      <button
-        type="button"
+    <details suppressHydrationWarning name={compact ? "mobile-site-nav" : "desktop-site-nav"} className="group relative">
+      <summary
         aria-label={current.aria}
-        aria-haspopup="menu"
-        aria-expanded={open}
-        aria-controls={menuId}
-        onClick={() => setOpen((value) => !value)}
-        className={`inline-flex h-10 items-center justify-center gap-2 whitespace-nowrap rounded-md border border-line bg-white px-3 text-sm font-semibold text-graphite transition hover:border-signal hover:text-signal focus:outline-none focus:ring-2 focus:ring-signal focus:ring-offset-2 ${
+        className={`inline-flex h-10 cursor-pointer list-none items-center justify-center gap-2 whitespace-nowrap rounded-md border border-line bg-white px-3 text-sm font-semibold text-graphite transition hover:border-signal hover:text-signal focus:outline-none focus:ring-2 focus:ring-signal focus:ring-offset-2 ${
           compact ? "min-w-[4.75rem]" : "min-w-[5.25rem]"
         }`}
       >
@@ -114,64 +83,56 @@ export function LanguageSwitcher({
         <svg
           aria-hidden="true"
           viewBox="0 0 20 20"
-          className={`h-3.5 w-3.5 fill-current transition ${
-            open ? "rotate-180" : ""
-          }`}
+          className="h-3.5 w-3.5 fill-current transition group-open:rotate-180"
         >
           <path d="m5.25 7.5 4.75 4.75 4.75-4.75z" />
         </svg>
-      </button>
+      </summary>
 
-      {open && (
-        <div
-          id={menuId}
-          role="menu"
-          className="absolute right-0 top-full z-[70] mt-2 max-h-[min(24rem,calc(100vh-5rem))] w-56 overflow-y-auto rounded-md border border-line bg-white p-1.5 shadow-industrial rtl:left-0 rtl:right-auto"
-        >
-          {(Object.keys(localeCopy) as SiteLocale[]).map((locale) => {
-            const item = localeCopy[locale];
-            const selected = locale === lang;
-
-            return (
-              <a
-                key={locale}
-                role="menuitem"
-                href={`${basePath}${paths[locale]}`}
-                lang={
-                  locale === "zh"
-                    ? "zh-CN"
-                    : locale === "ko"
-                      ? "ko-KR"
-                      : locale === "ja"
-                        ? "ja-JP"
-                        : locale === "pt"
-                          ? "pt-BR"
-                          : locale === "ru"
-                            ? "ru-RU"
-                            : locale === "ar"
-                              ? "ar"
-                            : locale
-                }
-                onClick={() => setOpen(false)}
-                className="flex min-h-11 items-center gap-3 rounded-md px-3 py-2 text-sm font-semibold text-graphite transition hover:bg-frost hover:text-signal focus:bg-frost focus:text-signal focus:outline-none"
-              >
-                <LocaleIcon locale={locale} />
-                <span className="flex-1">{item.name}</span>
-                {selected && (
-                  <svg
-                    aria-hidden="true"
-                    viewBox="0 0 20 20"
-                    className="h-4 w-4 fill-signal"
-                  >
-                    <path d="m7.75 14.5-4.5-4.5 1.5-1.5 3 3 7.5-7.5 1.5 1.5z" />
-                  </svg>
-                )}
-              </a>
-            );
-          })}
-        </div>
-      )}
-    </div>
+      <div
+        className="absolute right-0 top-full z-[70] mt-2 max-h-[min(24rem,calc(100vh-5rem))] w-56 overflow-y-auto rounded-md border border-line bg-white p-1.5 shadow-industrial rtl:left-0 rtl:right-auto"
+      >
+        {(Object.keys(localeCopy) as SiteLocale[]).map((locale) => {
+          const item = localeCopy[locale];
+          const selected = locale === lang;
+          return (
+            <a
+              key={locale}
+              href={`${basePath}${paths[locale]}`}
+              aria-current={selected ? "page" : undefined}
+              lang={
+                locale === "zh"
+                  ? "zh-CN"
+                  : locale === "ko"
+                    ? "ko-KR"
+                    : locale === "ja"
+                      ? "ja-JP"
+                      : locale === "pt"
+                        ? "pt-BR"
+                        : locale === "ru"
+                          ? "ru-RU"
+                          : locale === "ar"
+                            ? "ar"
+                          : locale
+              }
+              className="flex min-h-11 items-center gap-3 rounded-md px-3 py-2 text-sm font-semibold text-graphite transition hover:bg-frost hover:text-signal focus:bg-frost focus:text-signal focus:outline-none"
+            >
+              <LocaleIcon locale={locale} />
+              <span className="flex-1">{item.name}</span>
+              {selected && (
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 20 20"
+                  className="h-4 w-4 fill-signal"
+                >
+                  <path d="m7.75 14.5-4.5-4.5 1.5-1.5 3 3 7.5-7.5 1.5 1.5z" />
+                </svg>
+              )}
+            </a>
+          );
+        })}
+      </div>
+    </details>
   );
 }
 

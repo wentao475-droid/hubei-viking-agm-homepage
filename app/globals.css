@@ -36,6 +36,10 @@ html[dir="rtl"] .rtl-mirror {
   box-sizing: border-box;
 }
 
+header details > summary::-webkit-details-marker {
+  display: none;
+}
+
 ::selection {
   background: rgba(14, 110, 184, 0.18);
 }

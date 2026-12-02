@@ -1,6 +1,3 @@
-"use client";
-
-import { useEffect, useRef, useState } from "react";
 import type { SiteLocale } from "./locales";
 import { secondaryResourceData } from "../content/secondary-resources.mjs";
 import {
@@ -44,8 +41,6 @@ export function ResourcesNavDropdown({
   lang: SiteLocale;
   label: string;
 }) {
-  const [open, setOpen] = useState(false);
-  const containerRef = useRef<HTMLDivElement>(null);
   const t =
     lang === "en" || lang === "zh"
       ? resourcesNavCopy[lang]
@@ -57,63 +52,18 @@ export function ResourcesNavDropdown({
           viewAllDescription: secondaryResourceData[lang].hub.subtitle
         };
 
-  useEffect(() => {
-    if (!open) {
-      return;
-    }
-
-    const closeOnOutsideClick = (event: PointerEvent) => {
-      if (
-        containerRef.current &&
-        !containerRef.current.contains(event.target as Node)
-      ) {
-        setOpen(false);
-      }
-    };
-
-    document.addEventListener("pointerdown", closeOnOutsideClick);
-    return () => document.removeEventListener("pointerdown", closeOnOutsideClick);
-  }, [open]);
-
   return (
-    <div
-      ref={containerRef}
-      className="relative"
-      onMouseEnter={() => setOpen(true)}
-      onMouseLeave={() => setOpen(false)}
-      onFocus={() => setOpen(true)}
-      onKeyDown={(event) => {
-        if (event.key === "Escape") {
-          setOpen(false);
-        }
-      }}
-    >
-      <button
-        type="button"
-        aria-haspopup="true"
-        aria-expanded={open}
-        aria-controls="resources-navigation-panel"
-        onClick={() => setOpen(true)}
-        className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap text-sm font-medium text-graphite transition hover:text-signal focus:text-signal focus:outline-none"
-      >
+    <details suppressHydrationWarning name="desktop-site-nav" className="group relative">
+      <summary className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap text-sm font-medium text-graphite transition hover:text-signal focus:text-signal focus:outline-none cursor-pointer list-none">
         {label}
-        <span
-          aria-hidden="true"
-          className={`text-xs transition ${
-            open ? "rotate-180 text-signal" : "text-steel"
-          }`}
-        >
+        <span aria-hidden="true" className="text-xs text-steel transition group-open:rotate-180 group-open:text-signal">
           ▲
         </span>
-      </button>
+      </summary>
 
       <div
         id="resources-navigation-panel"
-        className={`absolute left-1/2 top-full z-50 w-[min(820px,calc(100vw-2rem))] -translate-x-1/2 pt-4 transition ${
-          open
-            ? "visible translate-y-0 opacity-100"
-            : "invisible -translate-y-1 opacity-0"
-        }`}
+        className="absolute left-1/2 top-full z-50 w-[min(820px,calc(100vw-2rem))] -translate-x-1/2 pt-4"
       >
         <div className="max-h-[calc(100vh-6.5rem)] overflow-y-auto rounded-md border border-line bg-white p-3 shadow-industrial">
           <div className="grid gap-3 lg:grid-cols-[250px_1fr]">
@@ -126,7 +76,6 @@ export function ResourcesNavDropdown({
                   <a
                     key={item.id}
                     href={asset(localizeHref(item.href, lang))}
-                    onClick={() => setOpen(false)}
                     className="group/action block py-3 first:pt-1 last:pb-1 focus:outline-none"
                   >
                     <span className="flex items-center justify-between gap-3 text-sm font-bold leading-6 text-white transition group-hover/action:text-sky-200 group-focus/action:text-sky-200">
@@ -152,7 +101,6 @@ export function ResourcesNavDropdown({
                   <div key={category}>
                     <a
                       href={asset(getResourceCategoryPath(category, lang))}
-                      onClick={() => setOpen(false)}
                       className="text-sm font-bold text-ink transition hover:text-signal focus:text-signal focus:outline-none"
                     >
                       {localizeText(resourceCategoryCopy[category].title, lang)}
@@ -164,7 +112,6 @@ export function ResourcesNavDropdown({
                         <a
                           key={article.id}
                           href={asset(localizeHref(article.href, lang))}
-                          onClick={() => setOpen(false)}
                           className="rounded-md px-2 py-2 text-xs font-semibold leading-5 text-graphite transition hover:bg-frost hover:text-signal focus:bg-frost focus:text-signal focus:outline-none"
                         >
                           {localizeText(article.title, lang)}
@@ -174,7 +121,6 @@ export function ResourcesNavDropdown({
                     {getArticlesByCategory(category, lang).length > 5 && (
                       <a
                         href={asset(getResourceCategoryPath(category, lang))}
-                        onClick={() => setOpen(false)}
                         className="mt-2 inline-flex items-center gap-1 rounded-md px-2 py-1 text-xs font-bold text-signal transition hover:bg-frost focus:bg-frost focus:outline-none"
                       >
                         {t.viewMore}
@@ -187,7 +133,6 @@ export function ResourcesNavDropdown({
 
               <a
                 href={asset(getResourcesPath(lang))}
-                onClick={() => setOpen(false)}
                 className="mt-4 flex items-center justify-between gap-4 border-t border-line px-2 pt-4 focus:outline-none"
               >
                 <span>
@@ -209,18 +154,16 @@ export function ResourcesNavDropdown({
           </div>
         </div>
       </div>
-    </div>
+    </details>
   );
 }
 
 export function ResourcesNavMobileGroup({
   lang,
-  label,
-  onNavigate
+  label
 }: {
   lang: SiteLocale;
   label: string;
-  onNavigate?: () => void;
 }) {
   const t =
     lang === "en" || lang === "zh"
@@ -242,7 +185,6 @@ export function ResourcesNavMobileGroup({
           <a
             key={item.id}
             href={asset(localizeHref(item.href, lang))}
-            onClick={onNavigate}
             className={`flex items-center justify-between gap-3 rounded-md px-3 py-3 text-sm font-semibold transition ${
               index === 0
                 ? "bg-signal text-white"
@@ -264,7 +206,6 @@ export function ResourcesNavMobileGroup({
             <a
               key={category}
               href={asset(getResourceCategoryPath(category, lang))}
-              onClick={onNavigate}
               className="flex items-center justify-between gap-3 rounded-md px-2 py-2.5 text-sm font-semibold text-graphite transition hover:bg-white hover:text-signal"
             >
               {localizeText(resourceCategoryCopy[category].title, lang)}
@@ -276,7 +217,6 @@ export function ResourcesNavMobileGroup({
 
       <a
         href={asset(getResourcesPath(lang))}
-        onClick={onNavigate}
         className="mt-2 flex items-center justify-between gap-3 rounded-md border border-line bg-white px-3 py-3 text-sm font-bold text-signal"
       >
         {t.viewAll}
