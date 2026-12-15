@@ -1,4 +1,5 @@
 import { preparationFields, invoiceFields } from "./crm-orders.js";
+import { centsText, lineCents, wordDefaults, wordFields } from "./crm-contract-word.js";
 import { channels } from "./crm-store.js";
 import { gradeLabels, gradeDescriptions } from "./lead-grades.js";
 
@@ -84,9 +85,9 @@ export const crmStyles = `
   @media(max-width:560px) { .admin-shell { padding:12px; } .panel { padding:12px; } .crm-toolbar,.crm-form,.map-grid { grid-template-columns:1fr; } .crm-toolbar label:first-child { grid-column:auto; } .crm-drawer { margin:0;width:100%;height:100%;max-width:none;border-radius:0; } .crm-dialog { padding:16px; } .stats-grid { gap:8px; } .stat-card { padding:12px; } .crm-actions select { max-width:100%; } }
 `;
 
-export function crmClientScript() { return `(${crmClient.toString()})(${JSON.stringify(preparationFields)}, ${JSON.stringify(invoiceFields)});`; }
+export function crmClientScript() { return `(${crmClient.toString()})(${JSON.stringify(preparationFields)}, ${JSON.stringify(invoiceFields)}, ${JSON.stringify(wordFields)}, ${JSON.stringify(wordDefaults)}, ${lineCents.toString()}, ${centsText.toString()});`; }
 
-function crmClient(preparationFields, invoiceFields) {
+function crmClient(preparationFields, invoiceFields, wordFields, wordDefaults, lineCents, centsText) {
   const $ = (id) => document.getElementById(id);
   const esc = (text) => String(text ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
   let grades;
@@ -151,7 +152,7 @@ function crmClient(preparationFields, invoiceFields) {
   }
   function renderRows() {
     const cell = (main, sub = "") => `<span><span class="cell-main">${esc(main || "—")}</span><span class="cell-sub">${esc(sub)}</span></span>`;
-    $("inquiry-list").innerHTML = rows.length ? '<div class="table-head"><input id="select-all" type="checkbox" aria-label="选择本页"><span>录入时间</span><span>线索</span><span>公司</span><span>需求</span><span>渠道</span><span>跟进</span><span>等级 / 操作</span></div>' + rows.map((row) => `<div class="inquiry-row" tabindex="0" role="button" data-id="${row.id}" aria-label="查看 ${esc(row.name)}"><input class="row-check" type="checkbox" value="${row.id}" aria-label="选择线索 ${row.id}">${cell(format(row.created_at), "#" + row.id)}${cell(row.name, row.contact)}${cell(row.company, row.country)}${cell(row.interested_product || row.application, row.message)}${cell(options.channels[row.source_channel], row.source_detail || row.utm_source || row.referrer)}${cell("下次：" + format(row.next_follow_up_at), row.last_follow_up_at ? "最近：" + format(row.last_follow_up_at) : row.latest_follow_up ? "最近：时间未知" : "暂无沟通记录")}<span><span class="badge grade-${row.lead_grade.toLowerCase()}">${row.lead_grade} · ${grades[row.lead_grade]}</span><button class="secondary-button order-create" data-new-order="${row.id}" aria-label="为 ${esc(row.name)} 准备合同">准备合同</button></span></div>`).join("") : '<p class="muted">没有符合条件的线索。</p>';
+    $("inquiry-list").innerHTML = rows.length ? '<div class="table-head"><input id="select-all" type="checkbox" aria-label="选择本页"><span>录入时间</span><span>线索</span><span>公司</span><span>需求</span><span>渠道</span><span>跟进</span><span>等级 / 操作</span></div>' + rows.map((row) => `<div class="inquiry-row" tabindex="0" role="button" data-id="${row.id}" aria-label="查看 ${esc(row.name)}"><input class="row-check" type="checkbox" value="${row.id}" aria-label="选择线索 ${row.id}">${cell(format(row.created_at), "#" + row.id)}${cell(row.name, row.contact)}${cell(row.company, row.country)}${cell(row.interested_product || row.application, row.message)}${cell(options.channels[row.source_channel], row.source_detail || row.utm_source || row.referrer)}${cell("下次：" + format(row.next_follow_up_at), row.last_follow_up_at ? "最近：" + format(row.last_follow_up_at) : row.latest_follow_up ? "最近：时间未知" : "暂无沟通记录")}<span><span class="badge grade-${row.lead_grade.toLowerCase()}">${row.lead_grade} · ${grades[row.lead_grade]}</span><button class="secondary-button order-create" data-new-order="${row.id}" aria-label="为 ${esc(row.name)} 下单">下单</button></span></div>`).join("") : '<p class="muted">没有符合条件的线索。</p>';
     document.querySelectorAll(".inquiry-row").forEach((el) => {
       el.onclick = (e) => { if (e.target.type !== "checkbox" && !e.target.closest("button")) openDetail(Number(el.dataset.id)); };
       el.onkeydown = (e) => { if ((e.key === "Enter" || e.key === " ") && e.target === el) { e.preventDefault(); openDetail(Number(el.dataset.id)); } };
@@ -179,7 +180,7 @@ function crmClient(preparationFields, invoiceFields) {
       const pair = (label, value) => `<div class="detail-item"><span>${esc(label)}</span><strong>${esc(value || "—")}</strong></div>`;
       const timeline = (activities) => activities.map((a) => `<li><strong>${esc(a.kind === "legacy_note" ? "历史备注 · 时间未知" : a.kind === "communication" ? (a.happened_at ? format(a.happened_at) : "历史沟通 · 时间未知") + " · " + a.method : "操作记录 · " + format(a.happened_at))}</strong><p>${esc(a.content)}</p>${a.next_action ? `<p>下一步：${esc(a.next_action)}</p>` : ""}${a.changes_json ? `<details><summary>查看变更</summary>${changesHtml(a.changes_json, a.grade_schema_version)}</details>` : ""}<small>录入：${esc(format(a.recorded_at))} · ${esc(a.actor)}${a.next_follow_up_at ? " · 下次跟进：" + esc(format(a.next_follow_up_at)) : ""}</small></li>`).join("") || '<li>暂无记录</li>';
       $("detail-content").innerHTML = `<h2 id="detail-title">${esc(row.name)}</h2><span class="badge grade-${row.lead_grade.toLowerCase()}">${row.lead_grade} · ${grades[row.lead_grade]}</span>
-        <div class="crm-actions"><button id="new-order" class="primary-button">为此线索准备合同</button></div>
+        <div class="crm-actions"><button id="new-order" class="primary-button">为此线索下单</button></div>
         <div class="crm-actions detail-tabs" role="tablist" aria-label="线索详情分类"><button id="lead-follow-tab" class="secondary-button" role="tab" aria-controls="lead-follow-panel" aria-selected="true">线索信息与跟进</button><button id="lead-orders-tab" class="secondary-button" role="tab" aria-controls="lead-orders-panel" aria-selected="false" tabindex="-1">关联订单</button></div><div id="lead-follow-panel" role="tabpanel" aria-labelledby="lead-follow-tab">
         <div class="detail-grid">${[["公司", row.company], ["渠道", (options.channels[row.source_channel] || "") + " " + row.source_detail], ["邮箱", row.email], ["电话", row.phone], ["微信", row.wechat], ["WhatsApp", row.whatsapp], ["联系方式", row.contact], ["首次联系", row.first_contact_at ? format(row.first_contact_at) : "未记录"], ["国家", row.country], ["录入", format(row.created_at)]].map(([a,b]) => pair(a,b)).join("")}</div>
         <div class="message-box"><span>${row.record_origin === "website" ? "官网原始留言" : "需求内容"}</span><p>${esc(row.message || "—")}</p></div>
@@ -230,7 +231,7 @@ function crmClient(preparationFields, invoiceFields) {
     const data = await api(`/inquiries/${id}/orders`);
     if ($("detail-content").dataset.leadId !== String(id)) return;
     $("lead-orders-tab").textContent = `关联订单（${data.orders.length}）`;
-    $("lead-orders").innerHTML = data.orders.length ? '<ol class="timeline">' + data.orders.map((order) => `<li><a href="/admin/orders/${order.id}"><strong>${esc(order.order_number)}</strong></a>${order.contract_number ? `<small>合同编号：${esc(order.contract_number)}</small>` : ""} · ${esc(orderStatuses[order.status])}<p>${esc(order.amount)} ${esc(order.currency)} · 交期：${esc(order.delivery_date || "未安排")}</p><a class="secondary-button" href="/admin/orders/${order.id}">进入订单详情</a></li>`).join("") + '</ol>' : '<p class="muted">此线索暂无订单，可使用“为此线索准备合同”。订单资料在独立订单页面维护。</p>';
+    $("lead-orders").innerHTML = data.orders.length ? '<ol class="timeline">' + data.orders.map((order) => `<li><a href="/admin/orders/${order.id}"><strong>${esc(order.order_number)}</strong></a>${order.contract_number ? `<small>合同编号：${esc(order.contract_number)}</small>` : ""} · ${esc(orderStatuses[order.status])}<p>${esc(order.amount)} ${esc(order.currency)} · 交期：${esc(order.delivery_date || "未安排")}</p><a class="secondary-button" href="/admin/orders/${order.id}">进入订单详情</a></li>`).join("") + '</ol>' : '<p class="muted">此线索暂无订单，可使用“为此线索下单”。订单资料在独立订单页面维护。</p>';
   }
   async function loadOrderList() {
     const request = ++orderSequence;
@@ -245,12 +246,14 @@ function crmClient(preparationFields, invoiceFields) {
         <td data-label="客户"><a href="/admin?lead=${order.inquiry_id}&tab=orders">${esc(order.lead_name)}</a><small>${esc(order.lead_company || "未填公司")}</small></td>
         <td data-label="规格">${order.items.map((item) => `<p>${esc(item.product)}<br>${esc(specification(item))}</p>`).join("")}</td>
         <td data-label="金额">${esc(order.amount)} ${esc(order.currency)}</td><td data-label="进度">${esc(orderStatuses[order.status])}<small>交期：${esc(order.delivery_date || "未安排")}</small></td>
-        <td data-label="操作"><div class="crm-actions"><a class="secondary-button" href="/admin/orders/${order.id}">查看</a><a class="secondary-button" href="/admin/orders/${order.id}?edit=1">编辑</a></div></td></tr>`).join("")}</tbody></table>` : '<p class="muted">暂无符合条件的订单。请在线索列表中选择客户后准备合同。</p>';
+        <td data-label="操作"><div class="crm-actions"><a class="secondary-button" href="/admin/orders/${order.id}">查看</a><a class="secondary-button" href="/admin/orders/${order.id}?edit=1">编辑</a></div></td></tr>`).join("")}</tbody></table>` : '<p class="muted">暂无符合条件的订单。请在线索列表中选择客户后下单。</p>';
     } catch (error) { notice(error.message, true); }
   }
   async function loadOrderDetail(id, editing = false) {
     try {
-      const { order, lead, preparation } = await api(`/orders/${id}`);
+      const { order, lead, preparation, contracts } = await api(`/orders/${id}`);
+      const revisionPath = `/admin/api/orders/${id}/contract-revisions`;
+      const official = order.official_contract_revision;
       $("page-title").textContent = "订单详情";
       $("order-filters").hidden = true; $("orders-pagination").hidden = true;
       $("orders-content").innerHTML = `<div class="order-overview"><div class="crm-actions"><a class="secondary-button" href="/admin/orders">返回全部订单</a><a class="secondary-button" href="/admin?lead=${lead.id}&tab=orders">查看来源线索</a></div>
@@ -262,7 +265,22 @@ function crmClient(preparationFields, invoiceFields) {
         <h3>发货信息</h3><p>发货日期：${esc(order.shipped_date || "未记录")}<br>物流公司：${esc(order.logistics_company || "未记录")}<br>物流单号：${esc(order.tracking_number || "未记录")}</p>
         ${order.notes ? `<h3>订单备注</h3><p class="message-box">${esc(order.notes)}</p>` : ""}
         <div class="crm-actions"><button id="edit-order-detail" class="primary-button">编辑订单 / 发货</button><button id="reload-order-detail" class="secondary-button">重新加载订单</button></div>
-        <h3>最终合同</h3><p>合同编号：${esc(order.contract_number || "未填写")}</p><p>${esc(order.contract_filename || "尚未上传合同")}</p><div class="crm-actions">${order.contract_filename ? `${["application/pdf","image/png","image/jpeg"].includes(order.contract_mime) ? `<a class="secondary-button" href="/admin/api/orders/${order.id}/contract" target="_blank" rel="noopener">预览合同</a>` : '<span class="muted">Word 文件请下载查看</span>'}<a class="secondary-button" href="/admin/api/orders/${order.id}/contract?download=1">下载合同</a>` : ""}<button id="order-contract" class="secondary-button">${order.contract_filename ? "替换最终合同" : "上传最终合同"}</button></div>
+        <h3>Word 合同版本</h3><p>合同编号：${esc(order.contract_number || "未填写")} · ${official ? `正式合同 V${official}` : "尚未指定正式合同"}</p>
+        <p class="muted">下载 Word 修改，再上传新版本。定稿前请核对订单规格、数量和金额。</p>
+        <div class="crm-actions"><button id="new-word-revision" class="secondary-button">上传 Word 版本</button></div>
+        ${contracts.revisions.length ? `<ol class="timeline">${contracts.revisions.map((revision) => `<li>
+          <strong>V${revision.revision} · ${revision.revision === official ? "正式合同" : "历史 / 待定稿"}</strong> · ${esc(revision.filename)}
+          <small>${esc(format(revision.uploaded_at))} · ${esc(revision.actor)}</small>
+          <div class="crm-actions"><a class="secondary-button" href="${revisionPath}/${revision.revision}?download=1">下载 V${revision.revision} Word</a>
+          ${revision.revision === official ? "" : `<button class="secondary-button" data-official-revision="${revision.revision}">设为正式合同</button>`}</div></li>`).join("")}</ol>` : '<p class="muted">暂无 Word 版本。</p>'}
+        <h3>客户回签件</h3>
+        ${official ? `<p class="muted">新文件归档到正式合同 V${official}。多页图片请按页序逐张上传。</p><div class="crm-actions"><button id="new-contract-return" class="secondary-button">上传客户回签件</button></div>` : '<p class="muted">请先指定正式 Word 合同，再上传客户回签件。</p>'}
+        ${contracts.returns.length ? `<ol class="timeline">${contracts.returns.map((file) => {
+          const href = `${revisionPath}/${file.revision}/returns/${file.page}`;
+          return `<li><strong>V${file.revision} · 第 ${file.page} 件</strong> · ${esc(file.filename)}<small>${esc(format(file.uploaded_at))} · ${esc(file.actor)}</small>
+            <div class="crm-actions"><a class="secondary-button" href="${href}" target="_blank" rel="noopener">预览回签件</a><a class="secondary-button" href="${href}?download=1">下载回签件</a></div></li>`;
+        }).join("")}</ol>` : '<p class="muted">暂无回签件。</p>'}
+        ${order.contract_filename || !contracts.revisions.length ? `<h3>旧版合同归档</h3><p>${esc(order.contract_filename || "尚未上传合同")}</p><div class="crm-actions">${order.contract_filename ? `${["application/pdf","image/png","image/jpeg"].includes(order.contract_mime) ? `<a class="secondary-button" href="/admin/api/orders/${order.id}/contract" target="_blank" rel="noopener">预览合同</a>` : '<span class="muted">Word 文件请下载查看</span>'}<a class="secondary-button" href="/admin/api/orders/${order.id}/contract?download=1">下载合同</a>` : ""}<button id="order-contract" class="secondary-button">${order.contract_filename ? "替换最终合同" : "上传最终合同"}</button></div>` : ""}
         <small class="muted">录入：${esc(format(order.created_at))} · 更新：${esc(format(order.updated_at))}</small></div>`;
       $("orders-content").querySelectorAll("[data-reveal-account]").forEach((button) => {
         const key = button.dataset.revealAccount, span = $("orders-content").querySelector(`[data-masked-account="${key}"]`);
@@ -273,7 +291,20 @@ function crmClient(preparationFields, invoiceFields) {
         };
       });
       $("edit-order-detail").onclick = () => editOrder(lead.id, order);
-      $("order-contract").onclick = () => uploadContract(order);
+      if ($("order-contract")) $("order-contract").onclick = () => uploadContract(order);
+      $("new-word-revision").onclick = () => uploadVersion(order);
+      if ($("new-contract-return")) $("new-contract-return").onclick = () => uploadVersion(order, official);
+      $("orders-content").querySelectorAll("[data-official-revision]").forEach((button) => button.onclick = async () => {
+        const revision = Number(button.dataset.officialRevision);
+        if (!window.confirm(`将 V${revision} 设为正式合同？请确认 Word 中的规格、数量和金额与订单资料一致。${official ? `原正式版 V${official} 及其回签件仍保留。` : ""}`)) return;
+        button.disabled = true;
+        try {
+          await api(`/orders/${id}/contract-revisions/${revision}/official`, { version: order.version, replace: Boolean(official) });
+          notice(`V${revision} 已设为正式合同`);
+          await loadOrderDetail(id);
+        } catch (error) { notice(error.message, true); }
+        finally { button.disabled = false; }
+      });
       $("reload-order-detail").onclick = () => loadOrderDetail(id);
       if (editing) { history.replaceState(null, "", `/admin/orders/${id}`); editOrder(lead.id, order); }
     } catch (error) { $("orders-content").textContent = error.message; notice(error.message, true); }
@@ -289,16 +320,24 @@ function crmClient(preparationFields, invoiceFields) {
       try { preparation = await api(preparationUrl); }
       catch (error) { notice(error.message, true); return; }
     }
-    const values = order || preparation.values, requestKey = crypto.randomUUID();
-    let contractDraft = null, recognitionRun = 0, inferredNumber = null, submitting = false;
-    $("workspace-content").innerHTML = `<h2 id="workspace-title">${order ? "编辑订单 / 发货" : "准备合同"}</h2>
+    const values = order || { ...wordDefaults, ...preparation.values }, requestKey = crypto.randomUUID();
+    let useContractNumberPreset = !order && !values.contract_number;
+    if (useContractNumberPreset) values.contract_number = preparation.suggested_contract_number;
+    const optionalWordFields = ["buyer_address", "seller_address", "seller_phone"];
+    const dates = ["signed_on", "valid_from", "valid_until"];
+    const renderWordField = (key) => {
+      const multiline = ["delivery_terms", "quality_terms", "payment_terms", "settlement_note"].includes(key);
+      return field(key, wordFields[key] + (optionalWordFields.includes(key) ? "（选填）" : ""), values[key], dates.includes(key) ? "date" : multiline ? "textarea" : key === "seller_account" ? "password" : "text", multiline);
+    };
+    $("workspace-content").innerHTML = `<h2 id="workspace-title">${order ? "编辑订单 / 发货" : "下单并生成 Word 合同"}</h2>
       <form id="order-form" class="crm-form">
       ${order ? `<label><span>订单编号（系统生成）</span><input value="${esc(order.order_number)}" readonly></label>${field("contract_number", "合同编号", values.contract_number)}
       <label><span>订单状态</span><select name="status">${Object.entries(orderStatuses).map(([key, label]) => `<option value="${key}"${key === values.status ? " selected" : ""}>${label}</option>`).join("")}</select></label>
       ${field("shipped_date", "发货日期（已发货/已完成必填）", values.shipped_date, "date")}
       ${field("logistics_company", "物流公司", values.logistics_company)}${field("tracking_number", "物流单号", values.tracking_number)}` : ""}
       <section class="wide"><h3>产品与完整规格</h3><div id="order-items"></div><button type="button" id="add-order-item" class="secondary-button">增加规格</button></section>
-      ${field("amount", "最终确认金额", values.amount)}${field("currency", "币种（如 CNY / USD）", values.currency)}
+      ${field("amount", order ? "最终确认金额" : "最终确认金额（人民币）", values.amount)}${order ? field("currency", "币种（如 CNY / USD）", values.currency) : `<label><span>单价含税口径</span><select name="tax_basis"><option value="">请选择</option><option value="exclusive"${values.tax_basis === "exclusive" ? " selected" : ""}>不含税</option><option value="inclusive"${values.tax_basis === "inclusive" ? " selected" : ""}>含税</option></select></label>
+        <div class="crm-actions wide"><span id="line-total" class="muted"></span><button type="button" id="use-line-total" class="secondary-button">采用明细合计</button></div>`}
       ${field("delivery_date", "约定交期", values.delivery_date, "date")}${field("notes", "备注", values.notes, "textarea", true)}
       ${order ? "" : `<fieldset class="wide crm-form"><legend>签约、付款和收货资料</legend>
         <label class="wide"><span>签约方式</span><select name="signing_type"><option value="personal">个人签约 · 无需开票</option><option value="company"${values.signing_type === "company" ? " selected" : ""}>公司签约 · 公对公付款并开票</option></select></label>
@@ -309,28 +348,37 @@ function crmClient(preparationFields, invoiceFields) {
         ${Object.entries(invoiceFields).map(([key, label]) => field(key, label, values[key], key === "invoice_account" ? "password" : "text")).join("")}
         <div class="crm-actions wide"><button id="copy-invoice-bank" type="button" class="secondary-button">使用付款账户的开户行和账号</button></div>
       </fieldset>
-      <div class="crm-actions wide"><button id="save-preparation" class="secondary-button" type="button">保存草稿</button><button id="copy-preparation" class="secondary-button" type="button">复制合同制作资料</button></div>
-      <div id="preparation-feedback" class="wide" role="status" aria-live="polite"></div>
-      <textarea id="handoff-text" class="wide" aria-label="合同制作资料" readonly hidden></textarea>
-      <section class="wide"><h3>最终签章合同</h3><label><span>选择已签章的合同（最大 10 MiB）</span><input name="contract_file" id="order-contract-file" type="file" accept=".pdf,.docx,.doc,.png,.jpg,.jpeg"></label>
-        <div class="crm-actions"><button id="read-order-contract" class="secondary-button" type="button" disabled>识别合同编号</button><button id="attach-order-contract" class="secondary-button" type="button" disabled>仅关联合同</button><button id="clear-order-contract" class="secondary-button" type="button">取消所选合同</button></div>
-        <div id="contract-recognition" role="status" aria-live="polite"></div>
-        ${field("contract_number", "合同编号（识别或手填）", values.contract_number)}
-      </section>`}
-      <div id="order-error" class="wide" role="status" aria-live="polite"></div><button class="primary-button wide" type="submit">${order ? "保存订单" : "确认签章并生成订单"}</button></form>`;
+      <fieldset class="wide crm-form"><legend>签约主体</legend>
+        <label class="wide"><span>卖方预设</span><select id="seller-preset">
+          <option value="">手动填写卖方资料</option>
+          ${(preparation.seller_presets || []).map(preset => `<option value="${esc(preset.id)}">${esc(preset.label)}</option>`).join("")}
+        </select></label>
+        ${Object.keys(wordFields).filter(key => key.startsWith("buyer_") || key.startsWith("seller_")).map(renderWordField).join("")}
+        <div class="crm-actions wide">
+          <button type="button" id="toggle-seller-account" class="secondary-button">显示收款账号</button>
+          <button type="button" id="save-seller-preset" class="secondary-button">另存为卖方预设</button>
+          <button type="button" id="update-seller-preset" class="secondary-button" disabled>更新所选预设</button>
+        </div>
+        <div id="seller-preset-feedback" class="wide" role="status" aria-live="polite"></div>
+      </fieldset>
+      <fieldset class="wide crm-form"><legend>合同条款</legend>
+        ${field("contract_number", "合同编号（可编辑）", values.contract_number)}
+        ${Object.keys(wordFields).filter(key => !key.startsWith("buyer_") && !key.startsWith("seller_")).map(renderWordField).join("")}
+      </fieldset>
+      <div class="crm-actions wide"><button id="save-preparation" class="secondary-button" type="button">保存草稿</button></div>`}
+      <div id="order-error" class="wide" role="status" aria-live="polite"></div><button class="primary-button wide" type="submit">${order ? "保存订单" : "生成 Word 并创建订单"}</button></form>`;
     const addItem = (item = { form: "sheet" }) => {
       const wrapper = document.createElement("fieldset"); wrapper.className = "crm-form order-item";
       wrapper.innerHTML = `<legend>规格明细</legend>${field("product", "产品名称（必填）", item.product || "AGM 隔板")}
         <label><span>形态</span><select name="form"><option value="sheet"${item.form === "sheet" ? " selected" : ""}>片材</option><option value="roll"${item.form === "roll" ? " selected" : ""}>卷材</option></select></label>
         ${field("length", "长度（片材 mm / 卷材 m）", item.length)}${field("width", "宽度（mm）", item.width)}${field("thickness", "厚度（mm）", item.thickness)}${field("quantity", "数量（片 / 卷，整数）", item.quantity)}${field("unit_price", "每片 / 每卷单价（选填）", item.unit_price)}<button class="secondary-button" type="button">移除此规格</button>`;
-      wrapper.querySelector("button").onclick = () => wrapper.remove(); $("order-items").append(wrapper);
+      wrapper.querySelector("button").onclick = () => { wrapper.remove(); $("order-form").dispatchEvent(new Event("input")); }; $("order-items").append(wrapper);
     };
     values.items.forEach(addItem); $("add-order-item").onclick = () => { if ($("order-items").children.length < 50) addItem(); };
     showWorkspace();
     const form = $("order-form");
     const readInput = () => {
       const input = Object.fromEntries(new FormData(form));
-      delete input.contract_file;
       input.items = [...form.querySelectorAll(".order-item")].map((element) => Object.fromEntries([...element.querySelectorAll("input,select")].map((el) => [el.name, el.value])));
       return input;
     };
@@ -339,16 +387,18 @@ function crmClient(preparationFields, invoiceFields) {
       target.className = "wide " + (error ? "error-text" : "success-text");
       target.textContent = message;
     };
-    const savePreparation = async (input, ready = false) => {
-      const data = await api(preparationUrl, { ...input, ready, preparation_version: preparation.version });
-      preparation.version = data.version;
-      return data.values;
+    const submit = form.querySelector('button[type="submit"]');
+    const saveDraft = $("save-preparation");
+    let sellerBusy = false;
+    const itemTotal = () => {
+      const items = readInput().items;
+      if (!items.length) return null;
+      const amounts = items.map(item => lineCents(item.quantity, item.unit_price));
+      return amounts.some(amount => amount === null) ? null : amounts.reduce((sum, amount) => sum + amount, 0n);
     };
-    const releaseDraft = async () => { const id = contractDraft; contractDraft = null; if (id) await api(`/orders/contract-drafts/${id}/cancel`, {}).catch(() => {}); };
     if (!order) {
-      const fileInput = $("order-contract-file"), readButton = $("read-order-contract"), saveButton = form.querySelector('button[type="submit"]');
-      const attachButton = $("attach-order-contract");
       const fields = form.elements;
+      fields.contract_number.oninput = () => { useContractNumberPreset = false; };
       const syncInvoice = () => {
         $("invoice-fields").hidden = fields.signing_type.value !== "company";
         $("invoice-fields").disabled = $("invoice-fields").hidden;
@@ -375,95 +425,124 @@ function crmClient(preparationFields, invoiceFields) {
         fields.invoice_bank.value = fields.bank_name.value;
         fields.invoice_account.value = fields.bank_account.value;
       };
-      const preparationButtons = [$("save-preparation"), $("copy-preparation"), saveButton];
-      const saveOrCopy = async (copy) => {
-        if (submitting) return;
-        preparationButtons.forEach((button) => button.disabled = true);
-        const fallback = $("handoff-text"), status = $("preparation-feedback");
-        fallback.hidden = true; fallback.value = "";
-        try {
-          const saved = await savePreparation(readInput(), copy);
-          if (!copy) { report("合同草稿已保存", false, status); return; }
-          const lines = [
-            "合同制作资料 · " + (saved.signing_type === "company" ? "公司签约 / 公对公付款并开票" : "个人签约 / 无需开票"),
-            ...saved.items.map((item) => `${item.product} · ${specification(item)}${item.unit_price ? ` · 单价 ${item.unit_price} ${saved.currency}/${item.form === "sheet" ? "片" : "卷"}` : ""}`),
-            `最终确认金额：${saved.amount} ${saved.currency}`, `约定交期：${saved.delivery_date || "未约定"}`,
-            ...Object.entries({ ...preparationFields, ...invoiceFields }).filter(([key]) => saved[key]).map(([key, label]) => label + "：" + saved[key]),
-            ...(saved.notes ? ["备注：" + saved.notes] : [])
-          ];
-          const handoff = lines.join("\n");
-          try { await navigator.clipboard.writeText(handoff); report("已复制合同制作资料", false, status); }
-          catch { fallback.value = handoff; fallback.hidden = false; fallback.select(); report("请手动复制已选中的资料", false, status); }
-        } catch (error) { report(error.message, true, status); }
-        finally { preparationButtons.forEach((button) => button.disabled = false); }
+      $("toggle-seller-account").onclick = () => {
+        const reveal = fields.seller_account.type === "password";
+        fields.seller_account.type = reveal ? "text" : "password";
+        $("toggle-seller-account").textContent = reveal ? "隐藏收款账号" : "显示收款账号";
       };
-      $("save-preparation").onclick = () => saveOrCopy(false);
-      $("copy-preparation").onclick = () => saveOrCopy(true);
-      const numberInput = form.elements.contract_number;
-      numberInput.oninput = () => { inferredNumber = null; };
-      const changed = async () => {
-        const run = ++recognitionRun; readButton.disabled = attachButton.disabled = true; saveButton.disabled = true;
-        if (inferredNumber && numberInput.value === inferredNumber) numberInput.value = "";
-        inferredNumber = null; $("contract-recognition").textContent = "";
-        await releaseDraft();
-        if (run !== recognitionRun || !form.isConnected) return;
-        const file = fileInput.files[0];
-        if (file) await stage(/\.(pdf|docx)$/i.test(file.name));
-        else saveButton.disabled = false;
-      };
-      fileInput.onchange = changed;
-      $("clear-order-contract").onclick = () => { fileInput.value = ""; changed(); };
-      $("workspace-dialog").addEventListener("close", () => { recognitionRun++; releaseDraft(); }, { once: true });
-      const stage = async (recognize) => {
-        const run = ++recognitionRun; readButton.disabled = attachButton.disabled = true; saveButton.disabled = true;
-        $("contract-recognition").textContent = recognize ? "正在识别合同编号…" : "正在关联合同…";
-        try {
-          await releaseDraft();
-          const file = fileInput.files[0];
-          if (!file || file.size > 10 * 1024 * 1024) throw new Error("请选择不超过 10 MiB 的合同");
-          const body = new FormData(); body.set("file", file); body.set("recognize", String(recognize));
-          const result = await api(`/inquiries/${inquiryId}/order-contract-preview`, body);
-          if (run !== recognitionRun || !form.isConnected || !$("workspace-dialog").open) { await api(`/orders/contract-drafts/${result.draft_id}/cancel`, {}); return; }
-          contractDraft = result.draft_id;
-          const candidates = result.candidates;
-          $("contract-recognition").innerHTML = `<p>已关联合同：${esc(file.name)}。${!recognize ? "请核对并手填合同编号。" : candidates.length ? "请核对下列合同编号，确认后保存订单。" : "未识别到明确合同编号，可手工填写合同编号；所选合同仍会随订单保存。"}</p>` + candidates.map((candidate, i) => `<div class="duplicate-box"><strong>${esc(candidate.number)}</strong><p>${esc(candidate.context)}</p>${candidate.existing_order_id ? `<p class="error-text">此合同编号已有订单 <a href="/admin/orders/${candidate.existing_order_id}">#${candidate.existing_order_id}</a>，不能重复创建。</p>` : ""}<button type="button" class="secondary-button" data-contract-number="${i}">使用此编号</button></div>`).join("");
-          const applyNumber = (number) => { numberInput.value = number; inferredNumber = number; };
-          if (candidates.length === 1 && !numberInput.value && !candidates[0].existing_order_id) applyNumber(candidates[0].number);
-          $("contract-recognition").querySelectorAll("[data-contract-number]").forEach((button) => button.onclick = () => applyNumber(candidates[Number(button.dataset.contractNumber)].number));
-        } catch (error) {
-          if (run === recognitionRun && form.isConnected) $("contract-recognition").textContent = `${error.message}。合同尚未关联，可重试；也可选择“仅关联合同”并手填编号。`;
-        } finally { if (run === recognitionRun) { readButton.disabled = attachButton.disabled = !fileInput.files.length; saveButton.disabled = false; } }
-      };
-      readButton.onclick = () => stage(true);
-      attachButton.onclick = () => stage(false);
-    }
-    $("order-form").onsubmit = async (event) => {
-      event.preventDefault();
-      const button = form.querySelector('button[type="submit"]');
-      if (button.disabled) return;
-      const uploadControls = order ? [] : ["order-contract-file", "clear-order-contract", "read-order-contract", "attach-order-contract"].map($);
-      const draftId = contractDraft;
-      submitting = button.disabled = true;
-      uploadControls.forEach((control) => control.disabled = true);
-      try {
-        const input = readInput();
-        if (!order) {
-          if (!draftId) throw new Error("请先上传并关联最终签章合同");
-          if (!preparation.version) await savePreparation(input, true);
-          input.preparation_version = preparation.version;
+      const selector = $("seller-preset"), savePreset = $("save-seller-preset"), updatePreset = $("update-seller-preset");
+      const presetFeedback = $("seller-preset-feedback"), sellerKeys = Object.keys(wordFields).filter(key => key.startsWith("seller_"));
+      let selected = null;
+      const withPresetControls = async (action) => {
+        if (sellerBusy || submit.disabled) return;
+        sellerBusy = selector.disabled = savePreset.disabled = updatePreset.disabled = true;
+        try { await action(); }
+        catch (error) { selector.value = selected?.id || ""; report(error.message, true, presetFeedback); }
+        finally {
+          sellerBusy = selector.disabled = savePreset.disabled = false;
+          updatePreset.disabled = !selected;
         }
-        const data = await api(`/inquiries/${inquiryId}/orders${order ? '/' + order.id : ''}`, { ...input, version: order?.version, request_key: requestKey, contract_draft_id: draftId });
-        contractDraft = null;
-        $("workspace-dialog").close();
-        if (!ordersPage) location.assign(`/admin/orders/${data.order.id}`);
-        else { notice("订单已保存，客户等级保持不变"); await loadOrderDetail(data.order.id); }
-      } catch (error) { report(error.message, true); }
-      finally {
-        submitting = button.disabled = false;
-        uploadControls.forEach((control, index) => control.disabled = index >= 2 && !uploadControls[0].files.length);
+      };
+      selector.onchange = () => withPresetControls(async () => {
+        if (!selector.value) { selected = null; report("", false, presetFeedback); return; }
+        const { preset } = await api(`/seller-presets/${selector.value}`);
+        selected = preset;
+        for (const key of sellerKeys) fields[key].value = preset.values[key] || "";
+        if (preset.values.tax_basis) fields.tax_basis.value = preset.values.tax_basis;
+        fields.seller_account.type = "password";
+        $("toggle-seller-account").textContent = "显示收款账号";
+        report(`已填入「${preset.label}」的卖方资料`, false, presetFeedback);
+      });
+      const storePreset = (replace) => withPresetControls(async () => {
+        const label = replace ? selected.label : window.prompt("请输入卖方预设名称", fields.seller_name.value.trim());
+        if (!label?.trim()) return;
+        if (replace && !window.confirm(`用当前卖方资料更新「${selected.label}」？`)) return;
+        const values = Object.fromEntries(sellerKeys.map(key => [key, fields[key].value]));
+        const { preset } = await api(replace ? `/seller-presets/${selected.id}` : "/seller-presets", {
+          ...values, label, tax_basis: fields.tax_basis.value, version: replace ? selected.version : undefined
+        });
+        if (!replace) selector.add(new Option(preset.label, preset.id));
+        selected = preset;
+        selector.value = preset.id;
+        report(`已保存卖方预设「${preset.label}」`, false, presetFeedback);
+      });
+      savePreset.onclick = () => storePreset(false);
+      updatePreset.onclick = () => storePreset(true);
+      let autoAmount = !fields.amount.value;
+      const refreshTotal = () => {
+        const total = itemTotal();
+        $("line-total").textContent = total === null ? "填写各项数量和单价后计算合计" : `明细合计 ¥${centsText(total)}`;
+        $("use-line-total").disabled = total === null;
+        if (autoAmount) fields.amount.value = total === null ? "" : centsText(total);
+      };
+      form.oninput = (event) => {
+        if (event.target === fields.amount) autoAmount = false;
+        refreshTotal();
+      };
+      $("use-line-total").onclick = () => { autoAmount = true; refreshTotal(); };
+      refreshTotal();
+      saveDraft.onclick = async () => {
+        if (sellerBusy) return;
+        saveDraft.disabled = submit.disabled = true;
+        try {
+          const data = await api(preparationUrl, { ...readInput(), ...(useContractNumberPreset ? { contract_number: "" } : {}), currency: "CNY", preparation_version: preparation.version });
+          preparation.version = data.version;
+          report("合同草稿已保存");
+        } catch (error) { report(error.message, true); }
+        finally { saveDraft.disabled = submit.disabled = false; }
+      };
+    }
+    form.onsubmit = async (event) => {
+      event.preventDefault();
+      if (submit.disabled || sellerBusy) return;
+      const input = readInput();
+      if (!order) {
+        const total = itemTotal();
+        const [whole, fraction = ""] = input.amount.trim().split(".");
+        if (total !== null && /^\d{1,10}(?:\.\d{1,2})?$/.test(input.amount.trim()) && BigInt(whole + fraction.padEnd(2, "0")) !== total) {
+          if (!window.confirm(`明细合计 ¥${centsText(total)}，最终金额 ¥${input.amount}。确认按最终金额生成合同？`)) return;
+          input.confirm_amount = true;
+        }
       }
+      submit.disabled = true;
+      if (saveDraft) saveDraft.disabled = true;
+      try {
+        const data = order
+          ? await api(`/inquiries/${inquiryId}/orders/${order.id}`, { ...input, version: order.version })
+          : await api(`/inquiries/${inquiryId}/orders/generate`, { ...input, preparation_version: preparation.version, request_key: requestKey, use_contract_number_preset: useContractNumberPreset });
+        $("workspace-dialog").close();
+        if (!order) location.assign(`/admin/orders/${data.order.id}`);
+        else { notice("订单已保存"); await loadOrderDetail(data.order.id); }
+      } catch (error) { report(error.message, true); }
+      finally { submit.disabled = false; if (saveDraft) saveDraft.disabled = false; }
     };
   }
+
+  function uploadVersion(order, revision = null) {
+    const heading = revision ? `上传 V${revision} 客户回签件` : "上传新版 Word 合同";
+    const accept = revision ? ".pdf,.jpg,.jpeg,.png" : ".docx";
+    $("workspace-content").innerHTML = `<h2 id="workspace-title">${heading}</h2><form id="contract-version-form" class="crm-form">
+      <label class="wide"><span>${revision ? "选择 PDF、JPG 或 PNG" : "选择 .docx"}（每个文件最大 10 MiB）</span><input name="file" type="file" accept="${accept}" required></label>
+      <div class="error-text wide" role="alert"></div><button class="primary-button" type="submit">${revision ? "保存回签件" : "保存新版本"}</button></form>`;
+    showWorkspace();
+    $("contract-version-form").onsubmit = async (event) => {
+      event.preventDefault();
+      const form = event.target, button = form.querySelector("button");
+      button.disabled = true;
+      try {
+        if (form.elements.file.files[0].size > 10 * 1024 * 1024) throw new Error("文件不能超过 10 MiB");
+        const body = new FormData(form);
+        body.set("version", String(order.version));
+        const path = `/orders/${order.id}/contract-revisions`;
+        await api(revision ? `${path}/${revision}/returns` : path, body);
+        $("workspace-dialog").close();
+        notice(revision ? "客户回签件已归档" : "Word 新版本已保存");
+        await loadOrderDetail(order.id);
+      } catch (error) { form.querySelector('[role="alert"]').textContent = error.message; }
+      finally { button.disabled = false; }
+    };
+  }
+
   function uploadContract(order) {
     $("workspace-content").innerHTML = `<h2 id="workspace-title">${order.contract_filename ? "替换" : "上传"}最终合同 · ${esc(order.order_number)}</h2><p class="muted">每单保留一份最终确认文件；PDF、JPG、PNG 可在线预览，Word 文件可下载查看。最大 10 MiB。</p><form id="contract-form" class="crm-form"><label class="wide"><span>最终合同文件</span><input name="file" type="file" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx" required></label>${order.contract_filename ? `<label class="wide"><span>当前：${esc(order.contract_filename)}。替换后旧文件不再保留，但操作记录保留。</span><input type="checkbox" name="replace" value="true" required aria-label="确认替换旧合同"></label>` : ""}<div id="contract-error" class="error-text wide" role="alert"></div><button class="primary-button" type="submit">保存最终合同</button></form>`;
     showWorkspace();
