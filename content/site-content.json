@@ -19670,7 +19670,7 @@
         "eyebrow": "Trung tâm tài liệu tấm ngăn AGM",
         "title": "Tài liệu kỹ thuật dành cho đội ngũ mua hàng tấm ngăn AGM",
         "subtitle": "Hướng dẫn thực tế về thông số, sản xuất, chất lượng và ứng dụng giúp chuẩn bị yêu cầu kỹ thuật, mẫu thử và trao đổi với nhà cung cấp.",
-        "count": "45 bài viết kỹ thuật",
+        "count": "46 bài viết kỹ thuật",
         "actionEyebrow": "Bắt đầu trao đổi mua hàng",
         "actionTitle": "Từ nghiên cứu đến đối chiếu thông số",
         "actionText": "Chia sẻ thông tin hiện có hoặc tải hồ sơ năng lực EN/ZH trước khi liên hệ đội ngũ của chúng tôi.",
@@ -22456,6 +22456,88 @@
           ],
           "referenceNote": "Đối chiếu hồ sơ xuất bản, tóm tắt và phần mở đầu được lập chỉ mục của các bài năm 2000, 2001 và 2002 ngày 23/11/2026. Không dùng số liệu toàn văn làm giá trị thiết kế. Hình là minh họa khái niệm; thử vật liệu cần gắn với kiểm chứng ắc quy hoàn chỉnh."
         },
+        "agmSeparatorBetSurfaceArea": {
+          "title": "Tấm ngăn AGM: Diện tích bề mặt riêng BET khác diện tích miếng cắt thế nào?",
+          "summary": "Đọc bản vẽ để xác định phần diện tích miếng cắt bao phủ và dùng báo cáo BET để so sánh diện tích khí tiếp cận được trên mỗi gam.",
+          "intro": "Diện tích miếng cắt mô tả phần mặt phẳng tấm ngăn chiếm chỗ. BET đo bề mặt khí hấp phụ có thể tiếp cận trên một đơn vị khối lượng trong điều kiện thử.",
+          "sections": [
+            [
+              "Kích thước cắt",
+              "Xác định diện tích theo bản vẽ",
+              "Với hình chữ nhật, lấy chiều dài nhân chiều rộng. Với mép phức tạp hoặc có rãnh, tính diện tích thuần theo bản vẽ. Chỉ tính diện tích phẳng một lần để ước tính vật liệu mỗi miếng. Tính hiệu suất xếp phôi riêng, kể cả mép cuộn và phế liệu cắt."
+            ],
+            [
+              "Hấp phụ khí",
+              "Đọc BET cùng điều kiện thử",
+              "Tóm tắt công khai của ISO 9277:2022 mô tả phép hấp phụ khí vật lý để xác định diện tích bề mặt riêng bên trong và bên ngoài của chất rắn phân tán hoặc xốp. Kết quả tấm ngăn bao gồm các bề mặt bên trong mà khí tiếp cận được trên mỗi đơn vị khối lượng. Loại khí, chuẩn bị mẫu và điều kiện phân tích ảnh hưởng đến kết quả. Trên cùng cuộn đồng đều, miếng lớn phủ diện tích phẳng lớn hơn. Với mẫu đại diện và cùng cơ sở thử, kích thước miếng cắt không tự làm tăng BET trên mỗi gam."
+            ],
+            [
+              "Đơn vị và phép tính",
+              "Phân biệt đơn vị và phép tính",
+              "Trang 2 tài liệu Forticell AGM của Ahlstrom dùng m²/g cho BET, g/m² cho định lượng, L/(m²·s) cho độ thấm khí và mm/2 min cho độ dâng axit. Mẫu số của BET là khối lượng, còn định lượng tính trên diện tích phẳng.\n\nNhân diện tích thuần với định lượng để ước tính khối lượng miếng. Ví dụ, 0.02 m² × 200 g/m² = 4 g. Khi cấp vật liệu, tính thêm hao hụt cắt. Nhân BET đại diện với khối lượng để ước tính tổng bề mặt khí tiếp cận dưới điều kiện tương ứng. Cả hai diện tích đều có đơn vị m² nên cần ghi tên trường đầy đủ.\n\nSUP 13 0800 và SUP 13 1500 cùng có BET 1.3 m²/g, nhưng định lượng lần lượt là 130 và 255 g/m². Hai cấp minh họa cách đọc bảng. Việc chọn cấp tùy dự án."
+            ],
+            [
+              "Rà soát quy cách",
+              "Chọn hồ sơ phù hợp với quyết định",
+              "Dùng bản vẽ và dung sai cho kích thước lắp, diện tích thuần và định lượng cho lượng vật liệu, báo cáo BET để so sánh trên mỗi gam. Tấm ngăn nguyên, một lớp và nguyên liệu tách riêng là các đối tượng khác nhau. Đối chiếu phương pháp, phiên bản, khí hấp phụ, tiền xử lý và cơ sở tính. Bảng nhà cung cấp hỗ trợ ghi chép sơ bộ. Lấy điều kiện thực tế từ báo cáo thử gốc."
+            ],
+            [
+              "Truy xuất",
+              "Liên kết bản vẽ, lô và mẫu",
+              "Có thể dùng chung mã lô và mã riêng cho từng mẫu thử. Gắn kết quả kích thước với miếng cắt và số bản vẽ, kết quả BET với dạng mẫu và vị trí lấy mẫu. Khi chỉ đổi chiều dài hoặc rộng, kiểm tra bản vẽ và khối lượng ước tính. Nếu đổi nguồn hay thành phần, đánh giá lại tính đại diện. Phân biệt giá trị công bố theo cấp, kết quả lô và chỉ tiêu nghiệm thu. Với vật liệu thay thế, đối chiếu riêng kích thước, định lượng và báo cáo BET nếu thiết kế quy định. Nếu hồ sơ cũ chỉ ghi diện tích bề mặt mà thiếu đơn vị, tra tiêu đề cột gốc."
+            ],
+            [
+              "Xác nhận ứng dụng",
+              "Xác nhận thấm ướt và hiệu năng ắc quy",
+              "Độ rỗng là tỷ lệ thể tích rỗng trong tổng thể tích mẫu theo định nghĩa phép đo. BET không cho thể tích rỗng nên BET bằng nhau chưa xác nhận độ rỗng bằng nhau. Thấm ướt phụ thuộc tiếp xúc, lan và thâm nhập của chất lỏng. BET riêng lẻ không xác định thời gian, độ đồng đều thấm ướt hay hiệu năng ắc quy. Đánh giá trong kết cấu lắp mục tiêu với điện dịch dự kiến và phép thử riêng của dự án."
+            ],
+            [
+              "Hỏi đáp 1",
+              "Miếng cắt lớn có làm BET trên gam tăng không?",
+              "Miếng lớn phủ diện tích lớn hơn. Với mẫu đại diện và điều kiện thử giống nhau, kích thước cắt lớn hơn không tự làm tăng BET trên gam."
+            ],
+            [
+              "Hỏi đáp 2",
+              "Ước tính khối lượng một miếng thế nào?",
+              "Nhân diện tích phẳng thuần theo m² với định lượng theo g/m². Ví dụ 0.02 m² × 200 g/m² = 4 g. Tính riêng hao hụt khi xếp phôi."
+            ],
+            [
+              "Hỏi đáp 3",
+              "BET giống nhau có bảo đảm thấm ướt giống nhau không?",
+              "Cần đối chiếu mẫu và điều kiện thử để so sánh BET, rồi xác nhận thấm ướt trong kết cấu dự kiến với điện dịch dự kiến."
+            ]
+          ],
+          "parameters": [],
+          "checklist": [
+            "Bản vẽ và diện tích thuần",
+            "Định lượng áp dụng",
+            "Dạng mẫu, mã lô và mã mẫu",
+            "Phiên bản phương pháp BET, khí, tiền xử lý và cơ sở tính"
+          ],
+          "inquiry": [
+            "Gửi điều kiện thử BET",
+            "Chia sẻ bản vẽ, dạng mẫu và điều kiện BET với Viking Technology để trao đổi quy cách tấm ngăn AGM."
+          ],
+          "referenceNote": "ISO 9277:2022 là ấn bản thứ ba, phát hành ngày 8/11/2022. Tóm tắt nêu nguyên lý và phạm vi vật liệu. Bảng Ahlstrom ghi bản quyền 2025, chưa xác định ngày phát hành chính xác. Trang 2 nêu đơn vị và các cấp mẫu. Xem báo cáo thử gốc để biết phiên bản phương pháp và điều kiện thử.",
+          "references": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — trang 2",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ],
+          "seoTitle": "BET và diện tích miếng cắt tấm ngăn AGM",
+          "keywords": [
+            "diện tích bề mặt riêng BET",
+            "diện tích miếng cắt AGM",
+            "định lượng tấm ngăn AGM",
+            "ISO 9277:2022",
+            "hấp phụ khí"
+          ]
+        },
         "automotiveBatteryAhCca": {
           "title": "Đọc Ah và CCA trên nhãn ắc quy ô tô như thế nào?",
           "summary": "Đọc Ah cùng cơ sở thử dung lượng, CCA cùng tiêu chuẩn khởi động lạnh rồi kiểm tra yêu cầu lắp đúng xe.",
@@ -22789,7 +22871,7 @@
         "eyebrow": "AGM 분리막 자료 센터",
         "title": "AGM 분리막 구매·기술팀을 위한 실무 자료",
         "subtitle": "사양 작성, 샘플 평가 및 공급업체 협의를 준비할 수 있도록 기술 파라미터, 제조, 품질과 응용 정보를 제공합니다.",
-        "count": "45 개의 기술 자료",
+        "count": "46 개의 기술 자료",
         "actionEyebrow": "구매 협의 시작",
         "actionTitle": "자료 검토에서 사양 매칭까지",
         "actionText": "현재 확보한 요구사항을 보내거나 문의 전에 EN/ZH 기술 역량 자료를 확인하십시오.",
@@ -25570,6 +25652,88 @@
           ],
           "referenceNote": "2000·2001·2002년 연구의 검색 가능한 출판 기록, 초록과 서론 발췌를 2026년 11월 23일 확인했습니다. 전문 수치를 설계값으로 사용하지 않습니다. 이미지는 개념도이며 재료 시험은 완성 배터리 검증과 연결해야 합니다."
         },
+        "agmSeparatorBetSurfaceArea": {
+          "title": "AGM 분리판의 BET 비표면적과 재단 면적은 어떻게 다를까요?",
+          "summary": "재단 면적은 도면으로 확인하고, 질량당 기체 접근 가능 표면적은 BET 성적서로 비교합니다.",
+          "intro": "재단 도면은 분리판 한 장이 차지하는 평면 범위를 나타냅니다. BET 비표면적은 시험 조건에서 흡착 기체가 접근할 수 있는 표면을 단위 질량당 나타냅니다.",
+          "sections": [
+            [
+              "재단 치수",
+              "도면으로 재단 면적 확인",
+              "직사각형은 길이와 폭을 곱합니다. 홈이나 불규칙한 가장자리가 있으면 도면에서 순면적을 구합니다. 장당 재료량에는 평면 면적을 한 번만 반영합니다. 배치 수율은 롤 가장자리와 재단 손실을 포함해 별도로 계산합니다."
+            ],
+            [
+              "기체 흡착",
+              "시험 조건과 함께 BET 읽기",
+              "ISO 9277:2022의 공개 요약은 물리적 기체 흡착으로 다공성 또는 분산 고체의 외부 및 내부 비표면적을 구하는 방법을 설명합니다. 분리판 결과에는 기체가 도달할 수 있는 내부 표면도 질량 기준으로 포함됩니다. 흡착 기체, 시료 준비와 분석 조건에 영향을 받습니다. 균일한 같은 롤의 큰 재단품은 평면 면적이 더 넓습니다. 대표 시료와 동일한 시험 기준을 사용하면 재단 크기 자체가 g당 BET를 높이지 않습니다."
+            ],
+            [
+              "단위와 계산",
+              "단위와 계산 구분",
+              "Ahlstrom Forticell AGM 자료 2쪽에서 BET는 m²/g, 평량은 g/m², 통기도는 L/(m²·s), 산 흡상은 mm/2 min입니다. BET의 분모는 질량이고 평량의 분모는 평면 면적입니다.\n\n순재단 면적에 평량을 곱하면 장당 질량을 추정할 수 있습니다. 예를 들어 0.02 m² × 200 g/m² = 4 g입니다. 재료 투입량에는 재단 손실을 고려합니다. 대표 BET에 장당 질량을 곱하면 해당 시험 조건의 총 기체 접근 가능 표면적을 추정합니다. 두 면적의 단위가 모두 m²이므로 항목명을 구체적으로 적습니다.\n\nSUP 13 0800과 SUP 13 1500은 BET가 1.3 m²/g으로 같지만 평량은 각각 130, 255 g/m²입니다. 두 등급은 표 읽기 예시이며 선정은 프로젝트 요구사항에 따릅니다."
+            ],
+            [
+              "사양 검토",
+              "판단 목적에 맞는 기록 선택",
+              "조립 범위에는 도면과 공차, 장당 재료에는 순면적과 평량, g당 표면 비교에는 BET 성적서를 사용합니다. 분리판 전체, 개별 층, 분리한 원재료는 서로 다른 시료입니다. 시험법과 버전, 흡착 기체, 전처리 및 산출 기준을 맞춥니다. 공급사 자료는 예비 기록에 활용하고 구체적인 조건은 원 시험 성적서를 확인합니다."
+            ],
+            [
+              "추적 관리",
+              "도면 번호와 로트 및 시편 연결",
+              "치수와 BET에 동일한 재료 로트 번호와 별도의 시편 번호를 기록할 수 있습니다. 치수는 재단품 및 도면 번호에, BET는 시료 형태 및 채취 위치에 연결합니다. 길이와 폭만 바뀌면 도면과 장당 질량 추정치를 확인합니다. 원료 출처나 조성이 바뀌면 성적서의 대표성을 다시 확인합니다. 공개 등급값, 로트 시험값, 합의된 합격 기준을 구분합니다. 대체재의 조립과 소요량은 치수 및 평량을 따로 검토하고, BET가 지정되어 있으면 비교 가능한 성적서를 확인합니다. 예전 기록에 단위 없이 표면적만 있으면 원래 열 제목을 확인합니다."
+            ],
+            [
+              "적용 검증",
+              "젖음과 배터리 성능을 별도 검증",
+              "기공률은 정해진 측정 정의에 따른 시료 전체 부피 중 빈 공간의 비율입니다. BET는 기공 부피를 제공하지 않으므로 같은 BET가 같은 기공률을 뜻하지 않습니다. 젖음은 액체의 접촉, 퍼짐, 침투에 영향을 받습니다. BET만으로 젖는 시간과 균일성 또는 배터리 성능을 판단할 수 없습니다. 목표 조립체에서 젖음을 평가하고 지정 전해액과 프로젝트별 시험으로 배터리를 검증합니다."
+            ],
+            [
+              "자주 묻는 질문 1",
+              "재단품이 커지면 g당 BET도 높아지나요?",
+              "같은 균일 롤에서는 평면 면적이 늘어납니다. 대표 시료와 같은 시험 조건에서 재단품 크기 자체는 g당 BET를 높이지 않습니다."
+            ],
+            [
+              "자주 묻는 질문 2",
+              "분리판 한 장의 질량은 어떻게 추정하나요?",
+              "순재단 면적 m²에 평량 g/m²를 곱합니다. 예를 들어 0.02 m² × 200 g/m² = 4 g입니다. 재단 손실은 따로 추정합니다."
+            ],
+            [
+              "자주 묻는 질문 3",
+              "BET가 같으면 젖음도 같나요?",
+              "시료 및 시험 기준을 맞춰 BET를 비교한 뒤 지정 전해액을 사용한 목표 조립체에서 젖음을 검증해야 합니다."
+            ]
+          ],
+          "parameters": [],
+          "checklist": [
+            "도면 개정과 순재단 면적",
+            "적용 평량",
+            "시료 형태, 로트 및 시편 번호",
+            "BET 시험법 버전, 기체, 전처리 및 산출 기준"
+          ],
+          "inquiry": [
+            "BET 시험 조건 보내기",
+            "도면과 시료 기준, BET 시험 조건을 Viking Technology에 보내 AGM 분리판 사양을 협의하세요."
+          ],
+          "referenceNote": "ISO 9277:2022는 2022년 11월 8일 발행된 제3판입니다. 공개 요약은 원리와 적용 재료를 설명합니다. Ahlstrom 자료의 저작권 표기는 2025년이며 정확한 발행일은 미확인입니다. 2쪽에 단위와 등급 예시가 있습니다. 시험법 버전 및 조건은 원 시험 성적서를 확인하세요.",
+          "references": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — 2쪽",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ],
+          "seoTitle": "AGM 분리판의 BET 비표면적과 재단 면적",
+          "keywords": [
+            "BET 비표면적",
+            "AGM 분리판 재단 면적",
+            "AGM 평량",
+            "ISO 9277:2022",
+            "기체 흡착"
+          ]
+        },
         "automotiveBatteryAhCca": {
           "title": "자동차 배터리 라벨의 Ah와 CCA 읽는 법",
           "summary": "Ah는 용량 시험 조건과, CCA는 저온 시동 표준과 함께 읽고 차량 장착 요구사항을 확인합니다.",
@@ -25903,7 +26067,7 @@
         "eyebrow": "Centro de recursos de separadores AGM",
         "title": "Recursos técnicos para compradores de separadores AGM",
         "subtitle": "Guias práticos sobre parâmetros, fabricação, qualidade e aplicações para preparar especificações, amostras e conversas com fornecedores.",
-        "count": "45 artigos técnicos",
+        "count": "46 artigos técnicos",
         "actionEyebrow": "Iniciar uma conversa de compra",
         "actionTitle": "Da pesquisa à análise de especificações",
         "actionText": "Compartilhe as informações disponíveis ou consulte o PDF técnico EN/ZH antes de falar com nossa equipe.",
@@ -28684,6 +28848,88 @@
           ],
           "referenceNote": "Registros de publicação, resumos e trechos de introdução indexados dos estudos de 2000, 2001 e 2002 foram verificados em 23 de novembro de 2026. Números do texto completo não são usados como ajustes de projeto. A imagem é conceitual e o ensaio do material requer validação da bateria completa."
         },
+        "agmSeparatorBetSurfaceArea": {
+          "title": "Separadores AGM: diferença entre área superficial específica BET e área da peça cortada",
+          "summary": "Use o desenho para a área plana de corte e o relatório BET para comparar a superfície acessível ao gás por grama nas condições de ensaio.",
+          "intro": "A área da peça cortada descreve a cobertura plana da chapa. A área superficial específica BET expressa quanto da superfície está acessível ao gás adsorvente por unidade de massa nas condições declaradas. Cada dado apoia uma decisão diferente.",
+          "sections": [
+            [
+              "Geometria de corte",
+              "Calcular a área plana pelo desenho",
+              "Para um retângulo, multiplique comprimento por largura. Para recortes ou bordas irregulares, calcule a área líquida pelo desenho. Conte a projeção plana uma vez ao estimar material por peça. Calcule separadamente o aproveitamento do corte, incluindo bordas da bobina e aparas."
+            ],
+            [
+              "Adsorção de gás",
+              "Ler o BET nas condições do ensaio",
+              "O resumo público da ISO 9277:2022 descreve a adsorção física de gás para determinar a área superficial específica externa e interna de sólidos dispersos ou porosos. No separador, o resultado inclui as superfícies internas alcançadas pelo gás por unidade de massa. O gás, a preparação da amostra e a análise influenciam o resultado. Uma peça maior da mesma bobina uniforme cobre mais área plana. Com amostras representativas e a mesma base de ensaio, aumentar a peça não eleva por si só o BET por grama."
+            ],
+            [
+              "Unidades e cálculos",
+              "Distinguir unidades e cálculos",
+              "Na página 2 da ficha Forticell AGM da Ahlstrom, BET está em m²/g, gramatura em g/m², permeabilidade ao ar em L/(m²·s) e ascensão capilar de ácido em mm/2 min. O denominador do BET é massa, enquanto o da gramatura é área plana.\n\nÁrea líquida × gramatura estima a massa por peça. Exemplo: 0,02 m² × 200 g/m² = 4 g. Inclua perdas no cálculo do material a liberar. BET representativo × massa estima a área total acessível ao gás no ensaio correspondente. Ambas as áreas têm unidade m². Identifique cada campo por extenso.\n\nSUP 13 0800 e SUP 13 1500 têm BET publicado de 1,3 m²/g e gramaturas de 130 e 255 g/m², respectivamente. Áreas de corte iguais geram massas estimadas diferentes. Os graus ilustram a leitura da ficha. A seleção depende dos requisitos do projeto."
+            ],
+            [
+              "Revisão da especificação",
+              "Relacionar decisão e registro",
+              "Para cobertura na montagem, use desenho e tolerâncias. Para consumo por peça, use área líquida e gramatura. Para comparar por grama, consulte os relatórios BET. Separador completo, camada isolada e matéria-prima são bases amostrais distintas. Alinhe método, versão, gás, pré-tratamento e base de cálculo. A ficha serve de registro inicial. Consulte o relatório original para as condições do ensaio."
+            ],
+            [
+              "Rastreabilidade",
+              "Rastrear desenho, lote e corpos de prova",
+              "Use o mesmo lote para dimensões e BET, com identificadores distintos de amostras. Relacione dimensões à peça e ao número do desenho, e BET à forma da amostra e ao local de coleta. Ao mudar apenas comprimento ou largura, verifique o desenho e a massa estimada. Ao mudar a origem ou a composição, reavalie a representatividade do relatório. Distinga valores de grau, resultados de lote e critérios de aceitação. Em substituições, verifique dimensões e gramatura em separado. Caso BET seja especificado, exija um relatório comparável. Consulte o título original da coluna quando um registro antigo não indicar unidade."
+            ],
+            [
+              "Validação da aplicação",
+              "Validar molhamento e desempenho separadamente",
+              "Porosidade é a fração do volume da amostra ocupada por vazios na definição de medição escolhida. BET não fornece o volume de vazios e igualdade de BET não demonstra igualdade de porosidade. O molhamento depende de contato, espalhamento e penetração do líquido. BET sozinho não indica tempo ou uniformidade de molhamento nem desempenho da bateria. Avalie o molhamento na montagem alvo e valide a bateria com o eletrólito previsto e os ensaios do projeto."
+            ],
+            [
+              "Perguntas frequentes 1",
+              "Uma peça maior aumenta o BET por grama?",
+              "A área plana aumenta. Com amostras representativas de uma bobina uniforme nas mesmas condições, aumentar a peça não eleva por si só o BET por grama."
+            ],
+            [
+              "Perguntas frequentes 2",
+              "Como estimar a massa de uma peça?",
+              "Multiplique a área líquida em m² pela gramatura em g/m². Por exemplo, 0,02 m² × 200 g/m² = 4 g. Estime as perdas de corte separadamente."
+            ],
+            [
+              "Perguntas frequentes 3",
+              "Valores iguais de BET demonstram o mesmo molhamento?",
+              "Verifique amostras e condições para comparar BET. Em seguida, valide o molhamento na montagem prevista com o eletrólito escolhido."
+            ]
+          ],
+          "parameters": [],
+          "checklist": [
+            "Revisão do desenho e área líquida",
+            "Gramatura aplicável",
+            "Forma de amostra, lote e identificação",
+            "Método BET e versão, gás, pré-tratamento e base de cálculo"
+          ],
+          "inquiry": [
+            "Envie as condições de ensaio BET",
+            "Envie o desenho, a base amostral e as condições BET à Viking Technology para discutir a especificação do separador AGM."
+          ],
+          "referenceNote": "A ISO 9277:2022, terceira edição, foi publicada em 8 de novembro de 2022. O resumo público abrange o princípio e os materiais aplicáveis. A ficha Ahlstrom tem aviso de direitos autorais de 2025, sem data exata confirmada. A página 2 lista unidades e graus de exemplo. Confira a versão do método e as condições no relatório original.",
+          "references": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — página 2",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ],
+          "seoTitle": "Área BET e área de corte do separador AGM",
+          "keywords": [
+            "área superficial específica BET",
+            "área de corte do separador AGM",
+            "gramatura do separador AGM",
+            "ISO 9277:2022",
+            "adsorção de gás"
+          ]
+        },
         "automotiveBatteryAhCca": {
           "title": "Ah e CCA na etiqueta da bateria automotiva: como interpretar",
           "summary": "Leia Ah com a base do ensaio de capacidade e CCA com a norma de partida a frio, depois confirme a aplicação no veículo.",
@@ -29017,7 +29263,7 @@
         "eyebrow": "Центр материалов по AGM-сепараторам",
         "title": "Технические материалы для закупщиков AGM-сепараторов",
         "subtitle": "Практические руководства по параметрам, производству, качеству и применению для подготовки спецификаций, образцов и переговоров с поставщиком.",
-        "count": "45 технических статей",
+        "count": "46 технических статей",
         "actionEyebrow": "Начать обсуждение закупки",
         "actionTitle": "От изучения к проверке спецификации",
         "actionText": "Перед обращением передайте имеющиеся требования или ознакомьтесь с техническим PDF на EN/ZH.",
@@ -31798,6 +32044,88 @@
           ],
           "referenceNote": "Индексируемые выходные данные, аннотации и фрагменты введения работ 2000, 2001 и 2002 годов проверены 23 ноября 2026 года. Числа из полного текста не используются как проектные настройки. Изображение условное; испытание материала требует проверки готовой батареи."
         },
+        "agmSeparatorBetSurfaceArea": {
+          "title": "Сепараторы AGM: чем удельная поверхность по БЭТ отличается от площади вырубленной детали",
+          "summary": "Площадь детали берут с чертежа. Площадь поверхности, доступной газу в расчёте на грамм, сравнивают по отчётам об испытаниях БЭТ.",
+          "intro": "Площадь вырубленной детали показывает, сколько места сепаратор занимает в плоскости. Удельная поверхность по БЭТ показывает, какая поверхность доступна адсорбирующему газу на единицу массы при указанных условиях испытания.",
+          "sections": [
+            [
+              "Геометрия детали",
+              "Расчёт площади по чертежу",
+              "Для прямоугольника умножьте длину на ширину. Для вырезов и сложных краёв определите чистую площадь по чертежу. При оценке расхода на деталь учитывайте её плоскую проекцию один раз. Коэффициент использования рулона рассчитывайте отдельно с учётом кромок и обрезков."
+            ],
+            [
+              "Адсорбция газа",
+              "Условия испытания БЭТ",
+              "В открытой аннотации ISO 9277:2022 описано определение внутренней и внешней удельной поверхности пористых или дисперсных твёрдых материалов физической адсорбцией газа. Для сепаратора учитывается доступная газу поверхность на единицу массы, в том числе внутри образца. Результат зависит от газа, подготовки образца и условий анализа. Большая деталь из того же однородного рулона занимает большую площадь на чертеже. При репрезентативных образцах и одинаковых условиях сам размер детали не увеличивает БЭТ в расчёте на грамм."
+            ],
+            [
+              "Единицы и расчёты",
+              "Единицы измерения и расчёты",
+              "На странице 2 листа Forticell AGM компании Ahlstrom БЭТ указана в м²/г, поверхностная плотность в г/м², воздухопроницаемость в л/(м²·с), капиллярный подъём кислоты в мм за 2 мин. БЭТ рассчитана на массу, поверхностная плотность — на плоскую площадь.\n\nЧистая площадь × поверхностная плотность даёт оценку массы детали. Например, 0,02 м² × 200 г/м² = 4 г. При выдаче материала учтите отходы. Умножение репрезентативного значения БЭТ на массу детали даёт оценку всей доступной газу поверхности при соответствующем испытании. Обе площади выражаются в м², поэтому используйте полные названия.\n\nДля SUP 13 0800 и SUP 13 1500 указано одинаковое значение 1,3 м²/г, но поверхностные плотности составляют 130 и 255 г/м² соответственно. При одинаковой площади расчётные массы различаются. Эти марки иллюстрируют чтение таблицы. Выбор определяется проектом."
+            ],
+            [
+              "Проверка спецификации",
+              "Выбор документа для решения",
+              "Для проверки покрытия при сборке нужны чертёж и допуски. Для расхода на деталь нужны чистая площадь и поверхностная плотность. Для сравнения на грамм нужны отчёты БЭТ. Целый сепаратор, отдельный слой и выделенное сырьё — разные объекты испытания. Сверьте метод и его версию, газ, предварительную подготовку и расчётную основу. Лист поставщика пригоден для предварительной записи. Конкретные условия берут из первичного отчёта."
+            ],
+            [
+              "Прослеживаемость",
+              "Связь чертежей, партий и образцов",
+              "У измерений размеров и БЭТ может быть общий номер партии и отдельные номера образцов. Размеры связывайте с деталью и чертежом, БЭТ — с формой образца и местом отбора. Если изменились только длина или ширина, перепроверьте чертёж и расчётную массу. При изменении источника или состава заново оцените применимость отчёта. Различайте каталожное значение марки, результат испытания партии и согласованный критерий приёмки. Для замены отдельно проверьте размеры и поверхностную плотность. Если проект задаёт БЭТ, нужен сопоставимый отчёт. Если в старой записи площадь указана без единиц, уточните исходное название графы."
+            ],
+            [
+              "Проверка применения",
+              "Проверка смачивания и характеристик батареи",
+              "Пористость — доля объёма пустот в общем объёме образца в принятом определении измерения. БЭТ не даёт объёма пустот. Равные значения БЭТ не доказывают равную пористость. Смачивание зависит от контакта, растекания и проникновения жидкости. По БЭТ нельзя определить время или равномерность смачивания и характеристики батареи. Проверьте смачивание в целевой сборке, а батарею испытайте с планируемым электролитом по программе проекта."
+            ],
+            [
+              "Частые вопросы 1",
+              "Повышает ли крупная деталь БЭТ на грамм?",
+              "Она занимает большую плоскую площадь. При репрезентативных пробах из однородного рулона и одинаковых условиях само увеличение размеров не повышает БЭТ на грамм."
+            ],
+            [
+              "Частые вопросы 2",
+              "Как оценить массу одной детали?",
+              "Умножьте чистую плоскую площадь в м² на поверхностную плотность в г/м². Например, 0,02 м² × 200 г/м² = 4 г. Потери при раскрое оцените отдельно."
+            ],
+            [
+              "Частые вопросы 3",
+              "Подтверждает ли одинаковая БЭТ одинаковое смачивание?",
+              "Сверьте образцы и условия для сравнения БЭТ. Затем проверьте смачивание в целевой сборке с выбранным электролитом."
+            ]
+          ],
+          "parameters": [],
+          "checklist": [
+            "Редакция чертежа и чистая площадь",
+            "Применимая поверхностная плотность",
+            "Вид образца, партии и номера проб",
+            "Версия метода БЭТ, газ, подготовка и основа расчёта"
+          ],
+          "inquiry": [
+            "Отправьте условия испытания БЭТ",
+            "Передайте Viking Technology чертёж, описание образца и условия БЭТ для обсуждения требований к сепаратору AGM."
+          ],
+          "referenceNote": "Третье издание ISO 9277:2022 опубликовано 8 ноября 2022 года. Аннотация описывает принцип и область применения. На листе Ahlstrom указан 2025 год охраны авторских прав, точная дата выпуска не подтверждена. Единицы и марки приведены на странице 2. Версию метода и условия уточняйте в первичном отчёте.",
+          "references": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — стр. 2",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ],
+          "seoTitle": "Поверхность БЭТ и площадь детали сепаратора AGM",
+          "keywords": [
+            "удельная поверхность БЭТ",
+            "площадь вырубленной детали сепаратора AGM",
+            "поверхностная плотность AGM",
+            "ISO 9277:2022",
+            "адсорбция газа"
+          ]
+        },
         "automotiveBatteryAhCca": {
           "title": "Ah и CCA на этикетке автомобильной батареи: как читать показатели",
           "summary": "Читайте Ah вместе с условиями проверки ёмкости, CCA — со стандартом холодного пуска, затем проверяйте требования автомобиля.",
@@ -32131,7 +32459,7 @@
         "eyebrow": "AGMセパレーター資料センター",
         "title": "AGMセパレーターの購買・技術担当者向け実務資料",
         "subtitle": "仕様作成、サンプル評価、サプライヤー協議に役立つ技術特性、製造、品質、用途情報をまとめています。",
-        "count": "45 件の技術記事",
+        "count": "46 件の技術記事",
         "actionEyebrow": "購買相談を始める",
         "actionTitle": "情報収集から仕様照合へ",
         "actionText": "現在の要求事項を共有するか、お問い合わせ前に EN/ZH 技術能力資料をご確認ください。",
@@ -34912,6 +35240,88 @@
           ],
           "referenceNote": "2000・2001・2002 年の出版検索記録、抄録、序論の抜粋を 2026 年 11 月 23 日に確認しました。全文数値を設計設定として使用していません。画像は概念図で、材料試験には完成電池検証を組み合わせる必要があります。"
         },
+        "agmSeparatorBetSurfaceArea": {
+          "title": "AGMセパレーターのBET比表面積と裁断片面積の違い",
+          "summary": "裁断片の平面面積は図面で確認し、質量当たりのガスが到達できる表面積はBET試験報告書で比較します。",
+          "intro": "図面の裁断片面積は部材の平面的な占有範囲を表します。BET比表面積は試験条件下で吸着ガスが到達できる表面を単位質量当たりで表します。",
+          "sections": [
+            [
+              "裁断寸法",
+              "図面に基づいて裁断片の面積を求める",
+              "長方形は長さと幅を掛けます。切り欠きや不規則な縁がある場合は図面に従って正味面積を求めます。一枚当たりの材料量を見積もる際、平面面積は一回分だけ計上します。取り都合や歩留まりは、原反の端材と裁断くずを含めて別に計算します。"
+            ],
+            [
+              "ガス吸着",
+              "試験条件とともにBETを読む",
+              "ISO 9277:2022の公開概要は、物理的ガス吸着で分散性または多孔質の固体の内外の比表面積を測定する方法を示しています。セパレーターの結果は、ガスが到達できる内部表面を含む質量当たりの面積です。ガスの種類、試料調製、解析条件の影響を受けます。同じ均一な原反から大きく切ると平面面積が増えます。代表性のある試料と同じ試験条件であれば、裁断寸法が大きいだけでg当たりのBETが高くなるわけではありません。"
+            ],
+            [
+              "単位と計算",
+              "単位と計算の意味を区別する",
+              "AhlstromのForticell AGM資料の2ページではBETをm²/g、坪量をg/m²、通気度をL/(m²·s)、吸酸上昇をmm/2 minで示しています。BETは質量当たり、坪量は平面面積当たりです。\n\n正味面積に坪量を掛けると一枚の推定質量が出ます。例えば0.02 m² × 200 g/m² = 4 gです。出庫量には裁断ロスも見込みます。代表性のあるBET値に一枚の質量を掛けると、その試験条件でのガス到達可能な総表面積を推定できます。両方ともm²で示すので項目名を省略しません。\n\nSUP 13 0800とSUP 13 1500はともに1.3 m²/gですが、坪量はそれぞれ130と255 g/m²です。同じ裁断面積でも推定質量は異なります。これらは表の読み方の例であり、品種選定には案件の要件を用います。"
+            ],
+            [
+              "仕様審査",
+              "判断に応じて記録を使い分ける",
+              "組み付け範囲は図面と公差、一枚当たりの材料量は正味面積と坪量、質量当たりの表面積はBET報告書を参照します。セパレーター全体、単層、分離した原材料は別の試料です。試験方法と版、吸着ガス、前処理、算出の基準をそろえます。供給元の資料は初期整理に使い、具体的な条件は元の試験報告書で確認します。"
+            ],
+            [
+              "トレーサビリティ",
+              "図面とロット及び試料をひも付ける",
+              "寸法とBETは材料ロット番号を共通にし、試料番号を分けられます。寸法は裁断片と図面番号、BETは試料形態と採取位置に結び付けます。長さや幅だけが変わるなら図面と推定質量を再確認します。調達先や組成が変わるなら従来データの代表性を再評価します。公開グレード値、ロット試験値、合意した受入値を区別します。代替材は寸法と坪量を別々に確認し、BET指定がある場合は比較可能な試験報告書も確認します。旧記録に単位なしで表面積とだけあれば、元の欄名を確認します。"
+            ],
+            [
+              "適用確認",
+              "濡れ性と電池性能を個別に検証する",
+              "空隙率は測定上の定義に従う試料全体に占める空隙体積の比率です。BETは空隙体積を示さないため、同じ値から同じ空隙率は判断できません。濡れには液体の接触、広がり、浸透が関わります。BETだけで濡れ時間、均一性、電池性能は決まりません。対象の組み付け状態で濡れを評価し、指定電解液と案件固有の試験で電池を検証します。"
+            ],
+            [
+              "よくある質問 1",
+              "裁断片を大きくするとg当たりのBETは増えますか？",
+              "均一な原反では大きい片ほど平面面積が広くなります。代表試料と同じ試験条件なら、寸法の変更だけではg当たりのBETは増えません。"
+            ],
+            [
+              "よくある質問 2",
+              "一枚当たりの質量はどう見積もりますか？",
+              "正味平面面積（m²）に坪量（g/m²）を掛けます。例えば0.02 m² × 200 g/m² = 4 gです。裁断ロスは別に見積もります。"
+            ],
+            [
+              "よくある質問 3",
+              "BETが同じなら濡れ方も同じですか？",
+              "試料と試験条件を合わせてBETを比較したうえで、対象の組み付け状態と指定電解液で濡れを検証します。"
+            ]
+          ],
+          "parameters": [],
+          "checklist": [
+            "図面の版と正味面積",
+            "適用する坪量",
+            "試料形態、ロットと試料番号",
+            "BET試験法の版、ガス、前処理と算出基準"
+          ],
+          "inquiry": [
+            "BET試験条件をお知らせください",
+            "図面、試料条件、BET試験条件をViking Technologyにお送りいただき、AGMセパレーターの仕様をご相談ください。"
+          ],
+          "referenceNote": "ISO 9277:2022は2022年11月8日発行の第3版です。公開概要は測定原理と適用対象を示します。Ahlstrom資料は2025年著作権表記で、正確な発行日は未確認です。単位とグレード例は2ページを、試験法の版や条件は元の報告書を参照してください。",
+          "references": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — 2ページ",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ],
+          "seoTitle": "AGMセパレーターのBET比表面積と裁断面積",
+          "keywords": [
+            "BET比表面積",
+            "AGMセパレーター裁断片面積",
+            "セパレーター坪量",
+            "ISO 9277:2022",
+            "ガス吸着"
+          ]
+        },
         "automotiveBatteryAhCca": {
           "title": "車載電池ラベルの Ah と CCA をどう読むか",
           "summary": "Ah は容量試験の条件、CCA は低温始動の規格と併せて読み、車両の適合要件を確認します。",
@@ -35245,7 +35655,7 @@
         "eyebrow": "Centro de recursos de separadores AGM",
         "title": "Recursos técnicos para compradores de separadores AGM",
         "subtitle": "Guías prácticas sobre parámetros, fabricación, calidad y aplicaciones para preparar especificaciones, muestras y conversaciones con proveedores.",
-        "count": "45 artículos técnicos",
+        "count": "46 artículos técnicos",
         "actionEyebrow": "Iniciar una conversación de compra",
         "actionTitle": "De la investigación a la revisión de especificaciones",
         "actionText": "Comparta la información disponible o revise el PDF técnico EN/ZH antes de contactar a nuestro equipo.",
@@ -38026,6 +38436,88 @@
           ],
           "referenceNote": "Se revisaron registros de publicación, resúmenes y extractos de introducción indexados de los estudios de 2000, 2001 y 2002 el 23 de noviembre de 2026. Las cifras del texto completo no se usan como ajustes de diseño. La ilustración es conceptual y el ensayo del material requiere validación de la batería completa."
         },
+        "agmSeparatorBetSurfaceArea": {
+          "title": "Separadores AGM: diferencia entre la superficie específica BET y el área de la pieza cortada",
+          "summary": "El plano indica el área plana de corte. El informe BET permite comparar la superficie accesible al gas por gramo en las condiciones de ensayo.",
+          "intro": "El área de corte describe la huella plana del separador. La superficie específica BET expresa cuánta superficie puede alcanzar un gas adsorbente por unidad de masa bajo las condiciones declaradas. Cada dato responde a una decisión distinta.",
+          "sections": [
+            [
+              "Geometría de corte",
+              "Calcular la superficie de corte según el plano",
+              "Para un rectángulo se multiplica el largo por el ancho. Si hay muescas o bordes irregulares, se calcula el área neta conforme al plano. Para estimar el material por pieza se cuenta la huella plana una vez. El aprovechamiento de corte se calcula aparte, incluyendo bordes de la bobina y recortes."
+            ],
+            [
+              "Adsorción de gas",
+              "Interpretar BET en sus condiciones de ensayo",
+              "El resumen público de ISO 9277:2022 describe la adsorción física de gas para medir la superficie específica interna y externa de sólidos porosos o dispersos. El valor del separador incluye las superficies internas accesibles al gas por unidad de masa. Influyen el gas, la preparación de la muestra y las condiciones de análisis. Una pieza mayor de una bobina uniforme tiene mayor huella. Si las muestras son representativas y la base de ensayo coincide, cortarla más grande no aumenta por sí solo el BET por gramo."
+            ],
+            [
+              "Unidades y cálculos",
+              "Leer las unidades y separar los cálculos",
+              "La página 2 de la ficha Forticell AGM de Ahlstrom usa m²/g para BET, g/m² para gramaje, L/(m²·s) para permeabilidad al aire y mm/2 min para ascenso capilar del ácido. El denominador de BET es masa. El del gramaje es área plana.\n\nÁrea neta × gramaje estima la masa de una pieza, por ejemplo 0.02 m² × 200 g/m² = 4 g. Al preparar material hay que incluir la merma. Un BET representativo multiplicado por la masa estima la superficie total accesible al gas en ese ensayo. Ambas áreas se expresan en m². Identifique cada campo por su nombre completo.\n\nSUP 13 0800 y SUP 13 1500 tienen un BET publicado de 1.3 m²/g, con gramajes de 130 y 255 g/m², respectivamente. Con áreas de corte iguales, las masas estimadas difieren. Son ejemplos de lectura. La selección depende de la aplicación."
+            ],
+            [
+              "Revisión de la especificación",
+              "Elegir el registro según la decisión",
+              "Para la cobertura en el montaje, consulte plano y tolerancias. Para el consumo unitario, use área neta y gramaje. Para comparar superficies por gramo, use los informes BET. El separador completo, una capa y una materia prima aislada representan muestras distintas. Alinee método y versión, gas, pretratamiento y base de cálculo. La ficha permite un registro preliminar. Consulte el informe original para las condiciones efectivas."
+            ],
+            [
+              "Trazabilidad",
+              "Vincular el plano, el lote y las probetas",
+              "Use un lote común y un identificador para cada probeta. Vincule las dimensiones a la pieza y el número de plano, y BET a la forma y al punto de muestreo. Si solo varía el largo o el ancho, revise el plano y la masa estimada. Si cambia la fuente o la composición, compruebe la representatividad del informe. Distinga el dato publicado de un grado, el resultado del lote y el criterio de aceptación pactado. En una sustitución, revise dimensiones y gramaje por separado. Si el diseño exige BET, solicite un informe comparable. Para registros antiguos sin unidad, consulte el encabezado original."
+            ],
+            [
+              "Validación de la aplicación",
+              "Validar por separado la humectación y la batería",
+              "La porosidad es la fracción del volumen de la muestra ocupada por huecos bajo una definición de ensayo. BET no mide ese volumen, por lo que un mismo BET no demuestra igual porosidad. En la humectación intervienen el contacto, la extensión y la penetración del líquido. BET por sí solo no determina el tiempo de humectación, su uniformidad ni el rendimiento de la batería. Evalúe el montaje previsto con su electrolito y valide la batería con los ensayos del proyecto."
+            ],
+            [
+              "Preguntas frecuentes 1",
+              "¿Una pieza mayor aumenta el BET por gramo?",
+              "En una bobina uniforme la huella aumenta. Con muestras representativas y las mismas condiciones de ensayo, un tamaño de corte mayor no aumenta por sí solo el BET por gramo."
+            ],
+            [
+              "Preguntas frecuentes 2",
+              "¿Cómo se estima la masa de una pieza?",
+              "Multiplique el área neta en m² por el gramaje en g/m². Por ejemplo, 0.02 m² × 200 g/m² = 4 g. Calcule las mermas por separado."
+            ],
+            [
+              "Preguntas frecuentes 3",
+              "¿Igual BET implica la misma humectación?",
+              "Alinee las muestras y condiciones para comparar BET. Después valide la humectación en el montaje previsto con el electrolito correspondiente."
+            ]
+          ],
+          "parameters": [],
+          "checklist": [
+            "Revisión del plano y área neta",
+            "Gramaje aplicable",
+            "Forma de muestra, lote e identificador",
+            "Método BET y versión, gas, pretratamiento y base de cálculo"
+          ],
+          "inquiry": [
+            "Envíe sus condiciones de ensayo BET",
+            "Comparta el plano, la forma de la muestra y las condiciones de ensayo con Viking Technology para revisar la especificación del separador AGM."
+          ],
+          "referenceNote": "ISO 9277:2022, tercera edición, se publicó el 8 de noviembre de 2022. Su resumen describe el principio y los materiales cubiertos. La ficha de Ahlstrom lleva un aviso de derechos de 2025 y se desconoce la fecha exacta de publicación. La página 2 da las unidades y los grados de ejemplo. Consulte el informe original para la versión del método y las condiciones.",
+          "references": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — página 2",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ],
+          "seoTitle": "Superficie BET y área de corte del separador AGM",
+          "keywords": [
+            "superficie específica BET",
+            "área de corte del separador AGM",
+            "gramaje de separadores AGM",
+            "ISO 9277:2022",
+            "adsorción de gas"
+          ]
+        },
         "automotiveBatteryAhCca": {
           "title": "Ah y CCA en la etiqueta de una batería de auto: cómo leerlos",
           "summary": "Lea Ah con su base de ensayo y CCA con su norma de arranque en frío; después confirme la compatibilidad con el vehículo.",
@@ -38361,7 +38853,7 @@
         "eyebrow": "مركز موارد فواصل AGM",
         "title": "موارد فنية لفرق شراء فواصل AGM",
         "subtitle": "أدلة حول المواصفات والتصنيع والجودة والتطبيقات للتحضير لمناقشة العينات والتوريد.",
-        "count": "45 مقالاً فنياً",
+        "count": "46 مقالاً فنياً",
         "actionEyebrow": "ابدأ من متطلبات المشروع",
         "actionTitle": "من البحث إلى مطابقة المواصفات",
         "actionText": "شارك المتطلبات المتاحة أو نزّل ملف القدرات بالإنجليزية والصينية قبل التواصل.",
@@ -41204,6 +41696,88 @@
             "أرسل التطبيق وظروف الدورات ومتطلبات عينة اللفائف أو الصفائح لمناقشة مواصفات فاصل AGM."
           ],
           "referenceNote": "روجعت سجلات النشر والملخصات ومقتطفات المقدمات المفهرسة لأبحاث 2000 و2001 و2002 في 23 نوفمبر 2026. لم تستخدم أرقام النصوص الكاملة كإعدادات تصميم. الصورة مفاهيمية ويتطلب اختبار المادة التحقق من البطارية الكاملة."
+        },
+        "agmSeparatorBetSurfaceArea": {
+          "title": "فواصل AGM: ما الفرق بين المساحة السطحية النوعية بطريقة BET ومساحة القطعة المقطوعة؟",
+          "summary": "يوضح الرسم المساحة المستوية للقطعة. ويبين تقرير BET مساحة السطح التي يمكن أن يبلغها الغاز لكل غرام في ظروف القياس.",
+          "intro": "تمثل مساحة القطعة المقطوعة الحيز الذي تشغله في المستوى. وتعبر المساحة السطحية النوعية بطريقة BET عن السطح المتاح للغاز الممتز لكل وحدة كتلة في ظروف الاختبار. ولكل قياس استخدامه في أخذ العينات والشراء ومراجعة المواد.",
+          "sections": [
+            [
+              "أبعاد القطع",
+              "حساب مساحة القطعة من الرسم",
+              "للقطعة المستطيلة، اضرب الطول في العرض. وعند وجود شقوق أو حواف غير منتظمة، احسب المساحة الصافية حسب الرسم. احسب المساحة المستوية مرة واحدة لتقدير المادة لكل قطعة. واحسب مردود ترتيب القص على حدة مع مراعاة حواف اللفة والقصاصات."
+            ],
+            [
+              "امتزاز الغاز",
+              "قراءة قيمة BET مع ظروف الاختبار",
+              "يصف الملخص العام للمعيار ISO 9277:2022 استخدام الامتزاز الفيزيائي للغاز لتعيين المساحة السطحية النوعية الخارجية والداخلية للمواد الصلبة المسامية أو المشتتة. وفي عينة الفاصل تشمل النتيجة السطح الداخلي الذي يمكن للغاز الوصول إليه لكل وحدة كتلة. ويؤثر نوع الغاز وتحضير العينة وظروف التحليل في النتيجة. وتغطي القطعة الأكبر من اللفة المتجانسة نفسها مساحة مستوية أكبر. ومع عينات ممثلة وظروف اختبار متطابقة، لا ترفع زيادة أبعاد القطع وحدها قيمة BET لكل غرام."
+            ],
+            [
+              "الوحدات والحساب",
+              "التمييز بين الوحدات والحسابات",
+              "تورد الصفحة الثانية من ورقة Forticell AGM لشركة Ahlstrom وحدات BET بالمتر المربع لكل غرام، والكتلة المساحية بالغرام لكل متر مربع، ونفاذية الهواء باللتر لكل متر مربع في الثانية، وارتفاع الحمض شعرياً بالمليمتر خلال دقيقتين. مقام BET هو الكتلة، ومقام الكتلة المساحية هو المساحة المستوية.\n\nيعطي ضرب المساحة الصافية في الكتلة المساحية تقديراً لكتلة القطعة. مثلاً، قطعة مساحتها 0.02 متر مربع وكتلتها المساحية 200 غرام لكل متر مربع تزن نحو 4 غرامات. وتراعى خسائر القص عند تجهيز المادة. ويعطي ضرب قيمة BET الممثلة في كتلة القطعة تقديراً لمجموع السطح الذي يصل إليه الغاز في الاختبار. وتقاس المساحتان بالمتر المربع، لذا اكتب اسم كل حقل كاملاً.\n\nتبلغ قيمة BET المنشورة للصنفين SUP 13 0800 وSUP 13 1500 مقدار 1.3 متر مربع لكل غرام، وكتلتهما المساحية 130 و255 غراماً لكل متر مربع على الترتيب. لذا تختلف الكتلة المقدرة عند تساوي مساحة القطع. والصنفان مثالان لقراءة الجدول، ويخضع الاختيار لمتطلبات المشروع."
+            ],
+            [
+              "مراجعة المواصفة",
+              "اختيار السجل حسب القرار",
+              "لمراجعة تغطية التجميع، ارجع إلى الرسم والتفاوتات. ولحساب المادة لكل قطعة استخدم المساحة الصافية والكتلة المساحية. وللمقارنة لكل غرام، راجع تقارير BET. والفاصل الكامل والطبقة المفردة والمادة الخام المعزولة تمثل عينات مختلفة. طابق طريقة الاختبار وإصدارها والغاز والمعالجة المسبقة وأساس الحساب. وتفيد ورقة المورد في التسجيل الأولي، أما الشروط الفعلية فتؤخذ من تقرير الاختبار الأصلي."
+            ],
+            [
+              "التتبع",
+              "ربط الرسم والدفعة وعينات الاختبار",
+              "يمكن استخدام رقم دفعة واحد لنتائج الأبعاد وBET، مع معرّف مستقل لكل عينة. اربط الأبعاد بالقطعة ورقم الرسم، وقيمة BET بهيئة العينة وموقع أخذها. إذا تغير الطول أو العرض فقط، راجع الرسم وكتلة القطعة المقدرة. وإذا تغير مصدر المادة أو تركيبها، فأعد تقييم مدى تمثيل التقرير لها. ميّز بين قيمة منشورة لصنف ونتيجة اختبار دفعة وشرط قبول متفق عليه. عند تقييم بديل، تحقق من الأبعاد والكتلة المساحية منفصلتين، واطلب تقرير BET قابلاً للمقارنة إذا كانت المواصفة تشترطه. وإذا ذكر سجل قديم مساحة السطح بلا وحدة، راجع عنوان العمود الأصلي."
+            ],
+            [
+              "التحقق من التطبيق",
+              "التحقق من الابتلال وأداء البطارية",
+              "المسامية هي نسبة حجم الفراغات إلى الحجم الكلي للعينة وفق تعريف القياس. ولا تعطي BET حجم الفراغات، لذا لا يثبت تساوي قيمها تساوي المسامية. يتأثر الابتلال بتلامس السائل وانتشاره ونفاذه. ولا تحدد BET وحدها زمن الابتلال أو تجانسه أو أداء البطارية. قيّم الابتلال في التجميع المقصود واختبر البطارية بالإلكتروليت المقرر وفق اختبارات المشروع."
+            ],
+            [
+              "أسئلة شائعة 1",
+              "هل ترفع القطعة الأكبر قيمة BET لكل غرام؟",
+              "تغطي القطعة الأكبر مساحة مستوية أوسع. ومع عينات ممثلة من لفة متجانسة وفي ظروف الاختبار نفسها، لا تؤدي زيادة أبعاد القطع وحدها إلى ارتفاع BET لكل غرام."
+            ],
+            [
+              "أسئلة شائعة 2",
+              "كيف تُقدّر كتلة قطعة فاصل واحدة؟",
+              "اضرب المساحة المستوية الصافية بالمتر المربع في الكتلة المساحية بالغرام لكل متر مربع. مثلاً، 0.02 متر مربع عند 200 غرام لكل متر مربع تعطي 4 غرامات. قدّر خسائر القص على حدة."
+            ],
+            [
+              "أسئلة شائعة 3",
+              "هل يثبت تساوي BET تماثل الابتلال؟",
+              "راجع أساس العينة وظروف الاختبار قبل مقارنة BET، ثم تحقق من الابتلال في التجميع المستهدف بالإلكتروليت المقرر."
+            ]
+          ],
+          "parameters": [],
+          "checklist": [
+            "مراجعة الرسم والمساحة الصافية",
+            "الكتلة المساحية المعتمدة",
+            "هيئة العينة ورقم الدفعة ومعرّفات العينات",
+            "طريقة BET وإصدارها والغاز والمعالجة المسبقة وأساس الحساب"
+          ],
+          "inquiry": [
+            "أرسل ظروف اختبار BET",
+            "شارك الرسم وبيانات العينة وظروف اختبار BET مع Viking Technology لمناقشة مواصفة فاصل AGM."
+          ],
+          "referenceNote": "الطبعة الثالثة من ISO 9277:2022 صدرت في 8 نوفمبر 2022. ويصف ملخصها العام مبدأ القياس والمواد التي ينطبق عليها. وتحمل ورقة Ahlstrom إشعار حقوق نشر لعام 2025 دون تاريخ إصدار مؤكد. تورد الصفحة الثانية الوحدات وأمثلة الأصناف. وراجع تقرير الاختبار الأصلي لتحديد إصدار الطريقة وظروف القياس.",
+          "references": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — الصفحة الثانية",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ],
+          "seoTitle": "مساحة BET ومساحة القطع في فواصل AGM",
+          "keywords": [
+            "المساحة السطحية النوعية BET",
+            "مساحة قطع فاصل AGM",
+            "الكتلة المساحية لفاصل AGM",
+            "ISO 9277:2022",
+            "امتزاز الغاز"
+          ]
         },
         "automotiveBatteryAhCca": {
           "title": "كيف نقرأ Ah وCCA على ملصق بطارية السيارة؟",
@@ -78046,6 +78620,1456 @@
             [
               "Essential characteristics for separators in valve-regulated lead–acid batteries (2002)",
               "https://www.sciencedirect.com/science/article/abs/pii/S0378775302003154"
+            ]
+          ]
+        }
+      }
+    },
+    "agmSeparatorBetSurfaceArea": {
+      "en": {
+        "nav": {
+          "company": "Company",
+          "products": "Products",
+          "applications": "Applications",
+          "quality": "Quality",
+          "resources": "Resources",
+          "contact": "Contact"
+        },
+        "language": "中文",
+        "homePath": "/",
+        "languagePath": "/zh/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "brandName": "Hubei Viking Technology Co., Ltd.",
+        "quote": "Request a Quote",
+        "hero": {
+          "eyebrow": "Separator Measurement",
+          "title": "AGM Separators: What Is the Difference Between BET Specific Surface Area and Cut-Piece Area?",
+          "subtitle": "Use the drawing for cut-piece footprint and the BET report for gas-accessible surface per gram. Keep the two records distinct in sampling, purchasing, and material review.",
+          "primary": "Request a Sample & Specification Match",
+          "secondary": "Send Your Battery Application",
+          "image": {
+            "src": "/images/articles/agm-bet-surface-area-hero-1600.webp",
+            "alt": "Illustration of an AGM separator sheet and magnified glass-fiber network",
+            "width": 1600,
+            "height": 1200,
+            "caption": "AI-generated illustration"
+          }
+        },
+        "intro": [
+          "An AGM separator drawing describes the footprint of a sheet. A BET report describes how much surface an adsorbing gas can access per gram under the test conditions. Each measurement supports a different decision."
+        ],
+        "sections": [
+          {
+            "eyebrow": "Cut-piece geometry",
+            "title": "Check the footprint against the drawing",
+            "text": "For a rectangular piece, multiply length by width. For notches or irregular edges, calculate net area according to the drawing. Count the flat footprint once when estimating material per piece. Calculate nesting yield separately, allowing for roll edges and cutting scrap."
+          },
+          {
+            "eyebrow": "Gas adsorption",
+            "title": "Read the BET result on its test basis",
+            "text": "The public summary of ISO 9277:2022 describes the physical gas adsorption method for determining the external and internal specific surface area of porous or dispersed solids. For an AGM sample the result is the area the adsorbing gas can reach per unit mass, including accessible internal surface. Gas, specimen preparation and analysis conditions matter. A larger piece from the same uniform roll covers more drawing area. With representative specimens and an aligned test basis, size alone does not increase BET specific surface area per gram."
+          },
+          {
+            "eyebrow": "Units and calculations",
+            "title": "Distinguish the units and calculations",
+            "text": "On page 2 of Ahlstrom’s Forticell AGM data sheet, BET is in m²/g, basis weight in g/m², air permeability in L/(m²·s), and acid wicking in mm/2 min. The denominator is mass for BET and flat sheet area for basis weight.\n\nNet flat area × basis weight estimates piece mass. A piece of 0.02 m² at 200 g/m² is about 4 g. Allow for cutting losses when issuing material. Representative BET × piece mass estimates total gas-accessible surface under the corresponding test conditions. Both areas use m², so give each field its full name.\n\nThe sheet lists 1.3 m²/g for SUP 13 0800 and SUP 13 1500, with basis weights of 130 and 255 g/m² respectively. Equal cut areas would yield different estimated masses. These published grades illustrate report reading. Grade selection depends on project requirements."
+          },
+          {
+            "eyebrow": "Specification review",
+            "title": "Match the record to the decision",
+            "text": "For assembly coverage check the drawing and tolerances. For material per piece use net cut area and basis weight. For comparison per gram use BET reports.\n\nA whole separator, a layer and an isolated raw material represent different sample bases. Align the test method and version, adsorbing gas, pretreatment and calculation basis. A supplier sheet helps with preliminary records. Use the underlying report for actual test conditions."
+          },
+          {
+            "eyebrow": "Traceability",
+            "title": "Keep drawing, lot and specimen identifiers",
+            "text": "Use a common material lot number and separate specimen identifiers for dimensions and BET. Link dimensions to the cut piece and drawing number. Link BET to sample form and sampling location. When only length or width changes, check the drawing and estimated piece mass. When source or composition changes, reassess whether the report is representative.\n\nLabel each value as a published grade value, a lot test result or an agreed acceptance requirement. During substitution, similar dimensions and estimated mass support assembly and material review. If BET is specified, require a comparable report and verify dimensions and basis weight separately. For older “surface area” entries with no unit, retrieve the original field name."
+          },
+          {
+            "eyebrow": "Application validation",
+            "title": "Validate wetting and battery performance separately",
+            "text": "Porosity is void volume divided by sample volume under the chosen definition. BET supplies no void-volume measurement, so equal BET values cannot establish equal porosity. Wetting concerns liquid contact, spreading and penetration. BET alone cannot determine wetting time, uniformity or battery performance. Assess wetting in the intended assembly and validate the battery using the intended electrolyte and project-specific tests."
+          },
+          {
+            "eyebrow": "FAQ 1",
+            "title": "Does a bigger cut piece increase BET per gram?",
+            "text": "A larger piece from a uniform roll covers more flat area. With representative samples and the same test conditions, larger cut dimensions alone do not increase the BET result per gram."
+          },
+          {
+            "eyebrow": "FAQ 2",
+            "title": "How do I estimate the mass of one separator piece?",
+            "text": "Multiply net flat cut area in m² by basis weight in g/m². For example, 0.02 m² × 200 g/m² = 4 g. Estimate nesting losses separately."
+          },
+          {
+            "eyebrow": "FAQ 3",
+            "title": "Can matching BET values establish equivalent wetting?",
+            "text": "No. Align the samples and test conditions to compare BET, then validate wetting in the intended assembly with the intended electrolyte."
+          }
+        ],
+        "parameters": [],
+        "formats": {
+          "eyebrow": "Roll vs Sheet",
+          "title": "Choose the supply format according to production workflow",
+          "items": [
+            [
+              "AGM separator rolls",
+              "Rolls are suitable for continuous production, further slitting and in-house cutting before assembly.",
+              "/images/viking-finished-separator-roll-900.webp",
+              "Finished AGM separator roll"
+            ],
+            [
+              "AGM separator sheets",
+              "Sheets are convenient for direct assembly, small batches, sample review and customized battery models.",
+              "/images/sheets1-900.webp",
+              "AGM separator sheets"
+            ]
+          ]
+        },
+        "checklist": {
+          "eyebrow": "Buyer Checklist",
+          "title": "Drawing and BET review checklist",
+          "text": "Bring the drawing and test basis together for the same material lot.",
+          "items": [
+            "Drawing revision and net cut area",
+            "Applicable basis weight",
+            "Sample form, lot and specimen identifiers",
+            "BET method version, gas, pretreatment and calculation basis"
+          ]
+        },
+        "related": {
+          "eyebrow": "Related Pages",
+          "title": "Continue with product and quality details",
+          "items": [
+            [
+              "Key AGM Separator Parameters",
+              "/blog/key-technical-parameters-of-agm-separator/"
+            ],
+            [
+              "AGM Separator Batch Consistency & Process Control",
+              "/blog/agm-separator-batch-consistency-and-process-control/"
+            ]
+          ]
+        },
+        "inquiry": {
+          "eyebrow": "Inquiry",
+          "title": "Send your BET test conditions",
+          "text": "Share your drawing, sample basis and BET conditions with Viking Technology to discuss your AGM separator specification.",
+          "checklist": [
+            "Drawing revision and net cut area",
+            "Applicable basis weight",
+            "Sample form, lot and specimen identifiers",
+            "BET method version, gas, pretreatment and calculation basis"
+          ],
+          "fields": {
+            "name": "Name",
+            "company": "Company",
+            "email": "Email",
+            "country": "Country",
+            "application": "Battery Application",
+            "message": "Message"
+          },
+          "placeholders": {
+            "message": "Drawing revision and net cut area / Applicable basis weight / Sample form, lot and specimen identifiers / BET method version, gas, pretreatment and calculation basis"
+          },
+          "submit": "Send Inquiry",
+          "submitting": "Sending...",
+          "required": "Please complete all required fields before submitting.",
+          "success": "Thank you. Your inquiry has been received. Our team will review it and respond soon.",
+          "failure": "Sorry, the inquiry could not be sent right now. Please try again later.",
+          "emailFallback": "Your email client has been opened with the inquiry details. Please send the email to complete your inquiry."
+        },
+        "footer": {
+          "description": "AGM glass fiber separator manufacturer serving lead-acid battery producers and trading partners worldwide.",
+          "wechat": "Official WeChat account",
+          "mobile": "Mobile website"
+        },
+        "references": {
+          "eyebrow": "Public source and scope",
+          "title": "Measurement standard and supplier data",
+          "text": "ISO 9277:2022 is the third edition, published November 8, 2022. Its public summary covers the principle and applicable solids. Ahlstrom’s sheet carries a 2025 copyright notice. The exact publication date is unconfirmed. Page 2 gives the units and published grade examples. Refer to the underlying report for the method version and test conditions.",
+          "items": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — page 2",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ]
+        }
+      },
+      "zh": {
+        "nav": {
+          "company": "公司",
+          "products": "产品",
+          "applications": "应用",
+          "quality": "质量",
+          "resources": "资料",
+          "contact": "联系"
+        },
+        "language": "EN",
+        "homePath": "/zh/",
+        "languagePath": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "brandName": "湖北维京科技有限公司",
+        "quote": "获取报价",
+        "hero": {
+          "eyebrow": "隔板检测与规格",
+          "title": "AGM 隔板的 BET 比表面积和裁片面积有什么区别？",
+          "subtitle": "用图纸确认裁片的平面面积，用 BET 报告比较单位质量的气体可达表面积。送样、采购和材料评审时应分别记录这两个量。",
+          "primary": "申请样品与规格匹配",
+          "secondary": "发送电池应用信息",
+          "image": {
+            "src": "/images/articles/agm-bet-surface-area-hero-1600.webp",
+            "alt": "AGM 隔板裁片与放大的玻璃纤维网络示意图",
+            "width": 1600,
+            "height": 1200,
+            "caption": "AI 示意图"
+          }
+        },
+        "intro": [
+          "AGM 隔板图纸上的裁片面积描述片材的平面覆盖范围。BET 报告中的比表面积描述在约定试验条件下，每克样品有多少表面可被吸附气体接触。两者分别服务于不同的判断。"
+        ],
+        "sections": [
+          {
+            "eyebrow": "裁片尺寸",
+            "title": "按图纸确认裁片面积",
+            "text": "矩形裁片面积为长乘宽。有缺口或不规则边缘时，按图计算净面积。估算单片用料时，平面面积只计一次。排版利用率另行核算，并计入卷材边料和裁切损耗。"
+          },
+          {
+            "eyebrow": "气体吸附",
+            "title": "结合测试条件解读 BET 结果",
+            "text": "ISO 9277:2022 的公开摘要介绍了利用物理气体吸附测定分散或多孔固体内外比表面积的方法。对于 AGM 隔板样品，结果表示单位质量中吸附气体可达的面积，包含气体能够到达的内部表面。吸附气体、制样和分析条件都会影响结果。同一均匀卷材上，较大的裁片覆盖范围更大。在试样有代表性、测试口径一致时，裁片变大本身不会提高每克的 BET 比表面积。"
+          },
+          {
+            "eyebrow": "单位与计算",
+            "title": "看清规格表的单位和计算口径",
+            "text": "Ahlstrom 的 Forticell AGM 数据表第 2 页中，BET 单位为 m²/g，定量为 g/m²，透气率为 L/(m²·s)，吸酸爬升为 mm/2 min。BET 的分母是样品质量，定量的分母是片材平面面积。\n\n用净裁片面积乘以适用定量可以估算单片质量。例如 0.02 m² × 200 g/m² = 4 g。领料还需计入裁切损耗。用有代表性的 BET 结果乘以单片质量，可估算对应试验条件下的总气体可达表面积。两种面积都用 m² 表示，应写全字段名。\n\n表中 SUP 13 0800 和 SUP 13 1500 的 BET 均为 1.3 m²/g，但定量分别为 130 和 255 g/m²，相同净裁片面积下估算质量不同。这两个供应商牌号用于说明读表方法，具体选型取决于项目要求。"
+          },
+          {
+            "eyebrow": "规格评审",
+            "title": "按判断目的选择记录",
+            "text": "判断装配覆盖范围时查图纸和公差，估算单片用料时用净裁片面积和定量，比较单位质量的气体可达表面时看 BET 报告。\n\n整张隔板、单独一层和分离的原材料是不同的试样对象。技术规格引用结果前，核对试验方法及版本、吸附气体、试样预处理和计算口径。供应商数据表可用于初步记录，具体条件以原始试验报告为准。"
+          },
+          {
+            "eyebrow": "批次追溯",
+            "title": "关联图纸、批号与试样编号",
+            "text": "尺寸检测和 BET 检测可共用材料批号，试样编号应分别记录。尺寸结果链接到裁片与图纸编号，BET 结果链接到送检试样形态与取样位置。仅调整长宽时，检查图纸和单片用料估算。材料来源或配方变化时，重新评估原报告是否仍有代表性。\n\n记录时区分公开牌号值、批次实测值和约定验收指标。评估替代材料时，相近的尺寸和估算质量有助于审查装配与用料。若设计规定了 BET，仍需对照可比报告，并单独核验尺寸和定量。旧记录仅写「表面积」而无单位时，应追查原始栏名。"
+          },
+          {
+            "eyebrow": "应用验证",
+            "title": "单独验证浸润与整电池表现",
+            "text": "孔隙率指按规定测量定义得到的孔隙体积占样品总体积的比例。BET 不提供孔隙体积，相同 BET 值不能证明孔隙率相同。浸润受液体与材料的接触、铺展和渗透影响。仅凭 BET 无法确定浸润时间、均匀性或电池表现。应在目标装配内评估浸润，并用指定电解液和项目试验验证整电池表现。"
+          },
+          {
+            "eyebrow": "常见问题 1",
+            "title": "裁片变大，BET 比表面积也会变大吗？",
+            "text": "均匀卷材的大裁片覆盖面积更大。试样有代表性且测试条件一致时，裁片尺寸变大本身不会提高单位质量的 BET 比表面积。"
+          },
+          {
+            "eyebrow": "常见问题 2",
+            "title": "怎么估算一片隔板的质量？",
+            "text": "用净裁片面积（m²）乘以定量（g/m²）。例如 0.02 m² × 200 g/m² = 4 g。排版和裁边损耗另行估算。"
+          },
+          {
+            "eyebrow": "常见问题 3",
+            "title": "BET 相同就能判断浸润表现一致吗？",
+            "text": "不能。先核对试样对象和测试口径以比较 BET，再在目标装配中用指定电解液验证浸润。"
+          }
+        ],
+        "parameters": [],
+        "formats": {
+          "eyebrow": "卷材与片材",
+          "title": "根据生产流程选择供应形式",
+          "items": [
+            [
+              "AGM 隔板卷材",
+              "卷材适合连续生产、进一步分切以及装配前的厂内裁切。",
+              "/images/viking-finished-separator-roll-900.webp",
+              "AGM 隔板成品卷"
+            ],
+            [
+              "AGM 隔板片材",
+              "片材适合直接装配、小批量需求、样品评估和定制电池型号。",
+              "/images/sheets1-900.webp",
+              "AGM 隔板片材"
+            ]
+          ]
+        },
+        "checklist": {
+          "eyebrow": "买家清单",
+          "title": "图纸与 BET 报告核对清单",
+          "text": "将同一材料批次的图纸与测试条件关联起来。",
+          "items": [
+            "图纸版本和净裁片面积",
+            "适用定量",
+            "试样形态、材料批号与试样编号",
+            "BET 方法版本、气体、预处理与计算口径"
+          ]
+        },
+        "related": {
+          "eyebrow": "相关页面",
+          "title": "继续查看产品和质量信息",
+          "items": [
+            [
+              "AGM 隔板关键技术参数",
+              "/zh/blog/key-technical-parameters-of-agm-separator/"
+            ],
+            [
+              "AGM 隔板批次一致性与过程控制",
+              "/zh/blog/agm-separator-batch-consistency-and-process-control/"
+            ]
+          ]
+        },
+        "inquiry": {
+          "eyebrow": "询盘",
+          "title": "提交 BET 试验条件",
+          "text": "请向维京科技提供图纸、试样形态及 BET 试验条件，以便讨论 AGM 隔板规格。",
+          "checklist": [
+            "图纸版本和净裁片面积",
+            "适用定量",
+            "试样形态、材料批号与试样编号",
+            "BET 方法版本、气体、预处理与计算口径"
+          ],
+          "fields": {
+            "name": "姓名",
+            "company": "公司",
+            "email": "邮箱",
+            "country": "国家/地区",
+            "application": "电池应用",
+            "message": "留言"
+          },
+          "placeholders": {
+            "message": "图纸版本和净裁片面积 / 适用定量 / 试样形态、材料批号与试样编号 / BET 方法版本、气体、预处理与计算口径"
+          },
+          "submit": "发送询盘",
+          "submitting": "发送中...",
+          "required": "请先填写所有必填字段。",
+          "success": "谢谢，您的询盘信息已收到，我们会尽快评估并回复。",
+          "failure": "抱歉，询盘暂时未能发送，请稍后再试。",
+          "emailFallback": "已为您打开邮件客户端并填入询盘内容，请发送邮件完成询盘。"
+        },
+        "footer": {
+          "description": "AGM 玻璃纤维隔板制造商，服务全球铅酸电池生产企业和贸易合作伙伴。",
+          "wechat": "官方微信公众号",
+          "mobile": "移动官网"
+        },
+        "references": {
+          "eyebrow": "公开来源与边界",
+          "title": "测量标准与供应商数据",
+          "text": "ISO 9277:2022 为第三版，于 2022 年 11 月 8 日发布。公开摘要说明了测量原理及适用材料。Ahlstrom 数据表标注 2025 年版权，具体发布日期尚未确认。第 2 页列出了单位和公开牌号示例。方法版本及试验条件请查原始报告。",
+          "items": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — 第 2 页",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ]
+        }
+      },
+      "vi": {
+        "nav": {
+          "company": "Công ty",
+          "products": "Sản phẩm",
+          "quality": "Chất lượng",
+          "resources": "Tài liệu",
+          "applications": "Ứng dụng",
+          "contact": "Liên hệ"
+        },
+        "language": "VI",
+        "homePath": "/vi/",
+        "languagePath": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "brandName": "Hubei Viking Technology Co., Ltd.",
+        "quote": "Yêu cầu mẫu",
+        "hero": {
+          "eyebrow": "Hướng dẫn kỹ thuật AGM",
+          "title": "Tấm ngăn AGM: Diện tích bề mặt riêng BET khác diện tích miếng cắt thế nào?",
+          "subtitle": "Đọc bản vẽ để xác định phần diện tích miếng cắt bao phủ và dùng báo cáo BET để so sánh diện tích khí tiếp cận được trên mỗi gam.",
+          "primary": "Yêu cầu mẫu và đối chiếu thông số",
+          "secondary": "Xem danh sách kiểm tra mua hàng",
+          "image": {
+            "src": "/images/articles/agm-bet-surface-area-hero-1600.webp",
+            "alt": "Hình minh họa do AI tạo: Tấm ngăn AGM: Diện tích bề mặt riêng BET khác diện tích miếng cắt thế nào?",
+            "width": 1600,
+            "height": 1200,
+            "caption": "Hình minh họa do AI tạo"
+          }
+        },
+        "intro": [
+          "Diện tích miếng cắt mô tả phần mặt phẳng tấm ngăn chiếm chỗ. BET đo bề mặt khí hấp phụ có thể tiếp cận trên một đơn vị khối lượng trong điều kiện thử.",
+          "Đọc bản vẽ để xác định phần diện tích miếng cắt bao phủ và dùng báo cáo BET để so sánh diện tích khí tiếp cận được trên mỗi gam."
+        ],
+        "sections": [
+          {
+            "eyebrow": "Kích thước cắt",
+            "title": "Xác định diện tích theo bản vẽ",
+            "text": "Với hình chữ nhật, lấy chiều dài nhân chiều rộng. Với mép phức tạp hoặc có rãnh, tính diện tích thuần theo bản vẽ. Chỉ tính diện tích phẳng một lần để ước tính vật liệu mỗi miếng. Tính hiệu suất xếp phôi riêng, kể cả mép cuộn và phế liệu cắt."
+          },
+          {
+            "eyebrow": "Hấp phụ khí",
+            "title": "Đọc BET cùng điều kiện thử",
+            "text": "Tóm tắt công khai của ISO 9277:2022 mô tả phép hấp phụ khí vật lý để xác định diện tích bề mặt riêng bên trong và bên ngoài của chất rắn phân tán hoặc xốp. Kết quả tấm ngăn bao gồm các bề mặt bên trong mà khí tiếp cận được trên mỗi đơn vị khối lượng. Loại khí, chuẩn bị mẫu và điều kiện phân tích ảnh hưởng đến kết quả. Trên cùng cuộn đồng đều, miếng lớn phủ diện tích phẳng lớn hơn. Với mẫu đại diện và cùng cơ sở thử, kích thước miếng cắt không tự làm tăng BET trên mỗi gam."
+          },
+          {
+            "eyebrow": "Đơn vị và phép tính",
+            "title": "Phân biệt đơn vị và phép tính",
+            "text": "Trang 2 tài liệu Forticell AGM của Ahlstrom dùng m²/g cho BET, g/m² cho định lượng, L/(m²·s) cho độ thấm khí và mm/2 min cho độ dâng axit. Mẫu số của BET là khối lượng, còn định lượng tính trên diện tích phẳng.\n\nNhân diện tích thuần với định lượng để ước tính khối lượng miếng. Ví dụ, 0.02 m² × 200 g/m² = 4 g. Khi cấp vật liệu, tính thêm hao hụt cắt. Nhân BET đại diện với khối lượng để ước tính tổng bề mặt khí tiếp cận dưới điều kiện tương ứng. Cả hai diện tích đều có đơn vị m² nên cần ghi tên trường đầy đủ.\n\nSUP 13 0800 và SUP 13 1500 cùng có BET 1.3 m²/g, nhưng định lượng lần lượt là 130 và 255 g/m². Hai cấp minh họa cách đọc bảng. Việc chọn cấp tùy dự án."
+          },
+          {
+            "eyebrow": "Rà soát quy cách",
+            "title": "Chọn hồ sơ phù hợp với quyết định",
+            "text": "Dùng bản vẽ và dung sai cho kích thước lắp, diện tích thuần và định lượng cho lượng vật liệu, báo cáo BET để so sánh trên mỗi gam. Tấm ngăn nguyên, một lớp và nguyên liệu tách riêng là các đối tượng khác nhau. Đối chiếu phương pháp, phiên bản, khí hấp phụ, tiền xử lý và cơ sở tính. Bảng nhà cung cấp hỗ trợ ghi chép sơ bộ. Lấy điều kiện thực tế từ báo cáo thử gốc."
+          },
+          {
+            "eyebrow": "Truy xuất",
+            "title": "Liên kết bản vẽ, lô và mẫu",
+            "text": "Có thể dùng chung mã lô và mã riêng cho từng mẫu thử. Gắn kết quả kích thước với miếng cắt và số bản vẽ, kết quả BET với dạng mẫu và vị trí lấy mẫu. Khi chỉ đổi chiều dài hoặc rộng, kiểm tra bản vẽ và khối lượng ước tính. Nếu đổi nguồn hay thành phần, đánh giá lại tính đại diện. Phân biệt giá trị công bố theo cấp, kết quả lô và chỉ tiêu nghiệm thu. Với vật liệu thay thế, đối chiếu riêng kích thước, định lượng và báo cáo BET nếu thiết kế quy định. Nếu hồ sơ cũ chỉ ghi diện tích bề mặt mà thiếu đơn vị, tra tiêu đề cột gốc."
+          },
+          {
+            "eyebrow": "Xác nhận ứng dụng",
+            "title": "Xác nhận thấm ướt và hiệu năng ắc quy",
+            "text": "Độ rỗng là tỷ lệ thể tích rỗng trong tổng thể tích mẫu theo định nghĩa phép đo. BET không cho thể tích rỗng nên BET bằng nhau chưa xác nhận độ rỗng bằng nhau. Thấm ướt phụ thuộc tiếp xúc, lan và thâm nhập của chất lỏng. BET riêng lẻ không xác định thời gian, độ đồng đều thấm ướt hay hiệu năng ắc quy. Đánh giá trong kết cấu lắp mục tiêu với điện dịch dự kiến và phép thử riêng của dự án."
+          },
+          {
+            "eyebrow": "Hỏi đáp 1",
+            "title": "Miếng cắt lớn có làm BET trên gam tăng không?",
+            "text": "Miếng lớn phủ diện tích lớn hơn. Với mẫu đại diện và điều kiện thử giống nhau, kích thước cắt lớn hơn không tự làm tăng BET trên gam."
+          },
+          {
+            "eyebrow": "Hỏi đáp 2",
+            "title": "Ước tính khối lượng một miếng thế nào?",
+            "text": "Nhân diện tích phẳng thuần theo m² với định lượng theo g/m². Ví dụ 0.02 m² × 200 g/m² = 4 g. Tính riêng hao hụt khi xếp phôi."
+          },
+          {
+            "eyebrow": "Hỏi đáp 3",
+            "title": "BET giống nhau có bảo đảm thấm ướt giống nhau không?",
+            "text": "Cần đối chiếu mẫu và điều kiện thử để so sánh BET, rồi xác nhận thấm ướt trong kết cấu dự kiến với điện dịch dự kiến."
+          }
+        ],
+        "parameters": [],
+        "formats": {
+          "eyebrow": "Dạng cung cấp",
+          "title": "Chọn dạng cuộn hoặc tấm theo quy trình sản xuất",
+          "items": [
+            [
+              "Tấm ngăn AGM dạng cuộn",
+              "Phù hợp dây chuyền liên tục, chia cuộn hoặc cắt nội bộ trước khi lắp ráp.",
+              "/images/viking-finished-separator-roll-900.webp",
+              "Tấm ngăn AGM dạng cuộn"
+            ],
+            [
+              "Tấm ngăn AGM dạng tấm",
+              "Phù hợp khi cần kích thước cắt sẵn để đơn giản hóa khâu chuẩn bị lắp ráp.",
+              "/images/sheets1-900.webp",
+              "Tấm ngăn AGM dạng tấm"
+            ]
+          ]
+        },
+        "checklist": {
+          "eyebrow": "Kiểm tra mua hàng",
+          "title": "Xác nhận yêu cầu trước khi lấy mẫu",
+          "text": "Thông tin rõ ràng giúp đánh giá mẫu và trao đổi thông số hiệu quả hơn.",
+          "items": [
+            "Bản vẽ và diện tích thuần",
+            "Định lượng áp dụng",
+            "Dạng mẫu, mã lô và mã mẫu",
+            "Phiên bản phương pháp BET, khí, tiền xử lý và cơ sở tính"
+          ]
+        },
+        "related": {
+          "eyebrow": "Tài liệu liên quan",
+          "title": "Tiếp tục đánh giá sản phẩm và nhà cung cấp",
+          "items": [
+            [
+              "Các thông số kỹ thuật chính của tấm ngăn AGM",
+              "/vi/blog/key-technical-parameters-of-agm-separator/"
+            ],
+            [
+              "Vì sao một lần kiểm tra đạt không chứng minh tấm ngăn AGM sẵn sàng cho sản xuất hàng loạt?",
+              "/vi/blog/agm-separator-batch-consistency-and-process-control/"
+            ]
+          ]
+        },
+        "inquiry": {
+          "eyebrow": "Trao đổi thông số",
+          "title": "Gửi điều kiện thử BET",
+          "text": "Chia sẻ bản vẽ, dạng mẫu và điều kiện BET với Viking Technology để trao đổi quy cách tấm ngăn AGM.",
+          "checklist": [
+            "Bản vẽ và diện tích thuần",
+            "Định lượng áp dụng",
+            "Dạng mẫu, mã lô và mã mẫu",
+            "Phiên bản phương pháp BET, khí, tiền xử lý và cơ sở tính"
+          ],
+          "placeholders": {
+            "message": "Bản vẽ và diện tích thuần, Định lượng áp dụng, Dạng mẫu, mã lô và mã mẫu, Phiên bản phương pháp BET, khí, tiền xử lý và cơ sở tính"
+          }
+        },
+        "footer": {
+          "description": "Tấm ngăn sợi thủy tinh AGM dạng cuộn và tấm cho nhà sản xuất ắc quy VRLA.",
+          "wechat": "Theo dõi tài khoản WeChat của Viking AGM",
+          "mobile": "Truy cập trang web Viking AGM trên điện thoại"
+        },
+        "references": {
+          "eyebrow": "Tài liệu kỹ thuật",
+          "title": "Nguồn dữ liệu và lưu ý",
+          "text": "ISO 9277:2022 là ấn bản thứ ba, phát hành ngày 8/11/2022. Tóm tắt nêu nguyên lý và phạm vi vật liệu. Bảng Ahlstrom ghi bản quyền 2025, chưa xác định ngày phát hành chính xác. Trang 2 nêu đơn vị và các cấp mẫu. Xem báo cáo thử gốc để biết phiên bản phương pháp và điều kiện thử.",
+          "items": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — trang 2",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ]
+        }
+      },
+      "ko": {
+        "nav": {
+          "company": "회사",
+          "products": "제품",
+          "quality": "품질",
+          "resources": "자료",
+          "applications": "응용 분야",
+          "contact": "문의"
+        },
+        "language": "KO",
+        "homePath": "/ko/",
+        "languagePath": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "brandName": "Hubei Viking Technology Co., Ltd.",
+        "quote": "샘플 요청",
+        "hero": {
+          "eyebrow": "AGM 분리막 기술 가이드",
+          "title": "AGM 분리판의 BET 비표면적과 재단 면적은 어떻게 다를까요?",
+          "subtitle": "재단 면적은 도면으로 확인하고, 질량당 기체 접근 가능 표면적은 BET 성적서로 비교합니다.",
+          "primary": "샘플 및 사양 검토 요청",
+          "secondary": "구매 체크리스트 보기",
+          "image": {
+            "src": "/images/articles/agm-bet-surface-area-hero-1600.webp",
+            "alt": "AI 생성 개념도: AGM 분리판의 BET 비표면적과 재단 면적은 어떻게 다를까요?",
+            "width": 1600,
+            "height": 1200,
+            "caption": "AI 생성 개념도"
+          }
+        },
+        "intro": [
+          "재단 도면은 분리판 한 장이 차지하는 평면 범위를 나타냅니다. BET 비표면적은 시험 조건에서 흡착 기체가 접근할 수 있는 표면을 단위 질량당 나타냅니다.",
+          "재단 면적은 도면으로 확인하고, 질량당 기체 접근 가능 표면적은 BET 성적서로 비교합니다."
+        ],
+        "sections": [
+          {
+            "eyebrow": "재단 치수",
+            "title": "도면으로 재단 면적 확인",
+            "text": "직사각형은 길이와 폭을 곱합니다. 홈이나 불규칙한 가장자리가 있으면 도면에서 순면적을 구합니다. 장당 재료량에는 평면 면적을 한 번만 반영합니다. 배치 수율은 롤 가장자리와 재단 손실을 포함해 별도로 계산합니다."
+          },
+          {
+            "eyebrow": "기체 흡착",
+            "title": "시험 조건과 함께 BET 읽기",
+            "text": "ISO 9277:2022의 공개 요약은 물리적 기체 흡착으로 다공성 또는 분산 고체의 외부 및 내부 비표면적을 구하는 방법을 설명합니다. 분리판 결과에는 기체가 도달할 수 있는 내부 표면도 질량 기준으로 포함됩니다. 흡착 기체, 시료 준비와 분석 조건에 영향을 받습니다. 균일한 같은 롤의 큰 재단품은 평면 면적이 더 넓습니다. 대표 시료와 동일한 시험 기준을 사용하면 재단 크기 자체가 g당 BET를 높이지 않습니다."
+          },
+          {
+            "eyebrow": "단위와 계산",
+            "title": "단위와 계산 구분",
+            "text": "Ahlstrom Forticell AGM 자료 2쪽에서 BET는 m²/g, 평량은 g/m², 통기도는 L/(m²·s), 산 흡상은 mm/2 min입니다. BET의 분모는 질량이고 평량의 분모는 평면 면적입니다.\n\n순재단 면적에 평량을 곱하면 장당 질량을 추정할 수 있습니다. 예를 들어 0.02 m² × 200 g/m² = 4 g입니다. 재료 투입량에는 재단 손실을 고려합니다. 대표 BET에 장당 질량을 곱하면 해당 시험 조건의 총 기체 접근 가능 표면적을 추정합니다. 두 면적의 단위가 모두 m²이므로 항목명을 구체적으로 적습니다.\n\nSUP 13 0800과 SUP 13 1500은 BET가 1.3 m²/g으로 같지만 평량은 각각 130, 255 g/m²입니다. 두 등급은 표 읽기 예시이며 선정은 프로젝트 요구사항에 따릅니다."
+          },
+          {
+            "eyebrow": "사양 검토",
+            "title": "판단 목적에 맞는 기록 선택",
+            "text": "조립 범위에는 도면과 공차, 장당 재료에는 순면적과 평량, g당 표면 비교에는 BET 성적서를 사용합니다. 분리판 전체, 개별 층, 분리한 원재료는 서로 다른 시료입니다. 시험법과 버전, 흡착 기체, 전처리 및 산출 기준을 맞춥니다. 공급사 자료는 예비 기록에 활용하고 구체적인 조건은 원 시험 성적서를 확인합니다."
+          },
+          {
+            "eyebrow": "추적 관리",
+            "title": "도면 번호와 로트 및 시편 연결",
+            "text": "치수와 BET에 동일한 재료 로트 번호와 별도의 시편 번호를 기록할 수 있습니다. 치수는 재단품 및 도면 번호에, BET는 시료 형태 및 채취 위치에 연결합니다. 길이와 폭만 바뀌면 도면과 장당 질량 추정치를 확인합니다. 원료 출처나 조성이 바뀌면 성적서의 대표성을 다시 확인합니다. 공개 등급값, 로트 시험값, 합의된 합격 기준을 구분합니다. 대체재의 조립과 소요량은 치수 및 평량을 따로 검토하고, BET가 지정되어 있으면 비교 가능한 성적서를 확인합니다. 예전 기록에 단위 없이 표면적만 있으면 원래 열 제목을 확인합니다."
+          },
+          {
+            "eyebrow": "적용 검증",
+            "title": "젖음과 배터리 성능을 별도 검증",
+            "text": "기공률은 정해진 측정 정의에 따른 시료 전체 부피 중 빈 공간의 비율입니다. BET는 기공 부피를 제공하지 않으므로 같은 BET가 같은 기공률을 뜻하지 않습니다. 젖음은 액체의 접촉, 퍼짐, 침투에 영향을 받습니다. BET만으로 젖는 시간과 균일성 또는 배터리 성능을 판단할 수 없습니다. 목표 조립체에서 젖음을 평가하고 지정 전해액과 프로젝트별 시험으로 배터리를 검증합니다."
+          },
+          {
+            "eyebrow": "자주 묻는 질문 1",
+            "title": "재단품이 커지면 g당 BET도 높아지나요?",
+            "text": "같은 균일 롤에서는 평면 면적이 늘어납니다. 대표 시료와 같은 시험 조건에서 재단품 크기 자체는 g당 BET를 높이지 않습니다."
+          },
+          {
+            "eyebrow": "자주 묻는 질문 2",
+            "title": "분리판 한 장의 질량은 어떻게 추정하나요?",
+            "text": "순재단 면적 m²에 평량 g/m²를 곱합니다. 예를 들어 0.02 m² × 200 g/m² = 4 g입니다. 재단 손실은 따로 추정합니다."
+          },
+          {
+            "eyebrow": "자주 묻는 질문 3",
+            "title": "BET가 같으면 젖음도 같나요?",
+            "text": "시료 및 시험 기준을 맞춰 BET를 비교한 뒤 지정 전해액을 사용한 목표 조립체에서 젖음을 검증해야 합니다."
+          }
+        ],
+        "parameters": [],
+        "formats": {
+          "eyebrow": "공급 형태",
+          "title": "생산 공정에 맞는 롤 또는 시트 선택",
+          "items": [
+            [
+              "AGM 분리막 롤",
+              "연속 생산, 슬리팅 또는 조립 전 사내 절단에 적합합니다.",
+              "/images/viking-finished-separator-roll-900.webp",
+              "AGM 분리막 롤"
+            ],
+            [
+              "AGM 분리막 시트",
+              "절단된 규격으로 공급하여 조립 준비를 단순화할 때 적합합니다.",
+              "/images/sheets1-900.webp",
+              "AGM 분리막 시트"
+            ]
+          ]
+        },
+        "checklist": {
+          "eyebrow": "구매 확인",
+          "title": "샘플 전에 요구사항 확인",
+          "text": "명확한 정보는 샘플 평가와 사양 협의를 더 효율적으로 만듭니다.",
+          "items": [
+            "도면 개정과 순재단 면적",
+            "적용 평량",
+            "시료 형태, 로트 및 시편 번호",
+            "BET 시험법 버전, 기체, 전처리 및 산출 기준"
+          ]
+        },
+        "related": {
+          "eyebrow": "관련 자료",
+          "title": "제품 및 공급업체 평가 계속하기",
+          "items": [
+            [
+              "AGM 분리막의 핵심 기술 파라미터",
+              "/ko/blog/key-technical-parameters-of-agm-separator/"
+            ],
+            [
+              "한 번의 합격 시험만으로 AGM 분리막의 양산 적합성을 판단할 수 없는 이유",
+              "/ko/blog/agm-separator-batch-consistency-and-process-control/"
+            ]
+          ]
+        },
+        "inquiry": {
+          "eyebrow": "사양 협의",
+          "title": "BET 시험 조건 보내기",
+          "text": "도면과 시료 기준, BET 시험 조건을 Viking Technology에 보내 AGM 분리판 사양을 협의하세요.",
+          "checklist": [
+            "도면 개정과 순재단 면적",
+            "적용 평량",
+            "시료 형태, 로트 및 시편 번호",
+            "BET 시험법 버전, 기체, 전처리 및 산출 기준"
+          ],
+          "placeholders": {
+            "message": "도면 개정과 순재단 면적, 적용 평량, 시료 형태, 로트 및 시편 번호, BET 시험법 버전, 기체, 전처리 및 산출 기준"
+          }
+        },
+        "footer": {
+          "description": "VRLA 배터리 제조사를 위한 롤 및 시트형 AGM 유리섬유 분리막.",
+          "wechat": "Viking AGM WeChat 공식 계정",
+          "mobile": "모바일에서 Viking AGM 웹사이트 방문"
+        },
+        "references": {
+          "eyebrow": "기술 자료",
+          "title": "데이터 출처 및 안내",
+          "text": "ISO 9277:2022는 2022년 11월 8일 발행된 제3판입니다. 공개 요약은 원리와 적용 재료를 설명합니다. Ahlstrom 자료의 저작권 표기는 2025년이며 정확한 발행일은 미확인입니다. 2쪽에 단위와 등급 예시가 있습니다. 시험법 버전 및 조건은 원 시험 성적서를 확인하세요.",
+          "items": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — 2쪽",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ]
+        }
+      },
+      "ja": {
+        "nav": {
+          "company": "会社",
+          "products": "製品",
+          "quality": "品質",
+          "resources": "資料",
+          "applications": "用途",
+          "contact": "お問い合わせ"
+        },
+        "language": "JA",
+        "homePath": "/ja/",
+        "languagePath": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "brandName": "Hubei Viking Technology Co., Ltd.",
+        "quote": "サンプル依頼",
+        "hero": {
+          "eyebrow": "AGMセパレーター技術ガイド",
+          "title": "AGMセパレーターのBET比表面積と裁断片面積の違い",
+          "subtitle": "裁断片の平面面積は図面で確認し、質量当たりのガスが到達できる表面積はBET試験報告書で比較します。",
+          "primary": "サンプル・仕様確認を依頼",
+          "secondary": "購買チェックリストを見る",
+          "image": {
+            "src": "/images/articles/agm-bet-surface-area-hero-1600.webp",
+            "alt": "AI生成イメージ: AGMセパレーターのBET比表面積と裁断片面積の違い",
+            "width": 1600,
+            "height": 1200,
+            "caption": "AI生成イメージ"
+          }
+        },
+        "intro": [
+          "図面の裁断片面積は部材の平面的な占有範囲を表します。BET比表面積は試験条件下で吸着ガスが到達できる表面を単位質量当たりで表します。",
+          "裁断片の平面面積は図面で確認し、質量当たりのガスが到達できる表面積はBET試験報告書で比較します。"
+        ],
+        "sections": [
+          {
+            "eyebrow": "裁断寸法",
+            "title": "図面に基づいて裁断片の面積を求める",
+            "text": "長方形は長さと幅を掛けます。切り欠きや不規則な縁がある場合は図面に従って正味面積を求めます。一枚当たりの材料量を見積もる際、平面面積は一回分だけ計上します。取り都合や歩留まりは、原反の端材と裁断くずを含めて別に計算します。"
+          },
+          {
+            "eyebrow": "ガス吸着",
+            "title": "試験条件とともにBETを読む",
+            "text": "ISO 9277:2022の公開概要は、物理的ガス吸着で分散性または多孔質の固体の内外の比表面積を測定する方法を示しています。セパレーターの結果は、ガスが到達できる内部表面を含む質量当たりの面積です。ガスの種類、試料調製、解析条件の影響を受けます。同じ均一な原反から大きく切ると平面面積が増えます。代表性のある試料と同じ試験条件であれば、裁断寸法が大きいだけでg当たりのBETが高くなるわけではありません。"
+          },
+          {
+            "eyebrow": "単位と計算",
+            "title": "単位と計算の意味を区別する",
+            "text": "AhlstromのForticell AGM資料の2ページではBETをm²/g、坪量をg/m²、通気度をL/(m²·s)、吸酸上昇をmm/2 minで示しています。BETは質量当たり、坪量は平面面積当たりです。\n\n正味面積に坪量を掛けると一枚の推定質量が出ます。例えば0.02 m² × 200 g/m² = 4 gです。出庫量には裁断ロスも見込みます。代表性のあるBET値に一枚の質量を掛けると、その試験条件でのガス到達可能な総表面積を推定できます。両方ともm²で示すので項目名を省略しません。\n\nSUP 13 0800とSUP 13 1500はともに1.3 m²/gですが、坪量はそれぞれ130と255 g/m²です。同じ裁断面積でも推定質量は異なります。これらは表の読み方の例であり、品種選定には案件の要件を用います。"
+          },
+          {
+            "eyebrow": "仕様審査",
+            "title": "判断に応じて記録を使い分ける",
+            "text": "組み付け範囲は図面と公差、一枚当たりの材料量は正味面積と坪量、質量当たりの表面積はBET報告書を参照します。セパレーター全体、単層、分離した原材料は別の試料です。試験方法と版、吸着ガス、前処理、算出の基準をそろえます。供給元の資料は初期整理に使い、具体的な条件は元の試験報告書で確認します。"
+          },
+          {
+            "eyebrow": "トレーサビリティ",
+            "title": "図面とロット及び試料をひも付ける",
+            "text": "寸法とBETは材料ロット番号を共通にし、試料番号を分けられます。寸法は裁断片と図面番号、BETは試料形態と採取位置に結び付けます。長さや幅だけが変わるなら図面と推定質量を再確認します。調達先や組成が変わるなら従来データの代表性を再評価します。公開グレード値、ロット試験値、合意した受入値を区別します。代替材は寸法と坪量を別々に確認し、BET指定がある場合は比較可能な試験報告書も確認します。旧記録に単位なしで表面積とだけあれば、元の欄名を確認します。"
+          },
+          {
+            "eyebrow": "適用確認",
+            "title": "濡れ性と電池性能を個別に検証する",
+            "text": "空隙率は測定上の定義に従う試料全体に占める空隙体積の比率です。BETは空隙体積を示さないため、同じ値から同じ空隙率は判断できません。濡れには液体の接触、広がり、浸透が関わります。BETだけで濡れ時間、均一性、電池性能は決まりません。対象の組み付け状態で濡れを評価し、指定電解液と案件固有の試験で電池を検証します。"
+          },
+          {
+            "eyebrow": "よくある質問 1",
+            "title": "裁断片を大きくするとg当たりのBETは増えますか？",
+            "text": "均一な原反では大きい片ほど平面面積が広くなります。代表試料と同じ試験条件なら、寸法の変更だけではg当たりのBETは増えません。"
+          },
+          {
+            "eyebrow": "よくある質問 2",
+            "title": "一枚当たりの質量はどう見積もりますか？",
+            "text": "正味平面面積（m²）に坪量（g/m²）を掛けます。例えば0.02 m² × 200 g/m² = 4 gです。裁断ロスは別に見積もります。"
+          },
+          {
+            "eyebrow": "よくある質問 3",
+            "title": "BETが同じなら濡れ方も同じですか？",
+            "text": "試料と試験条件を合わせてBETを比較したうえで、対象の組み付け状態と指定電解液で濡れを検証します。"
+          }
+        ],
+        "parameters": [],
+        "formats": {
+          "eyebrow": "供給形状",
+          "title": "生産工程に合わせてロールまたはシートを選択",
+          "items": [
+            [
+              "AGMセパレーターロール",
+              "連続生産、スリット、組立前の社内裁断に適しています。",
+              "/images/viking-finished-separator-roll-900.webp",
+              "AGMセパレーターロール"
+            ],
+            [
+              "AGMセパレーターシート",
+              "裁断済み寸法で供給し、組立準備を簡素化する場合に適しています。",
+              "/images/sheets1-900.webp",
+              "AGMセパレーターシート"
+            ]
+          ]
+        },
+        "checklist": {
+          "eyebrow": "購買確認",
+          "title": "サンプル前に要求事項を確認",
+          "text": "情報を明確にすると、サンプル評価と仕様協議が効率化します。",
+          "items": [
+            "図面の版と正味面積",
+            "適用する坪量",
+            "試料形態、ロットと試料番号",
+            "BET試験法の版、ガス、前処理と算出基準"
+          ]
+        },
+        "related": {
+          "eyebrow": "関連資料",
+          "title": "製品・サプライヤー評価を続ける",
+          "items": [
+            [
+              "AGMセパレーターの主要技術特性",
+              "/ja/blog/key-technical-parameters-of-agm-separator/"
+            ],
+            [
+              "一回の合格試験だけではAGMセパレーターの量産適性を判断できない理由",
+              "/ja/blog/agm-separator-batch-consistency-and-process-control/"
+            ]
+          ]
+        },
+        "inquiry": {
+          "eyebrow": "仕様相談",
+          "title": "BET試験条件をお知らせください",
+          "text": "図面、試料条件、BET試験条件をViking Technologyにお送りいただき、AGMセパレーターの仕様をご相談ください。",
+          "checklist": [
+            "図面の版と正味面積",
+            "適用する坪量",
+            "試料形態、ロットと試料番号",
+            "BET試験法の版、ガス、前処理と算出基準"
+          ],
+          "placeholders": {
+            "message": "図面の版と正味面積, 適用する坪量, 試料形態、ロットと試料番号, BET試験法の版、ガス、前処理と算出基準"
+          }
+        },
+        "footer": {
+          "description": "VRLA電池メーカー向けロール・シート形状のAGMガラス繊維セパレーター。",
+          "wechat": "Viking AGM WeChat公式アカウント",
+          "mobile": "モバイルでViking AGMサイトを表示"
+        },
+        "references": {
+          "eyebrow": "技術資料",
+          "title": "データ出典と注記",
+          "text": "ISO 9277:2022は2022年11月8日発行の第3版です。公開概要は測定原理と適用対象を示します。Ahlstrom資料は2025年著作権表記で、正確な発行日は未確認です。単位とグレード例は2ページを、試験法の版や条件は元の報告書を参照してください。",
+          "items": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — 2ページ",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ]
+        }
+      },
+      "es": {
+        "nav": {
+          "company": "Empresa",
+          "products": "Productos",
+          "quality": "Calidad",
+          "resources": "Recursos",
+          "applications": "Aplicaciones",
+          "contact": "Contacto"
+        },
+        "language": "ES",
+        "homePath": "/es/",
+        "languagePath": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "brandName": "Hubei Viking Technology Co., Ltd.",
+        "quote": "Solicitar muestra",
+        "hero": {
+          "eyebrow": "Guía técnica de separadores AGM",
+          "title": "Separadores AGM: diferencia entre la superficie específica BET y el área de la pieza cortada",
+          "subtitle": "El plano indica el área plana de corte. El informe BET permite comparar la superficie accesible al gas por gramo en las condiciones de ensayo.",
+          "primary": "Solicitar muestra y revisión de especificaciones",
+          "secondary": "Ver lista de compra",
+          "image": {
+            "src": "/images/articles/agm-bet-surface-area-hero-1600.webp",
+            "alt": "Ilustración generada por IA: Separadores AGM: diferencia entre la superficie específica BET y el área de la pieza cortada",
+            "width": 1600,
+            "height": 1200,
+            "caption": "Ilustración generada por IA"
+          }
+        },
+        "intro": [
+          "El área de corte describe la huella plana del separador. La superficie específica BET expresa cuánta superficie puede alcanzar un gas adsorbente por unidad de masa bajo las condiciones declaradas. Cada dato responde a una decisión distinta.",
+          "El plano indica el área plana de corte. El informe BET permite comparar la superficie accesible al gas por gramo en las condiciones de ensayo."
+        ],
+        "sections": [
+          {
+            "eyebrow": "Geometría de corte",
+            "title": "Calcular la superficie de corte según el plano",
+            "text": "Para un rectángulo se multiplica el largo por el ancho. Si hay muescas o bordes irregulares, se calcula el área neta conforme al plano. Para estimar el material por pieza se cuenta la huella plana una vez. El aprovechamiento de corte se calcula aparte, incluyendo bordes de la bobina y recortes."
+          },
+          {
+            "eyebrow": "Adsorción de gas",
+            "title": "Interpretar BET en sus condiciones de ensayo",
+            "text": "El resumen público de ISO 9277:2022 describe la adsorción física de gas para medir la superficie específica interna y externa de sólidos porosos o dispersos. El valor del separador incluye las superficies internas accesibles al gas por unidad de masa. Influyen el gas, la preparación de la muestra y las condiciones de análisis. Una pieza mayor de una bobina uniforme tiene mayor huella. Si las muestras son representativas y la base de ensayo coincide, cortarla más grande no aumenta por sí solo el BET por gramo."
+          },
+          {
+            "eyebrow": "Unidades y cálculos",
+            "title": "Leer las unidades y separar los cálculos",
+            "text": "La página 2 de la ficha Forticell AGM de Ahlstrom usa m²/g para BET, g/m² para gramaje, L/(m²·s) para permeabilidad al aire y mm/2 min para ascenso capilar del ácido. El denominador de BET es masa. El del gramaje es área plana.\n\nÁrea neta × gramaje estima la masa de una pieza, por ejemplo 0.02 m² × 200 g/m² = 4 g. Al preparar material hay que incluir la merma. Un BET representativo multiplicado por la masa estima la superficie total accesible al gas en ese ensayo. Ambas áreas se expresan en m². Identifique cada campo por su nombre completo.\n\nSUP 13 0800 y SUP 13 1500 tienen un BET publicado de 1.3 m²/g, con gramajes de 130 y 255 g/m², respectivamente. Con áreas de corte iguales, las masas estimadas difieren. Son ejemplos de lectura. La selección depende de la aplicación."
+          },
+          {
+            "eyebrow": "Revisión de la especificación",
+            "title": "Elegir el registro según la decisión",
+            "text": "Para la cobertura en el montaje, consulte plano y tolerancias. Para el consumo unitario, use área neta y gramaje. Para comparar superficies por gramo, use los informes BET. El separador completo, una capa y una materia prima aislada representan muestras distintas. Alinee método y versión, gas, pretratamiento y base de cálculo. La ficha permite un registro preliminar. Consulte el informe original para las condiciones efectivas."
+          },
+          {
+            "eyebrow": "Trazabilidad",
+            "title": "Vincular el plano, el lote y las probetas",
+            "text": "Use un lote común y un identificador para cada probeta. Vincule las dimensiones a la pieza y el número de plano, y BET a la forma y al punto de muestreo. Si solo varía el largo o el ancho, revise el plano y la masa estimada. Si cambia la fuente o la composición, compruebe la representatividad del informe. Distinga el dato publicado de un grado, el resultado del lote y el criterio de aceptación pactado. En una sustitución, revise dimensiones y gramaje por separado. Si el diseño exige BET, solicite un informe comparable. Para registros antiguos sin unidad, consulte el encabezado original."
+          },
+          {
+            "eyebrow": "Validación de la aplicación",
+            "title": "Validar por separado la humectación y la batería",
+            "text": "La porosidad es la fracción del volumen de la muestra ocupada por huecos bajo una definición de ensayo. BET no mide ese volumen, por lo que un mismo BET no demuestra igual porosidad. En la humectación intervienen el contacto, la extensión y la penetración del líquido. BET por sí solo no determina el tiempo de humectación, su uniformidad ni el rendimiento de la batería. Evalúe el montaje previsto con su electrolito y valide la batería con los ensayos del proyecto."
+          },
+          {
+            "eyebrow": "Preguntas frecuentes 1",
+            "title": "¿Una pieza mayor aumenta el BET por gramo?",
+            "text": "En una bobina uniforme la huella aumenta. Con muestras representativas y las mismas condiciones de ensayo, un tamaño de corte mayor no aumenta por sí solo el BET por gramo."
+          },
+          {
+            "eyebrow": "Preguntas frecuentes 2",
+            "title": "¿Cómo se estima la masa de una pieza?",
+            "text": "Multiplique el área neta en m² por el gramaje en g/m². Por ejemplo, 0.02 m² × 200 g/m² = 4 g. Calcule las mermas por separado."
+          },
+          {
+            "eyebrow": "Preguntas frecuentes 3",
+            "title": "¿Igual BET implica la misma humectación?",
+            "text": "Alinee las muestras y condiciones para comparar BET. Después valide la humectación en el montaje previsto con el electrolito correspondiente."
+          }
+        ],
+        "parameters": [],
+        "formats": {
+          "eyebrow": "Formato de suministro",
+          "title": "Elegir rollo o lámina según el proceso",
+          "items": [
+            [
+              "Rollos de separador AGM",
+              "Adecuados para producción continua, corte longitudinal o corte interno antes del montaje.",
+              "/images/viking-finished-separator-roll-900.webp",
+              "Rollos de separador AGM"
+            ],
+            [
+              "Láminas de separador AGM",
+              "Adecuadas cuando se requieren dimensiones precortadas para simplificar el montaje.",
+              "/images/sheets1-900.webp",
+              "Láminas de separador AGM"
+            ]
+          ]
+        },
+        "checklist": {
+          "eyebrow": "Revisión de compra",
+          "title": "Confirmar requisitos antes de la muestra",
+          "text": "La información clara mejora la evaluación de muestras y la revisión de especificaciones.",
+          "items": [
+            "Revisión del plano y área neta",
+            "Gramaje aplicable",
+            "Forma de muestra, lote e identificador",
+            "Método BET y versión, gas, pretratamiento y base de cálculo"
+          ]
+        },
+        "related": {
+          "eyebrow": "Recursos relacionados",
+          "title": "Continuar la evaluación de producto y proveedor",
+          "items": [
+            [
+              "Parámetros técnicos clave del separador AGM",
+              "/es/blog/key-technical-parameters-of-agm-separator/"
+            ],
+            [
+              "Por qué una prueba aprobada no demuestra que un separador AGM esté listo para producción en serie",
+              "/es/blog/agm-separator-batch-consistency-and-process-control/"
+            ]
+          ]
+        },
+        "inquiry": {
+          "eyebrow": "Conversación técnica",
+          "title": "Envíe sus condiciones de ensayo BET",
+          "text": "Comparta el plano, la forma de la muestra y las condiciones de ensayo con Viking Technology para revisar la especificación del separador AGM.",
+          "checklist": [
+            "Revisión del plano y área neta",
+            "Gramaje aplicable",
+            "Forma de muestra, lote e identificador",
+            "Método BET y versión, gas, pretratamiento y base de cálculo"
+          ],
+          "placeholders": {
+            "message": "Revisión del plano y área neta, Gramaje aplicable, Forma de muestra, lote e identificador, Método BET y versión, gas, pretratamiento y base de cálculo"
+          }
+        },
+        "footer": {
+          "description": "Separadores AGM de fibra de vidrio en rollos y láminas para fabricantes de baterías VRLA.",
+          "wechat": "Cuenta oficial de Viking AGM en WeChat",
+          "mobile": "Visitar Viking AGM desde el móvil"
+        },
+        "references": {
+          "eyebrow": "Referencia técnica",
+          "title": "Fuente de datos y nota",
+          "text": "ISO 9277:2022, tercera edición, se publicó el 8 de noviembre de 2022. Su resumen describe el principio y los materiales cubiertos. La ficha de Ahlstrom lleva un aviso de derechos de 2025 y se desconoce la fecha exacta de publicación. La página 2 da las unidades y los grados de ejemplo. Consulte el informe original para la versión del método y las condiciones.",
+          "items": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — página 2",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ]
+        }
+      },
+      "pt": {
+        "nav": {
+          "company": "Empresa",
+          "products": "Produtos",
+          "quality": "Qualidade",
+          "resources": "Recursos",
+          "applications": "Aplicações",
+          "contact": "Contato"
+        },
+        "language": "PT",
+        "homePath": "/pt/",
+        "languagePath": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "brandName": "Hubei Viking Technology Co., Ltd.",
+        "quote": "Solicitar amostra",
+        "hero": {
+          "eyebrow": "Guia técnico de separadores AGM",
+          "title": "Separadores AGM: diferença entre área superficial específica BET e área da peça cortada",
+          "subtitle": "Use o desenho para a área plana de corte e o relatório BET para comparar a superfície acessível ao gás por grama nas condições de ensaio.",
+          "primary": "Solicitar amostra e análise de especificações",
+          "secondary": "Ver checklist de compra",
+          "image": {
+            "src": "/images/articles/agm-bet-surface-area-hero-1600.webp",
+            "alt": "Ilustração gerada por IA: Separadores AGM: diferença entre área superficial específica BET e área da peça cortada",
+            "width": 1600,
+            "height": 1200,
+            "caption": "Ilustração gerada por IA"
+          }
+        },
+        "intro": [
+          "A área da peça cortada descreve a cobertura plana da chapa. A área superficial específica BET expressa quanto da superfície está acessível ao gás adsorvente por unidade de massa nas condições declaradas. Cada dado apoia uma decisão diferente.",
+          "Use o desenho para a área plana de corte e o relatório BET para comparar a superfície acessível ao gás por grama nas condições de ensaio."
+        ],
+        "sections": [
+          {
+            "eyebrow": "Geometria de corte",
+            "title": "Calcular a área plana pelo desenho",
+            "text": "Para um retângulo, multiplique comprimento por largura. Para recortes ou bordas irregulares, calcule a área líquida pelo desenho. Conte a projeção plana uma vez ao estimar material por peça. Calcule separadamente o aproveitamento do corte, incluindo bordas da bobina e aparas."
+          },
+          {
+            "eyebrow": "Adsorção de gás",
+            "title": "Ler o BET nas condições do ensaio",
+            "text": "O resumo público da ISO 9277:2022 descreve a adsorção física de gás para determinar a área superficial específica externa e interna de sólidos dispersos ou porosos. No separador, o resultado inclui as superfícies internas alcançadas pelo gás por unidade de massa. O gás, a preparação da amostra e a análise influenciam o resultado. Uma peça maior da mesma bobina uniforme cobre mais área plana. Com amostras representativas e a mesma base de ensaio, aumentar a peça não eleva por si só o BET por grama."
+          },
+          {
+            "eyebrow": "Unidades e cálculos",
+            "title": "Distinguir unidades e cálculos",
+            "text": "Na página 2 da ficha Forticell AGM da Ahlstrom, BET está em m²/g, gramatura em g/m², permeabilidade ao ar em L/(m²·s) e ascensão capilar de ácido em mm/2 min. O denominador do BET é massa, enquanto o da gramatura é área plana.\n\nÁrea líquida × gramatura estima a massa por peça. Exemplo: 0,02 m² × 200 g/m² = 4 g. Inclua perdas no cálculo do material a liberar. BET representativo × massa estima a área total acessível ao gás no ensaio correspondente. Ambas as áreas têm unidade m². Identifique cada campo por extenso.\n\nSUP 13 0800 e SUP 13 1500 têm BET publicado de 1,3 m²/g e gramaturas de 130 e 255 g/m², respectivamente. Áreas de corte iguais geram massas estimadas diferentes. Os graus ilustram a leitura da ficha. A seleção depende dos requisitos do projeto."
+          },
+          {
+            "eyebrow": "Revisão da especificação",
+            "title": "Relacionar decisão e registro",
+            "text": "Para cobertura na montagem, use desenho e tolerâncias. Para consumo por peça, use área líquida e gramatura. Para comparar por grama, consulte os relatórios BET. Separador completo, camada isolada e matéria-prima são bases amostrais distintas. Alinhe método, versão, gás, pré-tratamento e base de cálculo. A ficha serve de registro inicial. Consulte o relatório original para as condições do ensaio."
+          },
+          {
+            "eyebrow": "Rastreabilidade",
+            "title": "Rastrear desenho, lote e corpos de prova",
+            "text": "Use o mesmo lote para dimensões e BET, com identificadores distintos de amostras. Relacione dimensões à peça e ao número do desenho, e BET à forma da amostra e ao local de coleta. Ao mudar apenas comprimento ou largura, verifique o desenho e a massa estimada. Ao mudar a origem ou a composição, reavalie a representatividade do relatório. Distinga valores de grau, resultados de lote e critérios de aceitação. Em substituições, verifique dimensões e gramatura em separado. Caso BET seja especificado, exija um relatório comparável. Consulte o título original da coluna quando um registro antigo não indicar unidade."
+          },
+          {
+            "eyebrow": "Validação da aplicação",
+            "title": "Validar molhamento e desempenho separadamente",
+            "text": "Porosidade é a fração do volume da amostra ocupada por vazios na definição de medição escolhida. BET não fornece o volume de vazios e igualdade de BET não demonstra igualdade de porosidade. O molhamento depende de contato, espalhamento e penetração do líquido. BET sozinho não indica tempo ou uniformidade de molhamento nem desempenho da bateria. Avalie o molhamento na montagem alvo e valide a bateria com o eletrólito previsto e os ensaios do projeto."
+          },
+          {
+            "eyebrow": "Perguntas frequentes 1",
+            "title": "Uma peça maior aumenta o BET por grama?",
+            "text": "A área plana aumenta. Com amostras representativas de uma bobina uniforme nas mesmas condições, aumentar a peça não eleva por si só o BET por grama."
+          },
+          {
+            "eyebrow": "Perguntas frequentes 2",
+            "title": "Como estimar a massa de uma peça?",
+            "text": "Multiplique a área líquida em m² pela gramatura em g/m². Por exemplo, 0,02 m² × 200 g/m² = 4 g. Estime as perdas de corte separadamente."
+          },
+          {
+            "eyebrow": "Perguntas frequentes 3",
+            "title": "Valores iguais de BET demonstram o mesmo molhamento?",
+            "text": "Verifique amostras e condições para comparar BET. Em seguida, valide o molhamento na montagem prevista com o eletrólito escolhido."
+          }
+        ],
+        "parameters": [],
+        "formats": {
+          "eyebrow": "Formato de fornecimento",
+          "title": "Escolher rolo ou folha conforme o processo",
+          "items": [
+            [
+              "Rolos de separador AGM",
+              "Adequados para produção contínua, corte longitudinal ou corte interno antes da montagem.",
+              "/images/viking-finished-separator-roll-900.webp",
+              "Rolos de separador AGM"
+            ],
+            [
+              "Folhas de separador AGM",
+              "Adequadas quando dimensões pré-cortadas simplificam a preparação da montagem.",
+              "/images/sheets1-900.webp",
+              "Folhas de separador AGM"
+            ]
+          ]
+        },
+        "checklist": {
+          "eyebrow": "Análise de compra",
+          "title": "Confirmar requisitos antes da amostra",
+          "text": "Informações claras tornam a avaliação de amostras e especificações mais eficiente.",
+          "items": [
+            "Revisão do desenho e área líquida",
+            "Gramatura aplicável",
+            "Forma de amostra, lote e identificação",
+            "Método BET e versão, gás, pré-tratamento e base de cálculo"
+          ]
+        },
+        "related": {
+          "eyebrow": "Recursos relacionados",
+          "title": "Continuar a avaliação de produto e fornecedor",
+          "items": [
+            [
+              "Principais parâmetros técnicos do separador AGM",
+              "/pt/blog/key-technical-parameters-of-agm-separator/"
+            ],
+            [
+              "Por que um teste aprovado não comprova que o separador AGM está pronto para produção em série",
+              "/pt/blog/agm-separator-batch-consistency-and-process-control/"
+            ]
+          ]
+        },
+        "inquiry": {
+          "eyebrow": "Conversa técnica",
+          "title": "Envie as condições de ensaio BET",
+          "text": "Envie o desenho, a base amostral e as condições BET à Viking Technology para discutir a especificação do separador AGM.",
+          "checklist": [
+            "Revisão do desenho e área líquida",
+            "Gramatura aplicável",
+            "Forma de amostra, lote e identificação",
+            "Método BET e versão, gás, pré-tratamento e base de cálculo"
+          ],
+          "placeholders": {
+            "message": "Revisão do desenho e área líquida, Gramatura aplicável, Forma de amostra, lote e identificação, Método BET e versão, gás, pré-tratamento e base de cálculo"
+          }
+        },
+        "footer": {
+          "description": "Separadores AGM de fibra de vidro em rolos e folhas para fabricantes de baterias VRLA.",
+          "wechat": "Conta oficial Viking AGM no WeChat",
+          "mobile": "Visitar o site Viking AGM pelo celular"
+        },
+        "references": {
+          "eyebrow": "Referência técnica",
+          "title": "Fonte de dados e observação",
+          "text": "A ISO 9277:2022, terceira edição, foi publicada em 8 de novembro de 2022. O resumo público abrange o princípio e os materiais aplicáveis. A ficha Ahlstrom tem aviso de direitos autorais de 2025, sem data exata confirmada. A página 2 lista unidades e graus de exemplo. Confira a versão do método e as condições no relatório original.",
+          "items": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — página 2",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ]
+        }
+      },
+      "ru": {
+        "nav": {
+          "company": "Компания",
+          "products": "Продукция",
+          "quality": "Качество",
+          "resources": "Материалы",
+          "applications": "Применение",
+          "contact": "Контакты"
+        },
+        "language": "RU",
+        "homePath": "/ru/",
+        "languagePath": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "brandName": "Hubei Viking Technology Co., Ltd.",
+        "quote": "Запросить образец",
+        "hero": {
+          "eyebrow": "Техническое руководство по AGM",
+          "title": "Сепараторы AGM: чем удельная поверхность по БЭТ отличается от площади вырубленной детали",
+          "subtitle": "Площадь детали берут с чертежа. Площадь поверхности, доступной газу в расчёте на грамм, сравнивают по отчётам об испытаниях БЭТ.",
+          "primary": "Запросить образец и проверку характеристик",
+          "secondary": "Смотреть чек-лист закупки",
+          "image": {
+            "src": "/images/articles/agm-bet-surface-area-hero-1600.webp",
+            "alt": "Иллюстрация, созданная ИИ: Сепараторы AGM: чем удельная поверхность по БЭТ отличается от площади вырубленной детали",
+            "width": 1600,
+            "height": 1200,
+            "caption": "Иллюстрация, созданная ИИ"
+          }
+        },
+        "intro": [
+          "Площадь вырубленной детали показывает, сколько места сепаратор занимает в плоскости. Удельная поверхность по БЭТ показывает, какая поверхность доступна адсорбирующему газу на единицу массы при указанных условиях испытания.",
+          "Площадь детали берут с чертежа. Площадь поверхности, доступной газу в расчёте на грамм, сравнивают по отчётам об испытаниях БЭТ."
+        ],
+        "sections": [
+          {
+            "eyebrow": "Геометрия детали",
+            "title": "Расчёт площади по чертежу",
+            "text": "Для прямоугольника умножьте длину на ширину. Для вырезов и сложных краёв определите чистую площадь по чертежу. При оценке расхода на деталь учитывайте её плоскую проекцию один раз. Коэффициент использования рулона рассчитывайте отдельно с учётом кромок и обрезков."
+          },
+          {
+            "eyebrow": "Адсорбция газа",
+            "title": "Условия испытания БЭТ",
+            "text": "В открытой аннотации ISO 9277:2022 описано определение внутренней и внешней удельной поверхности пористых или дисперсных твёрдых материалов физической адсорбцией газа. Для сепаратора учитывается доступная газу поверхность на единицу массы, в том числе внутри образца. Результат зависит от газа, подготовки образца и условий анализа. Большая деталь из того же однородного рулона занимает большую площадь на чертеже. При репрезентативных образцах и одинаковых условиях сам размер детали не увеличивает БЭТ в расчёте на грамм."
+          },
+          {
+            "eyebrow": "Единицы и расчёты",
+            "title": "Единицы измерения и расчёты",
+            "text": "На странице 2 листа Forticell AGM компании Ahlstrom БЭТ указана в м²/г, поверхностная плотность в г/м², воздухопроницаемость в л/(м²·с), капиллярный подъём кислоты в мм за 2 мин. БЭТ рассчитана на массу, поверхностная плотность — на плоскую площадь.\n\nЧистая площадь × поверхностная плотность даёт оценку массы детали. Например, 0,02 м² × 200 г/м² = 4 г. При выдаче материала учтите отходы. Умножение репрезентативного значения БЭТ на массу детали даёт оценку всей доступной газу поверхности при соответствующем испытании. Обе площади выражаются в м², поэтому используйте полные названия.\n\nДля SUP 13 0800 и SUP 13 1500 указано одинаковое значение 1,3 м²/г, но поверхностные плотности составляют 130 и 255 г/м² соответственно. При одинаковой площади расчётные массы различаются. Эти марки иллюстрируют чтение таблицы. Выбор определяется проектом."
+          },
+          {
+            "eyebrow": "Проверка спецификации",
+            "title": "Выбор документа для решения",
+            "text": "Для проверки покрытия при сборке нужны чертёж и допуски. Для расхода на деталь нужны чистая площадь и поверхностная плотность. Для сравнения на грамм нужны отчёты БЭТ. Целый сепаратор, отдельный слой и выделенное сырьё — разные объекты испытания. Сверьте метод и его версию, газ, предварительную подготовку и расчётную основу. Лист поставщика пригоден для предварительной записи. Конкретные условия берут из первичного отчёта."
+          },
+          {
+            "eyebrow": "Прослеживаемость",
+            "title": "Связь чертежей, партий и образцов",
+            "text": "У измерений размеров и БЭТ может быть общий номер партии и отдельные номера образцов. Размеры связывайте с деталью и чертежом, БЭТ — с формой образца и местом отбора. Если изменились только длина или ширина, перепроверьте чертёж и расчётную массу. При изменении источника или состава заново оцените применимость отчёта. Различайте каталожное значение марки, результат испытания партии и согласованный критерий приёмки. Для замены отдельно проверьте размеры и поверхностную плотность. Если проект задаёт БЭТ, нужен сопоставимый отчёт. Если в старой записи площадь указана без единиц, уточните исходное название графы."
+          },
+          {
+            "eyebrow": "Проверка применения",
+            "title": "Проверка смачивания и характеристик батареи",
+            "text": "Пористость — доля объёма пустот в общем объёме образца в принятом определении измерения. БЭТ не даёт объёма пустот. Равные значения БЭТ не доказывают равную пористость. Смачивание зависит от контакта, растекания и проникновения жидкости. По БЭТ нельзя определить время или равномерность смачивания и характеристики батареи. Проверьте смачивание в целевой сборке, а батарею испытайте с планируемым электролитом по программе проекта."
+          },
+          {
+            "eyebrow": "Частые вопросы 1",
+            "title": "Повышает ли крупная деталь БЭТ на грамм?",
+            "text": "Она занимает большую плоскую площадь. При репрезентативных пробах из однородного рулона и одинаковых условиях само увеличение размеров не повышает БЭТ на грамм."
+          },
+          {
+            "eyebrow": "Частые вопросы 2",
+            "title": "Как оценить массу одной детали?",
+            "text": "Умножьте чистую плоскую площадь в м² на поверхностную плотность в г/м². Например, 0,02 м² × 200 г/м² = 4 г. Потери при раскрое оцените отдельно."
+          },
+          {
+            "eyebrow": "Частые вопросы 3",
+            "title": "Подтверждает ли одинаковая БЭТ одинаковое смачивание?",
+            "text": "Сверьте образцы и условия для сравнения БЭТ. Затем проверьте смачивание в целевой сборке с выбранным электролитом."
+          }
+        ],
+        "parameters": [],
+        "formats": {
+          "eyebrow": "Форма поставки",
+          "title": "Выберите рулон или лист по процессу производства",
+          "items": [
+            [
+              "AGM-сепаратор в рулонах",
+              "Для непрерывного производства, продольной резки или внутреннего раскроя перед сборкой.",
+              "/images/viking-finished-separator-roll-900.webp",
+              "AGM-сепаратор в рулонах"
+            ],
+            [
+              "AGM-сепаратор в листах",
+              "Для поставки готовых размеров и упрощения подготовки к сборке.",
+              "/images/sheets1-900.webp",
+              "AGM-сепаратор в листах"
+            ]
+          ]
+        },
+        "checklist": {
+          "eyebrow": "Проверка закупки",
+          "title": "Подтвердите требования до заказа образца",
+          "text": "Чёткая информация повышает эффективность оценки образца и согласования спецификации.",
+          "items": [
+            "Редакция чертежа и чистая площадь",
+            "Применимая поверхностная плотность",
+            "Вид образца, партии и номера проб",
+            "Версия метода БЭТ, газ, подготовка и основа расчёта"
+          ]
+        },
+        "related": {
+          "eyebrow": "Связанные материалы",
+          "title": "Продолжить оценку продукции и поставщика",
+          "items": [
+            [
+              "Ключевые технические параметры AGM-сепаратора",
+              "/ru/blog/key-technical-parameters-of-agm-separator/"
+            ],
+            [
+              "Почему одного теста недостаточно для серийного производства AGM-сепаратора",
+              "/ru/blog/agm-separator-batch-consistency-and-process-control/"
+            ]
+          ]
+        },
+        "inquiry": {
+          "eyebrow": "Обсуждение спецификации",
+          "title": "Отправьте условия испытания БЭТ",
+          "text": "Передайте Viking Technology чертёж, описание образца и условия БЭТ для обсуждения требований к сепаратору AGM.",
+          "checklist": [
+            "Редакция чертежа и чистая площадь",
+            "Применимая поверхностная плотность",
+            "Вид образца, партии и номера проб",
+            "Версия метода БЭТ, газ, подготовка и основа расчёта"
+          ],
+          "placeholders": {
+            "message": "Редакция чертежа и чистая площадь, Применимая поверхностная плотность, Вид образца, партии и номера проб, Версия метода БЭТ, газ, подготовка и основа расчёта"
+          }
+        },
+        "footer": {
+          "description": "Стекловолоконные AGM-сепараторы в рулонах и листах для производителей VRLA-батарей.",
+          "wechat": "Официальный аккаунт Viking AGM в WeChat",
+          "mobile": "Открыть сайт Viking AGM на телефоне"
+        },
+        "references": {
+          "eyebrow": "Технические материалы",
+          "title": "Источник данных и примечание",
+          "text": "Третье издание ISO 9277:2022 опубликовано 8 ноября 2022 года. Аннотация описывает принцип и область применения. На листе Ahlstrom указан 2025 год охраны авторских прав, точная дата выпуска не подтверждена. Единицы и марки приведены на странице 2. Версию метода и условия уточняйте в первичном отчёте.",
+          "items": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — стр. 2",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+            ]
+          ]
+        }
+      },
+      "ar": {
+        "nav": {
+          "company": "الشركة",
+          "products": "المنتجات",
+          "quality": "الجودة",
+          "resources": "الموارد",
+          "applications": "التطبيقات",
+          "contact": "التواصل"
+        },
+        "language": "AR",
+        "homePath": "/ar/",
+        "languagePath": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "brandName": "Hubei Viking Technology Co., Ltd.",
+        "quote": "طلب عينة",
+        "hero": {
+          "eyebrow": "دليل فني لفواصل AGM",
+          "title": "فواصل AGM: ما الفرق بين المساحة السطحية النوعية بطريقة BET ومساحة القطعة المقطوعة؟",
+          "subtitle": "يوضح الرسم المساحة المستوية للقطعة. ويبين تقرير BET مساحة السطح التي يمكن أن يبلغها الغاز لكل غرام في ظروف القياس.",
+          "primary": "طلب عينة ومطابقة المواصفات",
+          "secondary": "عرض قائمة تأكيد المتطلبات",
+          "image": {
+            "src": "/images/articles/agm-bet-surface-area-hero-1600.webp",
+            "alt": "رسم توضيحي مولّد بالذكاء الاصطناعي: فواصل AGM: ما الفرق بين المساحة السطحية النوعية بطريقة BET ومساحة القطعة المقطوعة؟",
+            "width": 1600,
+            "height": 1200,
+            "caption": "رسم توضيحي مولّد بالذكاء الاصطناعي"
+          }
+        },
+        "intro": [
+          "تمثل مساحة القطعة المقطوعة الحيز الذي تشغله في المستوى. وتعبر المساحة السطحية النوعية بطريقة BET عن السطح المتاح للغاز الممتز لكل وحدة كتلة في ظروف الاختبار. ولكل قياس استخدامه في أخذ العينات والشراء ومراجعة المواد.",
+          "يوضح الرسم المساحة المستوية للقطعة. ويبين تقرير BET مساحة السطح التي يمكن أن يبلغها الغاز لكل غرام في ظروف القياس."
+        ],
+        "sections": [
+          {
+            "eyebrow": "أبعاد القطع",
+            "title": "حساب مساحة القطعة من الرسم",
+            "text": "للقطعة المستطيلة، اضرب الطول في العرض. وعند وجود شقوق أو حواف غير منتظمة، احسب المساحة الصافية حسب الرسم. احسب المساحة المستوية مرة واحدة لتقدير المادة لكل قطعة. واحسب مردود ترتيب القص على حدة مع مراعاة حواف اللفة والقصاصات."
+          },
+          {
+            "eyebrow": "امتزاز الغاز",
+            "title": "قراءة قيمة BET مع ظروف الاختبار",
+            "text": "يصف الملخص العام للمعيار ISO 9277:2022 استخدام الامتزاز الفيزيائي للغاز لتعيين المساحة السطحية النوعية الخارجية والداخلية للمواد الصلبة المسامية أو المشتتة. وفي عينة الفاصل تشمل النتيجة السطح الداخلي الذي يمكن للغاز الوصول إليه لكل وحدة كتلة. ويؤثر نوع الغاز وتحضير العينة وظروف التحليل في النتيجة. وتغطي القطعة الأكبر من اللفة المتجانسة نفسها مساحة مستوية أكبر. ومع عينات ممثلة وظروف اختبار متطابقة، لا ترفع زيادة أبعاد القطع وحدها قيمة BET لكل غرام."
+          },
+          {
+            "eyebrow": "الوحدات والحساب",
+            "title": "التمييز بين الوحدات والحسابات",
+            "text": "تورد الصفحة الثانية من ورقة Forticell AGM لشركة Ahlstrom وحدات BET بالمتر المربع لكل غرام، والكتلة المساحية بالغرام لكل متر مربع، ونفاذية الهواء باللتر لكل متر مربع في الثانية، وارتفاع الحمض شعرياً بالمليمتر خلال دقيقتين. مقام BET هو الكتلة، ومقام الكتلة المساحية هو المساحة المستوية.\n\nيعطي ضرب المساحة الصافية في الكتلة المساحية تقديراً لكتلة القطعة. مثلاً، قطعة مساحتها 0.02 متر مربع وكتلتها المساحية 200 غرام لكل متر مربع تزن نحو 4 غرامات. وتراعى خسائر القص عند تجهيز المادة. ويعطي ضرب قيمة BET الممثلة في كتلة القطعة تقديراً لمجموع السطح الذي يصل إليه الغاز في الاختبار. وتقاس المساحتان بالمتر المربع، لذا اكتب اسم كل حقل كاملاً.\n\nتبلغ قيمة BET المنشورة للصنفين SUP 13 0800 وSUP 13 1500 مقدار 1.3 متر مربع لكل غرام، وكتلتهما المساحية 130 و255 غراماً لكل متر مربع على الترتيب. لذا تختلف الكتلة المقدرة عند تساوي مساحة القطع. والصنفان مثالان لقراءة الجدول، ويخضع الاختيار لمتطلبات المشروع."
+          },
+          {
+            "eyebrow": "مراجعة المواصفة",
+            "title": "اختيار السجل حسب القرار",
+            "text": "لمراجعة تغطية التجميع، ارجع إلى الرسم والتفاوتات. ولحساب المادة لكل قطعة استخدم المساحة الصافية والكتلة المساحية. وللمقارنة لكل غرام، راجع تقارير BET. والفاصل الكامل والطبقة المفردة والمادة الخام المعزولة تمثل عينات مختلفة. طابق طريقة الاختبار وإصدارها والغاز والمعالجة المسبقة وأساس الحساب. وتفيد ورقة المورد في التسجيل الأولي، أما الشروط الفعلية فتؤخذ من تقرير الاختبار الأصلي."
+          },
+          {
+            "eyebrow": "التتبع",
+            "title": "ربط الرسم والدفعة وعينات الاختبار",
+            "text": "يمكن استخدام رقم دفعة واحد لنتائج الأبعاد وBET، مع معرّف مستقل لكل عينة. اربط الأبعاد بالقطعة ورقم الرسم، وقيمة BET بهيئة العينة وموقع أخذها. إذا تغير الطول أو العرض فقط، راجع الرسم وكتلة القطعة المقدرة. وإذا تغير مصدر المادة أو تركيبها، فأعد تقييم مدى تمثيل التقرير لها. ميّز بين قيمة منشورة لصنف ونتيجة اختبار دفعة وشرط قبول متفق عليه. عند تقييم بديل، تحقق من الأبعاد والكتلة المساحية منفصلتين، واطلب تقرير BET قابلاً للمقارنة إذا كانت المواصفة تشترطه. وإذا ذكر سجل قديم مساحة السطح بلا وحدة، راجع عنوان العمود الأصلي."
+          },
+          {
+            "eyebrow": "التحقق من التطبيق",
+            "title": "التحقق من الابتلال وأداء البطارية",
+            "text": "المسامية هي نسبة حجم الفراغات إلى الحجم الكلي للعينة وفق تعريف القياس. ولا تعطي BET حجم الفراغات، لذا لا يثبت تساوي قيمها تساوي المسامية. يتأثر الابتلال بتلامس السائل وانتشاره ونفاذه. ولا تحدد BET وحدها زمن الابتلال أو تجانسه أو أداء البطارية. قيّم الابتلال في التجميع المقصود واختبر البطارية بالإلكتروليت المقرر وفق اختبارات المشروع."
+          },
+          {
+            "eyebrow": "أسئلة شائعة 1",
+            "title": "هل ترفع القطعة الأكبر قيمة BET لكل غرام؟",
+            "text": "تغطي القطعة الأكبر مساحة مستوية أوسع. ومع عينات ممثلة من لفة متجانسة وفي ظروف الاختبار نفسها، لا تؤدي زيادة أبعاد القطع وحدها إلى ارتفاع BET لكل غرام."
+          },
+          {
+            "eyebrow": "أسئلة شائعة 2",
+            "title": "كيف تُقدّر كتلة قطعة فاصل واحدة؟",
+            "text": "اضرب المساحة المستوية الصافية بالمتر المربع في الكتلة المساحية بالغرام لكل متر مربع. مثلاً، 0.02 متر مربع عند 200 غرام لكل متر مربع تعطي 4 غرامات. قدّر خسائر القص على حدة."
+          },
+          {
+            "eyebrow": "أسئلة شائعة 3",
+            "title": "هل يثبت تساوي BET تماثل الابتلال؟",
+            "text": "راجع أساس العينة وظروف الاختبار قبل مقارنة BET، ثم تحقق من الابتلال في التجميع المستهدف بالإلكتروليت المقرر."
+          }
+        ],
+        "parameters": [],
+        "formats": {
+          "eyebrow": "أشكال التوريد",
+          "title": "اختيار اللفائف أو الألواح وفق عملية التصنيع",
+          "items": [
+            [
+              "لفائف فواصل AGM",
+              "للتغذية المستمرة أو التقطيع الداخلي قبل التجميع.",
+              "/images/viking-finished-separator-roll-900.webp",
+              "لفائف فواصل AGM"
+            ],
+            [
+              "ألواح فواصل AGM",
+              "للأبعاد المقطوعة مسبقاً والتجميع المباشر.",
+              "/images/sheets1-900.webp",
+              "ألواح فواصل AGM"
+            ]
+          ]
+        },
+        "checklist": {
+          "eyebrow": "قائمة المشتريات",
+          "title": "تأكيد المتطلبات قبل طلب العينات",
+          "text": "تساعد المتطلبات الواضحة على مقارنة المواد والعينات ضمن شروط متفق عليها.",
+          "items": [
+            "مراجعة الرسم والمساحة الصافية",
+            "الكتلة المساحية المعتمدة",
+            "هيئة العينة ورقم الدفعة ومعرّفات العينات",
+            "طريقة BET وإصدارها والغاز والمعالجة المسبقة وأساس الحساب"
+          ]
+        },
+        "related": {
+          "eyebrow": "صفحات ذات صلة",
+          "title": "تابع تقييم المواد والموردين",
+          "items": [
+            [
+              "أهم المعايير الفنية لفواصل AGM",
+              "/ar/blog/key-technical-parameters-of-agm-separator/"
+            ],
+            [
+              "اتساق دفعات AGM وضبط العملية",
+              "/ar/blog/agm-separator-batch-consistency-and-process-control/"
+            ]
+          ]
+        },
+        "inquiry": {
+          "eyebrow": "مناقشة المواصفات",
+          "title": "أرسل ظروف اختبار BET",
+          "text": "شارك الرسم وبيانات العينة وظروف اختبار BET مع Viking Technology لمناقشة مواصفة فاصل AGM.",
+          "checklist": [
+            "مراجعة الرسم والمساحة الصافية",
+            "الكتلة المساحية المعتمدة",
+            "هيئة العينة ورقم الدفعة ومعرّفات العينات",
+            "طريقة BET وإصدارها والغاز والمعالجة المسبقة وأساس الحساب"
+          ],
+          "placeholders": {
+            "message": "مراجعة الرسم والمساحة الصافية, الكتلة المساحية المعتمدة, هيئة العينة ورقم الدفعة ومعرّفات العينات, طريقة BET وإصدارها والغاز والمعالجة المسبقة وأساس الحساب"
+          }
+        },
+        "footer": {
+          "description": "فواصل AGM من الألياف الزجاجية على هيئة لفائف وألواح لمصنعي بطاريات VRLA.",
+          "wechat": "تابع حساب Viking AGM على WeChat",
+          "mobile": "افتح موقع Viking AGM على الهاتف"
+        },
+        "references": {
+          "eyebrow": "مراجع فنية",
+          "title": "المصادر وحدود الاستدلال",
+          "text": "الطبعة الثالثة من ISO 9277:2022 صدرت في 8 نوفمبر 2022. ويصف ملخصها العام مبدأ القياس والمواد التي ينطبق عليها. وتحمل ورقة Ahlstrom إشعار حقوق نشر لعام 2025 دون تاريخ إصدار مؤكد. تورد الصفحة الثانية الوحدات وأمثلة الأصناف. وراجع تقرير الاختبار الأصلي لتحديد إصدار الطريقة وظروف القياس.",
+          "items": [
+            [
+              "ISO 9277:2022",
+              "https://www.iso.org/standard/71014.html"
+            ],
+            [
+              "Ahlstrom Forticell AGM — الصفحة الثانية",
+              "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
             ]
           ]
         }
@@ -116734,6 +118758,226 @@
         ],
         "datePublished": "2026-11-23",
         "dateModified": "2026-11-23"
+      }
+    },
+    "agmSeparatorBetSurfaceArea": {
+      "en": {
+        "path": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "alternatePath": "/zh/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "locale": "en_US",
+        "language": "en",
+        "siteName": "Viking AGM",
+        "title": "AGM Separator BET and Cut-Piece Area | Viking AGM",
+        "description": "Use the drawing for cut-piece footprint and the BET report for gas-accessible surface per gram. Keep the two records distinct in sampling, purchasing, and material review.",
+        "keywords": [
+          "BET specific surface area",
+          "AGM separator cut-piece area",
+          "ISO 9277:2022",
+          "AGM separator basis weight",
+          "gas adsorption"
+        ],
+        "pageName": "AGM Separators: What Is the Difference Between BET Specific Surface Area and Cut-Piece Area?",
+        "articleDescription": "Use the drawing for cut-piece footprint and the BET report for gas-accessible surface per gram. Keep the two records distinct in sampling, purchasing, and material review.",
+        "breadcrumbs": [
+          "Home",
+          "Resources",
+          "AGM Separators: What Is the Difference Between BET Specific Surface Area and Cut-Piece Area?"
+        ],
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18"
+      },
+      "zh": {
+        "path": "/zh/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "alternatePath": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "locale": "zh_CN",
+        "language": "zh-CN",
+        "siteName": "湖北维京AGM",
+        "title": "AGM 隔板 BET 比表面积与裁片面积 | Viking AGM",
+        "description": "用图纸确认裁片的平面面积，用 BET 报告比较单位质量的气体可达表面积。送样、采购和材料评审时应分别记录这两个量。",
+        "keywords": [
+          "BET 比表面积",
+          "AGM 隔板裁片面积",
+          "ISO 9277:2022",
+          "AGM 隔板定量",
+          "气体吸附"
+        ],
+        "pageName": "AGM 隔板的 BET 比表面积和裁片面积有什么区别？",
+        "articleDescription": "用图纸确认裁片的平面面积，用 BET 报告比较单位质量的气体可达表面积。送样、采购和材料评审时应分别记录这两个量。",
+        "breadcrumbs": [
+          "首页",
+          "资料",
+          "AGM 隔板的 BET 比表面积和裁片面积有什么区别？"
+        ],
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18"
+      },
+      "vi": {
+        "path": "/vi/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "locale": "vi_VN",
+        "language": "vi-VN",
+        "siteName": "Viking AGM Việt Nam",
+        "title": "BET và diện tích miếng cắt tấm ngăn AGM | Viking AGM",
+        "description": "Đọc bản vẽ để xác định phần diện tích miếng cắt bao phủ và dùng báo cáo BET để so sánh diện tích khí tiếp cận được trên mỗi gam.",
+        "keywords": [
+          "diện tích bề mặt riêng BET",
+          "diện tích miếng cắt AGM",
+          "định lượng tấm ngăn AGM",
+          "ISO 9277:2022",
+          "hấp phụ khí"
+        ],
+        "pageName": "Tấm ngăn AGM: Diện tích bề mặt riêng BET khác diện tích miếng cắt thế nào?",
+        "articleDescription": "Đọc bản vẽ để xác định phần diện tích miếng cắt bao phủ và dùng báo cáo BET để so sánh diện tích khí tiếp cận được trên mỗi gam.",
+        "breadcrumbs": [
+          "Công ty",
+          "Tài liệu",
+          "Tấm ngăn AGM: Diện tích bề mặt riêng BET khác diện tích miếng cắt thế nào?"
+        ],
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18"
+      },
+      "ko": {
+        "path": "/ko/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "locale": "ko_KR",
+        "language": "ko-KR",
+        "siteName": "Viking AGM Korea",
+        "title": "AGM 분리판의 BET 비표면적과 재단 면적 | Viking AGM",
+        "description": "재단 면적은 도면으로 확인하고, 질량당 기체 접근 가능 표면적은 BET 성적서로 비교합니다.",
+        "keywords": [
+          "BET 비표면적",
+          "AGM 분리판 재단 면적",
+          "AGM 평량",
+          "ISO 9277:2022",
+          "기체 흡착"
+        ],
+        "pageName": "AGM 분리판의 BET 비표면적과 재단 면적은 어떻게 다를까요?",
+        "articleDescription": "재단 면적은 도면으로 확인하고, 질량당 기체 접근 가능 표면적은 BET 성적서로 비교합니다.",
+        "breadcrumbs": [
+          "회사",
+          "자료",
+          "AGM 분리판의 BET 비표면적과 재단 면적은 어떻게 다를까요?"
+        ],
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18"
+      },
+      "ja": {
+        "path": "/ja/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "locale": "ja_JP",
+        "language": "ja-JP",
+        "siteName": "Viking AGM Japan",
+        "title": "AGMセパレーターのBET比表面積と裁断面積 | Viking AGM",
+        "description": "裁断片の平面面積は図面で確認し、質量当たりのガスが到達できる表面積はBET試験報告書で比較します。",
+        "keywords": [
+          "BET比表面積",
+          "AGMセパレーター裁断片面積",
+          "セパレーター坪量",
+          "ISO 9277:2022",
+          "ガス吸着"
+        ],
+        "pageName": "AGMセパレーターのBET比表面積と裁断片面積の違い",
+        "articleDescription": "裁断片の平面面積は図面で確認し、質量当たりのガスが到達できる表面積はBET試験報告書で比較します。",
+        "breadcrumbs": [
+          "会社",
+          "資料",
+          "AGMセパレーターのBET比表面積と裁断片面積の違い"
+        ],
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18"
+      },
+      "es": {
+        "path": "/es/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "locale": "es_LA",
+        "language": "es",
+        "siteName": "Viking AGM",
+        "title": "Superficie BET y área de corte del separador AGM | Viking AGM",
+        "description": "El plano indica el área plana de corte. El informe BET permite comparar la superficie accesible al gas por gramo en las condiciones de ensayo.",
+        "keywords": [
+          "superficie específica BET",
+          "área de corte del separador AGM",
+          "gramaje de separadores AGM",
+          "ISO 9277:2022",
+          "adsorción de gas"
+        ],
+        "pageName": "Separadores AGM: diferencia entre la superficie específica BET y el área de la pieza cortada",
+        "articleDescription": "El plano indica el área plana de corte. El informe BET permite comparar la superficie accesible al gas por gramo en las condiciones de ensayo.",
+        "breadcrumbs": [
+          "Empresa",
+          "Recursos",
+          "Separadores AGM: diferencia entre la superficie específica BET y el área de la pieza cortada"
+        ],
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18"
+      },
+      "pt": {
+        "path": "/pt/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "locale": "pt_BR",
+        "language": "pt-BR",
+        "siteName": "Viking AGM Brasil",
+        "title": "Área BET e área de corte do separador AGM | Viking AGM",
+        "description": "Use o desenho para a área plana de corte e o relatório BET para comparar a superfície acessível ao gás por grama nas condições de ensaio.",
+        "keywords": [
+          "área superficial específica BET",
+          "área de corte do separador AGM",
+          "gramatura do separador AGM",
+          "ISO 9277:2022",
+          "adsorção de gás"
+        ],
+        "pageName": "Separadores AGM: diferença entre área superficial específica BET e área da peça cortada",
+        "articleDescription": "Use o desenho para a área plana de corte e o relatório BET para comparar a superfície acessível ao gás por grama nas condições de ensaio.",
+        "breadcrumbs": [
+          "Empresa",
+          "Recursos",
+          "Separadores AGM: diferença entre área superficial específica BET e área da peça cortada"
+        ],
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18"
+      },
+      "ru": {
+        "path": "/ru/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "locale": "ru_RU",
+        "language": "ru-RU",
+        "siteName": "Viking AGM",
+        "title": "Поверхность БЭТ и площадь детали сепаратора AGM | Viking AGM",
+        "description": "Площадь детали берут с чертежа. Площадь поверхности, доступной газу в расчёте на грамм, сравнивают по отчётам об испытаниях БЭТ.",
+        "keywords": [
+          "удельная поверхность БЭТ",
+          "площадь вырубленной детали сепаратора AGM",
+          "поверхностная плотность AGM",
+          "ISO 9277:2022",
+          "адсорбция газа"
+        ],
+        "pageName": "Сепараторы AGM: чем удельная поверхность по БЭТ отличается от площади вырубленной детали",
+        "articleDescription": "Площадь детали берут с чертежа. Площадь поверхности, доступной газу в расчёте на грамм, сравнивают по отчётам об испытаниях БЭТ.",
+        "breadcrumbs": [
+          "Компания",
+          "Материалы",
+          "Сепараторы AGM: чем удельная поверхность по БЭТ отличается от площади вырубленной детали"
+        ],
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18"
+      },
+      "ar": {
+        "path": "/ar/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+        "locale": "ar_AR",
+        "language": "ar",
+        "siteName": "Viking AGM",
+        "title": "مساحة BET ومساحة القطع في فواصل AGM | Viking AGM",
+        "description": "يوضح الرسم المساحة المستوية للقطعة. ويبين تقرير BET مساحة السطح التي يمكن أن يبلغها الغاز لكل غرام في ظروف القياس.",
+        "keywords": [
+          "المساحة السطحية النوعية BET",
+          "مساحة قطع فاصل AGM",
+          "الكتلة المساحية لفاصل AGM",
+          "ISO 9277:2022",
+          "امتزاز الغاز"
+        ],
+        "pageName": "فواصل AGM: ما الفرق بين المساحة السطحية النوعية بطريقة BET ومساحة القطعة المقطوعة؟",
+        "articleDescription": "يوضح الرسم المساحة المستوية للقطعة. ويبين تقرير BET مساحة السطح التي يمكن أن يبلغها الغاز لكل غرام في ظروف القياس.",
+        "breadcrumbs": [
+          "الشركة",
+          "الموارد",
+          "فواصل AGM: ما الفرق بين المساحة السطحية النوعية بطريقة BET ومساحة القطعة المقطوعة؟"
+        ],
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18"
       }
     },
     "automotiveBatteryAhCca": {

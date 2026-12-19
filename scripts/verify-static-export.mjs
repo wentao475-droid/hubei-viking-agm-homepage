@@ -1027,6 +1027,10 @@ if (sitemapMetadataComplete) {
 }
 
 const expectedSitemapLastmod = [
+  ...["", "zh", ...synchronizedLocaleCodes].map((locale) => [
+    `https://www.vikingagm.com/${locale ? `${locale}/` : ""}blog/agm-separator-bet-specific-surface-area-cut-piece-area/`,
+    "2026-12-18"
+  ]),
   ["https://www.vikingagm.com/", "2026-07-30"],
   ["https://www.vikingagm.com/vi/", "2026-07-30"],
   [
@@ -1200,7 +1204,8 @@ const expectedSitemapLastmod = [
 const staleLastmod = expectedSitemapLastmod.filter(([url, date]) => {
   const pathname = new URL(url).pathname;
   const kind = articleKinds.find((kind) => pathname.endsWith(`/blog/${articleDefinitions[kind][0]}/`));
-  if (kind && pathname.startsWith("/ar/")) date = articleDefinitions[kind][3] === "2026-10-11" ? "2026-10-11" : "2026-10-04";
+  if (kind === "agmSeparatorBetSurfaceArea") date = articleDefinitions[kind][3];
+  else if (kind && pathname.startsWith("/ar/")) date = articleDefinitions[kind][3] === "2026-10-11" ? "2026-10-11" : "2026-10-04";
   else if (kind && articleDefinitions[kind][3]) date = articleDefinitions[kind][3];
   else if (pathname.startsWith("/ar/")) date = url.includes("/blog/") ? "2026-10-04" : "2026-10-05";
   const block = sitemapUrlBlocks.find((entry) => entry.includes(`<loc>${url}</loc>`));

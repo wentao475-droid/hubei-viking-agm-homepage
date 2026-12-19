@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { buildArabicPageSeo } from "../content/arabic-seo.mjs";
-import { seoContent } from "./cms-content";
+import { articleContent, seoContent } from "./cms-content";
 import { productFaqCopy } from "./seo-faq";
 import { sampleRequestFaq } from "./sample-request-copy";
 import { socialProfileUrls } from "./SocialLinks";
@@ -15,6 +15,7 @@ import type { Lang, SiteLocale } from "./locales";
 import {
   articleDefinitions,
   generatedArticleImage,
+  secondaryArticleCopy,
   buildSecondaryArticleSeo,
   secondaryResourceData
 } from "../content/secondary-resources.mjs";
@@ -2315,6 +2316,59 @@ const positiveActiveMaterialSofteningSeo = {
   }
 } as const;
 
+const agmSeparatorBetSurfaceAreaSeo = {
+  "en": {
+    "path": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+    "alternatePath": "/zh/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+    "locale": "en_US",
+    "language": "en",
+    "siteName": "Viking AGM",
+    "title": "AGM Separator BET and Cut-Piece Area | Viking AGM",
+    "description": "Use the drawing for cut-piece footprint and the BET report for gas-accessible surface per gram. Keep the two records distinct in sampling, purchasing, and material review.",
+    "keywords": [
+      "BET specific surface area",
+      "AGM separator cut-piece area",
+      "ISO 9277:2022",
+      "AGM separator basis weight",
+      "gas adsorption"
+    ],
+    "pageName": "AGM Separators: What Is the Difference Between BET Specific Surface Area and Cut-Piece Area?",
+    "articleDescription": "Use the drawing for cut-piece footprint and the BET report for gas-accessible surface per gram. Keep the two records distinct in sampling, purchasing, and material review.",
+    "breadcrumbs": [
+      "Home",
+      "Resources",
+      "AGM Separators: What Is the Difference Between BET Specific Surface Area and Cut-Piece Area?"
+    ],
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18"
+  },
+  "zh": {
+    "path": "/zh/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+    "alternatePath": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+    "locale": "zh_CN",
+    "language": "zh-CN",
+    "siteName": "湖北维京AGM",
+    "title": "AGM 隔板 BET 比表面积与裁片面积 | Viking AGM",
+    "description": "用图纸确认裁片的平面面积，用 BET 报告比较单位质量的气体可达表面积。送样、采购和材料评审时应分别记录这两个量。",
+    "keywords": [
+      "BET 比表面积",
+      "AGM 隔板裁片面积",
+      "ISO 9277:2022",
+      "AGM 隔板定量",
+      "气体吸附"
+    ],
+    "pageName": "AGM 隔板的 BET 比表面积和裁片面积有什么区别？",
+    "articleDescription": "用图纸确认裁片的平面面积，用 BET 报告比较单位质量的气体可达表面积。送样、采购和材料评审时应分别记录这两个量。",
+    "breadcrumbs": [
+      "首页",
+      "资料",
+      "AGM 隔板的 BET 比表面积和裁片面积有什么区别？"
+    ],
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18"
+  }
+} as const;
+
 const automotiveBatteryAhCcaSeo = {
   "en": {
     "path": "/blog/car-battery-ah-cca-ratings-label-guide/",
@@ -3457,16 +3511,31 @@ function articleLocalePaths(kind: BlogArticleKind) {
   };
 }
 
+function localizedArticleSeo(lang: SiteLocale, kind: BlogArticleKind) {
+  if (lang === "en" || lang === "zh") {
+    return seoContent("agmSeparatorBetSurfaceArea", lang, agmSeparatorBetSurfaceAreaSeo[lang]);
+  }
+  return buildSecondaryArticleSeo(lang, kind);
+}
+
 export function buildSecondaryArticleMetadata(
   lang: Exclude<SiteLocale, Lang>,
   kind: BlogArticleKind
 ): Metadata {
-  const current = buildSecondaryArticleSeo(lang, kind);
+  return buildLocalizedArticleMetadata(lang, kind);
+}
+
+export function buildAgmSeparatorBetSurfaceAreaMetadata(lang: Lang): Metadata {
+  return buildLocalizedArticleMetadata(lang, "agmSeparatorBetSurfaceArea");
+}
+
+function buildLocalizedArticleMetadata(lang: SiteLocale, kind: BlogArticleKind): Metadata {
+  const current = localizedArticleSeo(lang, kind);
   const hero = generatedArticleImage(lang, kind, current.pageName);
   return buildMetadata({
     title: current.title,
     description: current.description,
-    keywords: current.keywords,
+    keywords: [...current.keywords],
     path: current.path,
     ...articleLocalePaths(kind),
     locale: current.locale,
@@ -6681,9 +6750,22 @@ export function SecondaryArticleStructuredData({
   lang: Exclude<SiteLocale, Lang>;
   kind: BlogArticleKind;
 }) {
-  const current = buildSecondaryArticleSeo(lang, kind);
+  return <LocalizedArticleStructuredData lang={lang} kind={kind} />;
+}
+
+export function AgmSeparatorBetSurfaceAreaStructuredData({ lang }: { lang: Lang }) {
+  return <LocalizedArticleStructuredData lang={lang} kind="agmSeparatorBetSurfaceArea" />;
+}
+
+function LocalizedArticleStructuredData({ lang, kind }: { lang: SiteLocale; kind: BlogArticleKind }) {
+  const current = localizedArticleSeo(lang, kind);
   const hero = generatedArticleImage(lang, kind, current.pageName);
   const url = `${SITE_URL}${current.path}`;
+  const betFaq = kind === "agmSeparatorBetSurfaceArea"
+    ? articleContent(kind, lang, {
+        sections: lang === "en" || lang === "zh" ? [] : secondaryArticleCopy[lang][kind].sections
+      }).sections.slice(6)
+    : [];
   const published = articleDefinitions[kind][2];
   const modified = current.dateModified;
   const data = {
@@ -6713,6 +6795,17 @@ export function SecondaryArticleStructuredData({
         publisher: { "@id": `${SITE_URL}/#organization` },
         inLanguage: current.language
       },
+      ...(betFaq.length
+        ? [{
+            "@type": "FAQPage",
+            "@id": `${url}#faq`,
+            mainEntity: betFaq.map((section: { title: string; text: string }) => ({
+              "@type": "Question",
+              name: section.title,
+              acceptedAnswer: { "@type": "Answer", text: section.text }
+            }))
+          }]
+        : []),
       ...(kind === "automotiveBatteryAhCca" || kind === "positiveActiveMaterialSoftening" || kind === "agmSeparatorIronPurity" || kind === "leadAcidChargingDischarge" || kind === "ebikeCccEvidenceScope" || kind === "parallelBatteryCurrentSharing" || kind === "vrlaAgmGelStructures" || kind === "agmBatteryOrientation" || kind === "batteryStorageSelfDischarge" || kind === "aiDataCenterBackupPowerLayers" || kind === "agmPastingPaperEnergyValidation" || kind === "agmBatteryDamageDemoSafetyTest"
         ? [{
             "@type": "FAQPage",
@@ -6738,7 +6831,7 @@ export function SecondaryArticleStructuredData({
             index === 0
               ? `${SITE_URL}${localeHomePaths[lang]}`
               : index === 1
-                ? `${SITE_URL}/${lang}/resources/`
+                ? `${SITE_URL}${getResourcesPath(lang)}`
                 : url
         }))
       }

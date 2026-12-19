@@ -113,6 +113,23 @@ export const resourceActions: ResourceAction[] = [
 ];
 
 export const resourceArticles: ResourceArticle[] = [
+  {
+    "id": "agm-separator-bet-specific-surface-area-cut-piece-area",
+    "category": "manufacturingQuality",
+    "publishedAt": "2026-12-18",
+    "title": {
+      "en": "AGM Separators: What Is the Difference Between BET Specific Surface Area and Cut-Piece Area?",
+      "zh": "AGM 隔板的 BET 比表面积和裁片面积有什么区别？"
+    },
+    "description": {
+      "en": "Use the drawing for cut-piece footprint and the BET report for gas-accessible surface per gram. Keep the two records distinct in sampling, purchasing, and material review.",
+      "zh": "用图纸确认裁片的平面面积，用 BET 报告比较单位质量的气体可达表面积。送样、采购和材料评审时应分别记录这两个量。"
+    },
+    "href": {
+      "en": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+      "zh": "/zh/blog/agm-separator-bet-specific-surface-area-cut-piece-area/"
+    }
+  },
 {
   "id": "car-battery-ah-cca-ratings-label-guide",
   "category": "buyerGuides",
@@ -881,6 +898,7 @@ export const resourceArticles: ResourceArticle[] = [
 ];
 
 const articleKindById: Record<string, string> = {
+  "agm-separator-bet-specific-surface-area-cut-piece-area": "agmSeparatorBetSurfaceArea",
   "car-battery-ah-cca-ratings-label-guide": "automotiveBatteryAhCca",
   "positive-active-material-softening-shedding-lead-acid": "positiveActiveMaterialSoftening",
   "agm-separator-iron-content-purity-self-discharge": "agmSeparatorIronPurity",

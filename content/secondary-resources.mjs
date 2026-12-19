@@ -1,3 +1,4 @@
+import { agmBetSurfaceAreaTopics } from "./agm-bet-surface-area-topics.mjs";
 import { ahCcaRatingsTopics } from "./automotive-battery-ah-cca-topics.mjs";
 import { positiveActiveMaterialTopics } from "./positive-active-material-softening-topics.mjs";
 import { agmIronPurityTopics } from "./agm-separator-iron-purity-topics.mjs";
@@ -32,6 +33,7 @@ import { sodiumIonColdStartTopics } from "./sodium-ion-cold-start-topics.mjs";
 import { batteryProjectComparisonTopics } from "./battery-project-comparison-topics.mjs";
 
 export const articleKinds = [
+  "agmSeparatorBetSurfaceArea",
   "automotiveBatteryAhCca",
   "positiveActiveMaterialSoftening",
   "agmSeparatorIronPurity",
@@ -123,11 +125,13 @@ export const articleDefinitions = {
   ,ebikeCccEvidenceScope: ["ebike-ccc-certification-battery-evidence-scope", "manufacturingQuality", "2026-11-17", "2026-11-17"]
   ,agmSeparatorIronPurity: ["agm-separator-iron-content-purity-self-discharge", "manufacturingQuality", "2026-11-23", "2026-11-23"]
   ,positiveActiveMaterialSoftening: ["positive-active-material-softening-shedding-lead-acid", "manufacturingQuality", "2026-11-23", "2026-11-23"]
+  ,agmSeparatorBetSurfaceArea: ["agm-separator-bet-specific-surface-area-cut-piece-area", "manufacturingQuality", "2026-12-18", "2026-12-18"]
   ,automotiveBatteryAhCca: ["car-battery-ah-cca-ratings-label-guide", "buyerGuides", "2026-11-24", "2026-11-24"]
   ,leadAcidChargingDischarge: ["lead-acid-battery-full-discharge-before-charging", "buyerGuides", "2026-11-17", "2026-11-17"]
 };
 
 const images = {
+  agmSeparatorBetSurfaceArea: ["/images/articles/agm-bet-surface-area-hero-1600.webp", 1600, 1200],
   automotiveBatteryAhCca: ["/images/articles/automotive-battery-ah-cca-hero-1600.webp", 1600, 1200],
   positiveActiveMaterialSoftening: ["/images/articles/positive-active-material-softening-hero-1600.webp", 1600, 1200],
   agmSeparatorIronPurity: ["/images/articles/agm-separator-iron-purity-hero-1600.webp", 1600, 1200],
@@ -1307,6 +1311,7 @@ for (const locale of secondaryResourceLocales) {
 }
 
 for (const locale of secondaryResourceLocales) {
+  secondaryResourceData[locale].topics.agmSeparatorBetSurfaceArea = agmBetSurfaceAreaTopics[locale];
   secondaryResourceData[locale].topics.automotiveBatteryAhCca = ahCcaRatingsTopics[locale];
 }
 
@@ -1353,6 +1358,7 @@ const arabicReferences = {
 
 
 const generatedArticleVisuals = {
+  agmSeparatorBetSurfaceArea: "/images/articles/agm-bet-surface-area-hero-1600.webp",
   automotiveBatteryAhCca: "/images/articles/automotive-battery-ah-cca-hero-1600.webp",
   positiveActiveMaterialSoftening: "/images/articles/positive-active-material-softening-hero-1600.webp",
   agmSeparatorIronPurity: "/images/articles/agm-separator-iron-purity-hero-1600.webp",
@@ -1408,7 +1414,9 @@ function buildArticle(locale, kind, localeData) {
   const topic = localeData.topics[kind];
   const common = localeData.common;
   const definitions = Object.entries(articleDefinitions);
-  const relatedKinds = kind === "automotiveBatteryAhCca"
+  const relatedKinds = kind === "agmSeparatorBetSurfaceArea"
+    ? ["keyTechnicalParameters", "agmSeparatorBatchProcessControl"]
+    : kind === "automotiveBatteryAhCca"
     ? ["batteryCapacityHourRates", "agmStartStopBatteryProcurement", "keyTechnicalParameters"]
     : kind === "positiveActiveMaterialSoftening"
     ? ["agmSeparatorPressureRetention", "agmSeparatorBatchProcessControl", "keyTechnicalParameters"]
@@ -1604,6 +1612,15 @@ function buildArticle(locale, kind, localeData) {
     "https://www.sciencedirect.com/science/article/abs/pii/S0378775302003154"
   ]
 ] };
+  }
+
+  if (kind === "agmSeparatorBetSurfaceArea") {
+    result.references = {
+      eyebrow: localeData.ui.reference,
+      title: localeData.ui.source,
+      text: topic.referenceNote,
+      items: topic.references
+    };
   }
 
   if (kind === "automotiveBatteryAhCca") {
@@ -1976,9 +1993,9 @@ export function buildSecondaryArticleSeo(locale, kind) {
     locale: localeData.meta.og,
     language: localeData.meta.hreflang,
     siteName: localeData.meta.site,
-    title: `${topic.title} | Viking AGM`,
+    title: `${topic.seoTitle ?? topic.title} | Viking AGM`,
     description: topic.summary,
-    keywords: [topic.title, "AGM separator", "VRLA", "Viking AGM"],
+    keywords: topic.keywords ?? [topic.title, "AGM separator", "VRLA", "Viking AGM"],
     pageName: topic.title,
     articleDescription: topic.summary,
     breadcrumbs: [localeData.nav.company, localeData.nav.resources, topic.title],

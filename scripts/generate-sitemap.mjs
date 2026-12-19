@@ -7,6 +7,7 @@ const pages = [
   { en: "/blog/ebike-ccc-certification-battery-evidence-scope/", zh: "/zh/blog/ebike-ccc-certification-battery-evidence-scope/", priority: "0.75", changefreq: "monthly", lastmod: "2026-11-17", secondaryLastmod: "2026-11-17", arabicLastmod: "2026-11-17" },
   { en: "/blog/agm-separator-iron-content-purity-self-discharge/", zh: "/zh/blog/agm-separator-iron-content-purity-self-discharge/", priority: "0.75", changefreq: "monthly", lastmod: "2026-11-23", secondaryLastmod: "2026-11-23", arabicLastmod: "2026-11-23" },
   { en: "/blog/positive-active-material-softening-shedding-lead-acid/", zh: "/zh/blog/positive-active-material-softening-shedding-lead-acid/", priority: "0.75", changefreq: "monthly", lastmod: "2026-11-23", secondaryLastmod: "2026-11-23", arabicLastmod: "2026-11-23" },
+  { en: "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/", zh: "/zh/blog/agm-separator-bet-specific-surface-area-cut-piece-area/", priority: "0.75", changefreq: "monthly", lastmod: "2026-12-18" },
   { en: "/blog/car-battery-ah-cca-ratings-label-guide/", zh: "/zh/blog/car-battery-ah-cca-ratings-label-guide/", priority: "0.75", changefreq: "monthly", lastmod: "2026-11-24", secondaryLastmod: "2026-11-24", arabicLastmod: "2026-11-24" },
   { en: "/blog/lead-acid-battery-full-discharge-before-charging/", zh: "/zh/blog/lead-acid-battery-full-discharge-before-charging/", priority: "0.75", changefreq: "monthly", lastmod: "2026-11-17", secondaryLastmod: "2026-11-17", arabicLastmod: "2026-11-17" },
   { en: "/blog/parallel-battery-current-sharing-measurement-layers/", zh: "/zh/blog/parallel-battery-current-sharing-measurement-layers/", priority: "0.75", changefreq: "monthly", lastmod: "2026-11-06", secondaryLastmod: "2026-11-06", arabicLastmod: "2026-11-06" },
@@ -373,6 +374,7 @@ for (const page of pages.filter(
   const kind = articleKinds.find((kind) => page.en === `/blog/${articleDefinitions[kind][0]}/`);
   if (kind && articleDefinitions[kind][3] === "2026-10-11") page.arabicLastmod = "2026-10-11";
   page.secondaryLastmod = kind ? buildSecondaryArticleSeo("vi", kind).dateModified : "2026-10-04";
+  if (kind === "agmSeparatorBetSurfaceArea") page.arabicLastmod = page.secondaryLastmod;
   if (kind === "batteryTechnologyProjectComparison") {
     page.arabicLastmod = "2026-10-18";
     page.secondaryLastmod = "2026-10-18";

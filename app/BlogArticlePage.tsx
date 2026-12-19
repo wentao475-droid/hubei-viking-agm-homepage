@@ -16,6 +16,7 @@ export type BlogArticleKind =
   | "ebikeCccEvidenceScope"
   | "agmSeparatorIronPurity"
   | "positiveActiveMaterialSoftening"
+  | "agmSeparatorBetSurfaceArea"
   | "automotiveBatteryAhCca"
   | "leadAcidChargingDischarge"
   | "parallelBatteryCurrentSharing"
@@ -7285,6 +7286,351 @@ const positiveActiveMaterialSofteningCopy = {
   }
 } as const;
 
+const agmSeparatorBetSurfaceAreaCopy = {
+  "en": {
+    "nav": {
+      "company": "Company",
+      "products": "Products",
+      "applications": "Applications",
+      "quality": "Quality",
+      "resources": "Resources",
+      "contact": "Contact"
+    },
+    "language": "中文",
+    "homePath": "/",
+    "languagePath": "/zh/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+    "brandName": "Hubei Viking Technology Co., Ltd.",
+    "quote": "Request a Quote",
+    "hero": {
+      "eyebrow": "Separator Measurement",
+      "title": "AGM Separators: What Is the Difference Between BET Specific Surface Area and Cut-Piece Area?",
+      "subtitle": "Use the drawing for cut-piece footprint and the BET report for gas-accessible surface per gram. Keep the two records distinct in sampling, purchasing, and material review.",
+      "primary": "Request a Sample & Specification Match",
+      "secondary": "Send Your Battery Application",
+      "image": {
+        "src": "/images/articles/agm-bet-surface-area-hero-1600.webp",
+        "alt": "Illustration of an AGM separator sheet and magnified glass-fiber network",
+        "width": 1600,
+        "height": 1200,
+        "caption": "AI-generated illustration"
+      }
+    },
+    "intro": [
+      "An AGM separator drawing describes the footprint of a sheet. A BET report describes how much surface an adsorbing gas can access per gram under the test conditions. Each measurement supports a different decision."
+    ],
+    "sections": [
+      {
+        "eyebrow": "Cut-piece geometry",
+        "title": "Check the footprint against the drawing",
+        "text": "For a rectangular piece, multiply length by width. For notches or irregular edges, calculate net area according to the drawing. Count the flat footprint once when estimating material per piece. Calculate nesting yield separately, allowing for roll edges and cutting scrap."
+      },
+      {
+        "eyebrow": "Gas adsorption",
+        "title": "Read the BET result on its test basis",
+        "text": "The public summary of ISO 9277:2022 describes the physical gas adsorption method for determining the external and internal specific surface area of porous or dispersed solids. For an AGM sample the result is the area the adsorbing gas can reach per unit mass, including accessible internal surface. Gas, specimen preparation and analysis conditions matter. A larger piece from the same uniform roll covers more drawing area. With representative specimens and an aligned test basis, size alone does not increase BET specific surface area per gram."
+      },
+      {
+        "eyebrow": "Units and calculations",
+        "title": "Distinguish the units and calculations",
+        "text": "On page 2 of Ahlstrom’s Forticell AGM data sheet, BET is in m²/g, basis weight in g/m², air permeability in L/(m²·s), and acid wicking in mm/2 min. The denominator is mass for BET and flat sheet area for basis weight.\n\nNet flat area × basis weight estimates piece mass. A piece of 0.02 m² at 200 g/m² is about 4 g. Allow for cutting losses when issuing material. Representative BET × piece mass estimates total gas-accessible surface under the corresponding test conditions. Both areas use m², so give each field its full name.\n\nThe sheet lists 1.3 m²/g for SUP 13 0800 and SUP 13 1500, with basis weights of 130 and 255 g/m² respectively. Equal cut areas would yield different estimated masses. These published grades illustrate report reading. Grade selection depends on project requirements."
+      },
+      {
+        "eyebrow": "Specification review",
+        "title": "Match the record to the decision",
+        "text": "For assembly coverage check the drawing and tolerances. For material per piece use net cut area and basis weight. For comparison per gram use BET reports.\n\nA whole separator, a layer and an isolated raw material represent different sample bases. Align the test method and version, adsorbing gas, pretreatment and calculation basis. A supplier sheet helps with preliminary records. Use the underlying report for actual test conditions."
+      },
+      {
+        "eyebrow": "Traceability",
+        "title": "Keep drawing, lot and specimen identifiers",
+        "text": "Use a common material lot number and separate specimen identifiers for dimensions and BET. Link dimensions to the cut piece and drawing number. Link BET to sample form and sampling location. When only length or width changes, check the drawing and estimated piece mass. When source or composition changes, reassess whether the report is representative.\n\nLabel each value as a published grade value, a lot test result or an agreed acceptance requirement. During substitution, similar dimensions and estimated mass support assembly and material review. If BET is specified, require a comparable report and verify dimensions and basis weight separately. For older “surface area” entries with no unit, retrieve the original field name."
+      },
+      {
+        "eyebrow": "Application validation",
+        "title": "Validate wetting and battery performance separately",
+        "text": "Porosity is void volume divided by sample volume under the chosen definition. BET supplies no void-volume measurement, so equal BET values cannot establish equal porosity. Wetting concerns liquid contact, spreading and penetration. BET alone cannot determine wetting time, uniformity or battery performance. Assess wetting in the intended assembly and validate the battery using the intended electrolyte and project-specific tests."
+      },
+      {
+        "eyebrow": "FAQ 1",
+        "title": "Does a bigger cut piece increase BET per gram?",
+        "text": "A larger piece from a uniform roll covers more flat area. With representative samples and the same test conditions, larger cut dimensions alone do not increase the BET result per gram."
+      },
+      {
+        "eyebrow": "FAQ 2",
+        "title": "How do I estimate the mass of one separator piece?",
+        "text": "Multiply net flat cut area in m² by basis weight in g/m². For example, 0.02 m² × 200 g/m² = 4 g. Estimate nesting losses separately."
+      },
+      {
+        "eyebrow": "FAQ 3",
+        "title": "Can matching BET values establish equivalent wetting?",
+        "text": "No. Align the samples and test conditions to compare BET, then validate wetting in the intended assembly with the intended electrolyte."
+      }
+    ],
+    "parameters": [],
+    "formats": {
+      "eyebrow": "Roll vs Sheet",
+      "title": "Choose the supply format according to production workflow",
+      "items": [
+        [
+          "AGM separator rolls",
+          "Rolls are suitable for continuous production, further slitting and in-house cutting before assembly.",
+          "/images/viking-finished-separator-roll-900.webp",
+          "Finished AGM separator roll"
+        ],
+        [
+          "AGM separator sheets",
+          "Sheets are convenient for direct assembly, small batches, sample review and customized battery models.",
+          "/images/sheets1-900.webp",
+          "AGM separator sheets"
+        ]
+      ]
+    },
+    "checklist": {
+      "eyebrow": "Buyer Checklist",
+      "title": "Drawing and BET review checklist",
+      "text": "Bring the drawing and test basis together for the same material lot.",
+      "items": [
+        "Drawing revision and net cut area",
+        "Applicable basis weight",
+        "Sample form, lot and specimen identifiers",
+        "BET method version, gas, pretreatment and calculation basis"
+      ]
+    },
+    "related": {
+      "eyebrow": "Related Pages",
+      "title": "Continue with product and quality details",
+      "items": [
+        [
+          "Key AGM Separator Parameters",
+          "/blog/key-technical-parameters-of-agm-separator/"
+        ],
+        [
+          "AGM Separator Batch Consistency & Process Control",
+          "/blog/agm-separator-batch-consistency-and-process-control/"
+        ]
+      ]
+    },
+    "inquiry": {
+      "eyebrow": "Inquiry",
+      "title": "Send your BET test conditions",
+      "text": "Share your drawing, sample basis and BET conditions with Viking Technology to discuss your AGM separator specification.",
+      "checklist": [
+        "Drawing revision and net cut area",
+        "Applicable basis weight",
+        "Sample form, lot and specimen identifiers",
+        "BET method version, gas, pretreatment and calculation basis"
+      ],
+      "fields": {
+        "name": "Name",
+        "company": "Company",
+        "email": "Email",
+        "country": "Country",
+        "application": "Battery Application",
+        "message": "Message"
+      },
+      "placeholders": {
+        "message": "Drawing revision and net cut area / Applicable basis weight / Sample form, lot and specimen identifiers / BET method version, gas, pretreatment and calculation basis"
+      },
+      "submit": "Send Inquiry",
+      "submitting": "Sending...",
+      "required": "Please complete all required fields before submitting.",
+      "success": "Thank you. Your inquiry has been received. Our team will review it and respond soon.",
+      "failure": "Sorry, the inquiry could not be sent right now. Please try again later.",
+      "emailFallback": "Your email client has been opened with the inquiry details. Please send the email to complete your inquiry."
+    },
+    "footer": {
+      "description": "AGM glass fiber separator manufacturer serving lead-acid battery producers and trading partners worldwide.",
+      "wechat": "Official WeChat account",
+      "mobile": "Mobile website"
+    },
+    "references": {
+      "eyebrow": "Public source and scope",
+      "title": "Measurement standard and supplier data",
+      "text": "ISO 9277:2022 is the third edition, published November 8, 2022. Its public summary covers the principle and applicable solids. Ahlstrom’s sheet carries a 2025 copyright notice. The exact publication date is unconfirmed. Page 2 gives the units and published grade examples. Refer to the underlying report for the method version and test conditions.",
+      "items": [
+        [
+          "ISO 9277:2022",
+          "https://www.iso.org/standard/71014.html"
+        ],
+        [
+          "Ahlstrom Forticell AGM — page 2",
+          "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+        ]
+      ]
+    }
+  },
+  "zh": {
+    "nav": {
+      "company": "公司",
+      "products": "产品",
+      "applications": "应用",
+      "quality": "质量",
+      "resources": "资料",
+      "contact": "联系"
+    },
+    "language": "EN",
+    "homePath": "/zh/",
+    "languagePath": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
+    "brandName": "湖北维京科技有限公司",
+    "quote": "获取报价",
+    "hero": {
+      "eyebrow": "隔板检测与规格",
+      "title": "AGM 隔板的 BET 比表面积和裁片面积有什么区别？",
+      "subtitle": "用图纸确认裁片的平面面积，用 BET 报告比较单位质量的气体可达表面积。送样、采购和材料评审时应分别记录这两个量。",
+      "primary": "申请样品与规格匹配",
+      "secondary": "发送电池应用信息",
+      "image": {
+        "src": "/images/articles/agm-bet-surface-area-hero-1600.webp",
+        "alt": "AGM 隔板裁片与放大的玻璃纤维网络示意图",
+        "width": 1600,
+        "height": 1200,
+        "caption": "AI 示意图"
+      }
+    },
+    "intro": [
+      "AGM 隔板图纸上的裁片面积描述片材的平面覆盖范围。BET 报告中的比表面积描述在约定试验条件下，每克样品有多少表面可被吸附气体接触。两者分别服务于不同的判断。"
+    ],
+    "sections": [
+      {
+        "eyebrow": "裁片尺寸",
+        "title": "按图纸确认裁片面积",
+        "text": "矩形裁片面积为长乘宽。有缺口或不规则边缘时，按图计算净面积。估算单片用料时，平面面积只计一次。排版利用率另行核算，并计入卷材边料和裁切损耗。"
+      },
+      {
+        "eyebrow": "气体吸附",
+        "title": "结合测试条件解读 BET 结果",
+        "text": "ISO 9277:2022 的公开摘要介绍了利用物理气体吸附测定分散或多孔固体内外比表面积的方法。对于 AGM 隔板样品，结果表示单位质量中吸附气体可达的面积，包含气体能够到达的内部表面。吸附气体、制样和分析条件都会影响结果。同一均匀卷材上，较大的裁片覆盖范围更大。在试样有代表性、测试口径一致时，裁片变大本身不会提高每克的 BET 比表面积。"
+      },
+      {
+        "eyebrow": "单位与计算",
+        "title": "看清规格表的单位和计算口径",
+        "text": "Ahlstrom 的 Forticell AGM 数据表第 2 页中，BET 单位为 m²/g，定量为 g/m²，透气率为 L/(m²·s)，吸酸爬升为 mm/2 min。BET 的分母是样品质量，定量的分母是片材平面面积。\n\n用净裁片面积乘以适用定量可以估算单片质量。例如 0.02 m² × 200 g/m² = 4 g。领料还需计入裁切损耗。用有代表性的 BET 结果乘以单片质量，可估算对应试验条件下的总气体可达表面积。两种面积都用 m² 表示，应写全字段名。\n\n表中 SUP 13 0800 和 SUP 13 1500 的 BET 均为 1.3 m²/g，但定量分别为 130 和 255 g/m²，相同净裁片面积下估算质量不同。这两个供应商牌号用于说明读表方法，具体选型取决于项目要求。"
+      },
+      {
+        "eyebrow": "规格评审",
+        "title": "按判断目的选择记录",
+        "text": "判断装配覆盖范围时查图纸和公差，估算单片用料时用净裁片面积和定量，比较单位质量的气体可达表面时看 BET 报告。\n\n整张隔板、单独一层和分离的原材料是不同的试样对象。技术规格引用结果前，核对试验方法及版本、吸附气体、试样预处理和计算口径。供应商数据表可用于初步记录，具体条件以原始试验报告为准。"
+      },
+      {
+        "eyebrow": "批次追溯",
+        "title": "关联图纸、批号与试样编号",
+        "text": "尺寸检测和 BET 检测可共用材料批号，试样编号应分别记录。尺寸结果链接到裁片与图纸编号，BET 结果链接到送检试样形态与取样位置。仅调整长宽时，检查图纸和单片用料估算。材料来源或配方变化时，重新评估原报告是否仍有代表性。\n\n记录时区分公开牌号值、批次实测值和约定验收指标。评估替代材料时，相近的尺寸和估算质量有助于审查装配与用料。若设计规定了 BET，仍需对照可比报告，并单独核验尺寸和定量。旧记录仅写「表面积」而无单位时，应追查原始栏名。"
+      },
+      {
+        "eyebrow": "应用验证",
+        "title": "单独验证浸润与整电池表现",
+        "text": "孔隙率指按规定测量定义得到的孔隙体积占样品总体积的比例。BET 不提供孔隙体积，相同 BET 值不能证明孔隙率相同。浸润受液体与材料的接触、铺展和渗透影响。仅凭 BET 无法确定浸润时间、均匀性或电池表现。应在目标装配内评估浸润，并用指定电解液和项目试验验证整电池表现。"
+      },
+      {
+        "eyebrow": "常见问题 1",
+        "title": "裁片变大，BET 比表面积也会变大吗？",
+        "text": "均匀卷材的大裁片覆盖面积更大。试样有代表性且测试条件一致时，裁片尺寸变大本身不会提高单位质量的 BET 比表面积。"
+      },
+      {
+        "eyebrow": "常见问题 2",
+        "title": "怎么估算一片隔板的质量？",
+        "text": "用净裁片面积（m²）乘以定量（g/m²）。例如 0.02 m² × 200 g/m² = 4 g。排版和裁边损耗另行估算。"
+      },
+      {
+        "eyebrow": "常见问题 3",
+        "title": "BET 相同就能判断浸润表现一致吗？",
+        "text": "不能。先核对试样对象和测试口径以比较 BET，再在目标装配中用指定电解液验证浸润。"
+      }
+    ],
+    "parameters": [],
+    "formats": {
+      "eyebrow": "卷材与片材",
+      "title": "根据生产流程选择供应形式",
+      "items": [
+        [
+          "AGM 隔板卷材",
+          "卷材适合连续生产、进一步分切以及装配前的厂内裁切。",
+          "/images/viking-finished-separator-roll-900.webp",
+          "AGM 隔板成品卷"
+        ],
+        [
+          "AGM 隔板片材",
+          "片材适合直接装配、小批量需求、样品评估和定制电池型号。",
+          "/images/sheets1-900.webp",
+          "AGM 隔板片材"
+        ]
+      ]
+    },
+    "checklist": {
+      "eyebrow": "买家清单",
+      "title": "图纸与 BET 报告核对清单",
+      "text": "将同一材料批次的图纸与测试条件关联起来。",
+      "items": [
+        "图纸版本和净裁片面积",
+        "适用定量",
+        "试样形态、材料批号与试样编号",
+        "BET 方法版本、气体、预处理与计算口径"
+      ]
+    },
+    "related": {
+      "eyebrow": "相关页面",
+      "title": "继续查看产品和质量信息",
+      "items": [
+        [
+          "AGM 隔板关键技术参数",
+          "/zh/blog/key-technical-parameters-of-agm-separator/"
+        ],
+        [
+          "AGM 隔板批次一致性与过程控制",
+          "/zh/blog/agm-separator-batch-consistency-and-process-control/"
+        ]
+      ]
+    },
+    "inquiry": {
+      "eyebrow": "询盘",
+      "title": "提交 BET 试验条件",
+      "text": "请向维京科技提供图纸、试样形态及 BET 试验条件，以便讨论 AGM 隔板规格。",
+      "checklist": [
+        "图纸版本和净裁片面积",
+        "适用定量",
+        "试样形态、材料批号与试样编号",
+        "BET 方法版本、气体、预处理与计算口径"
+      ],
+      "fields": {
+        "name": "姓名",
+        "company": "公司",
+        "email": "邮箱",
+        "country": "国家/地区",
+        "application": "电池应用",
+        "message": "留言"
+      },
+      "placeholders": {
+        "message": "图纸版本和净裁片面积 / 适用定量 / 试样形态、材料批号与试样编号 / BET 方法版本、气体、预处理与计算口径"
+      },
+      "submit": "发送询盘",
+      "submitting": "发送中...",
+      "required": "请先填写所有必填字段。",
+      "success": "谢谢，您的询盘信息已收到，我们会尽快评估并回复。",
+      "failure": "抱歉，询盘暂时未能发送，请稍后再试。",
+      "emailFallback": "已为您打开邮件客户端并填入询盘内容，请发送邮件完成询盘。"
+    },
+    "footer": {
+      "description": "AGM 玻璃纤维隔板制造商，服务全球铅酸电池生产企业和贸易合作伙伴。",
+      "wechat": "官方微信公众号",
+      "mobile": "移动官网"
+    },
+    "references": {
+      "eyebrow": "公开来源与边界",
+      "title": "测量标准与供应商数据",
+      "text": "ISO 9277:2022 为第三版，于 2022 年 11 月 8 日发布。公开摘要说明了测量原理及适用材料。Ahlstrom 数据表标注 2025 年版权，具体发布日期尚未确认。第 2 页列出了单位和公开牌号示例。方法版本及试验条件请查原始报告。",
+      "items": [
+        [
+          "ISO 9277:2022",
+          "https://www.iso.org/standard/71014.html"
+        ],
+        [
+          "Ahlstrom Forticell AGM — 第 2 页",
+          "https://www.ahlstrom.com/globalassets/products/electrification/ahlstrom_forticell_agm_sell_sheet_2025.pdf#page=2"
+        ]
+      ]
+    }
+  }
+} as const;
+
 const automotiveBatteryAhCcaCopy = {
   "en": {
     "nav": {
@@ -11908,7 +12254,9 @@ export function BlogArticlePage({
       ? null
       : secondaryArticleCopy[lang][page];
   const defaultArticle: any = secondaryArticle ?? (
-    page === "agmVsGemGlassFiber"
+    page === "agmSeparatorBetSurfaceArea"
+      ? agmSeparatorBetSurfaceAreaCopy[primaryLang]
+      : page === "agmVsGemGlassFiber"
       ? agmVsGemGlassFiberCopy[primaryLang]
       : page === "upsOriginalManufacturerEvidence"
       ? upsOriginalManufacturerEvidenceCopy[primaryLang]
@@ -12028,7 +12376,12 @@ export function BlogArticlePage({
       : null;
   const t = articleContent(page, lang, defaultArticle) as ArticlePageData;
   const sectionIds =
-    page === "automotiveBatteryAhCca"
+    page === "agmSeparatorBetSurfaceArea"
+      ? [
+          "cut-piece-area", "bet-test-basis", "measurement-units", "record-selection",
+          "material-traceability", "wetting-validation", "faq-cut-size", "faq-piece-mass", "faq-wetting"
+        ]
+      : page === "automotiveBatteryAhCca"
       ? [
           "capacity-hour-rate",
           "cold-cranking-standard",
@@ -12164,7 +12517,11 @@ export function BlogArticlePage({
               <Factory className="mt-0.5 shrink-0" size={17} />
               <span className="min-w-0 flex-1 whitespace-normal break-words">{t.hero.eyebrow}</span>
             </div>
-            <h1 className="mt-8 break-words text-5xl font-black leading-[0.98] tracking-normal text-ink sm:text-6xl lg:text-7xl">
+            <h1 className={`mt-8 break-words font-black tracking-normal text-ink sm:text-6xl lg:text-7xl ${
+              page === "agmSeparatorBetSurfaceArea"
+                ? "text-4xl leading-[1.08] sm:leading-[0.98]"
+                : "text-5xl leading-[0.98]"
+            }`}>
               {t.hero.title}
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-graphite">
@@ -12353,7 +12710,7 @@ export function BlogArticlePage({
                   <h2 className="mt-3 text-3xl font-bold leading-tight text-ink">
                     {section.title}
                   </h2>
-                  <p className={`mt-4 text-base leading-8 text-steel${page === "leadAcidChargingDischarge" ? " whitespace-pre-line" : ""}`}>
+                  <p className={`mt-4 text-base leading-8 text-steel${(page === "leadAcidChargingDischarge" || page === "agmSeparatorBetSurfaceArea") ? " whitespace-pre-line" : ""}`}>
                     {section.text}
                   </p>
                   {section.image && (
