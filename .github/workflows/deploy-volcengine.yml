@@ -78,6 +78,7 @@ jobs:
             "set -e
             test -s '${REMOTE_RELEASES_PATH}/${GITHUB_SHA}/index.html'
             test -s '${REMOTE_RELEASES_PATH}/${GITHUB_SHA}/zh/index.html'
+            test -s '${REMOTE_RELEASES_PATH}/${GITHUB_SHA}/404.html'
             test -s '${REMOTE_RELEASES_PATH}/${GITHUB_SHA}/request-agm-separator-sample/index.html'
             test -s '${REMOTE_RELEASES_PATH}/${GITHUB_SHA}/zh/request-agm-separator-sample/index.html'
             test -s '${REMOTE_RELEASES_PATH}/${GITHUB_SHA}/downloads/viking-agm-technical-capability.pdf'
@@ -93,3 +94,12 @@ jobs:
             curl --fail --silent --show-error --resolve www.vikingagm.com:443:127.0.0.1 https://www.vikingagm.com/downloads/viking-agm-technical-capability.pdf >/dev/null
             curl --fail --silent --show-error --resolve www.vikingagm.com:443:127.0.0.1 https://www.vikingagm.com/sitemap.xml >/dev/null
             ls -1dt '${REMOTE_RELEASES_PATH}'/* | tail -n +6 | xargs -r rm -rf"
+
+      - name: Apply static-site 404 routing
+        run: |
+          ssh -i ~/.ssh/volcengine_ecs_key \
+            "${{ secrets.VOLCENGINE_USER }}@${{ secrets.VOLCENGINE_HOST }}" \
+            python3 - < scripts/deploy-nginx-static-404.py
+
+      - name: Verify public HTTP responses
+        run: npm run verify:prod

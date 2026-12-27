@@ -29,7 +29,19 @@ const checks = [
     path: "/robots.txt",
     expectTypes: ["text/plain"],
     expectText: "Sitemap: https://www.vikingagm.com/sitemap.xml"
-  }
+  },
+  ...[
+    "/__viking-missing-page-check__/",
+    "/_not-found",
+    "/_not-found/",
+    "/upload/4344102253.m3u8",
+    "/upload/4344102240.m3u8"
+  ].map((path) => ({
+    path,
+    expectStatus: 404,
+    expectTypes: ["text/html"],
+    expectText: 'content="noindex"'
+  }))
 ];
 
 function pass(message) {
@@ -45,18 +57,20 @@ function fail(message) {
   process.exitCode = 1;
 }
 
-async function checkUrl({ path, expectTypes, expectText }) {
+async function checkUrl({ path, expectTypes, expectText, expectStatus = 200 }) {
   const url = new URL(path, siteUrl);
   const response = await fetch(url, {
+    redirect: expectStatus === 404 ? "manual" : "follow",
     headers: {
       "User-Agent": "vikingagm-production-check/1.0"
     }
   });
 
-  if (!response.ok) {
-    fail(`${url.href} returned ${response.status}`);
+  if (response.status !== expectStatus) {
+    fail(`${url.href} returned ${response.status}, expected ${expectStatus}`);
     return;
   }
+  pass(`${url.href} returns HTTP ${expectStatus}`);
 
   const contentType = response.headers.get("content-type") || "";
   if (!expectTypes.some((type) => contentType.includes(type))) {

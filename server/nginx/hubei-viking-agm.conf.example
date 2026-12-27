@@ -36,7 +36,21 @@ server {
     include /etc/nginx/snippets/viking-agm-inquiry-locations.conf;
     include /etc/nginx/snippets/viking-agm-static-cache.conf;
 
+    error_page 404 /404.html;
+
+    location = /404.html {
+        internal;
+    }
+
+    location = /_not-found {
+        return 404;
+    }
+
+    location ^~ /_not-found/ {
+        return 404;
+    }
+
     location / {
-        try_files $uri $uri/ /404.html;
+        try_files $uri $uri/ =404;
     }
 }

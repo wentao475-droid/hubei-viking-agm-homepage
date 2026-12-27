@@ -5,6 +5,7 @@ on:
     branches: ["main"]
     paths:
       - "server/**"
+      - "!server/nginx/hubei-viking-agm.conf.example"
       - ".github/workflows/deploy-inquiry-api.yml"
   workflow_dispatch:
 
