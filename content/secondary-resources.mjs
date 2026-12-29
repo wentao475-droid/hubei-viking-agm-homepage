@@ -1,3 +1,4 @@
+import { rollsOrSheetsTopics } from "./agm-rolls-or-sheets-topics.mjs";
 import { agmBetSurfaceAreaTopics } from "./agm-bet-surface-area-topics.mjs";
 import { ahCcaRatingsTopics } from "./automotive-battery-ah-cca-topics.mjs";
 import { positiveActiveMaterialTopics } from "./positive-active-material-softening-topics.mjs";
@@ -33,6 +34,7 @@ import { sodiumIonColdStartTopics } from "./sodium-ion-cold-start-topics.mjs";
 import { batteryProjectComparisonTopics } from "./battery-project-comparison-topics.mjs";
 
 export const articleKinds = [
+  "agmRollsOrSheets",
   "agmSeparatorBetSurfaceArea",
   "automotiveBatteryAhCca",
   "positiveActiveMaterialSoftening",
@@ -125,12 +127,14 @@ export const articleDefinitions = {
   ,ebikeCccEvidenceScope: ["ebike-ccc-certification-battery-evidence-scope", "manufacturingQuality", "2026-11-17", "2026-11-17"]
   ,agmSeparatorIronPurity: ["agm-separator-iron-content-purity-self-discharge", "manufacturingQuality", "2026-11-23", "2026-11-23"]
   ,positiveActiveMaterialSoftening: ["positive-active-material-softening-shedding-lead-acid", "manufacturingQuality", "2026-11-23", "2026-11-23"]
+  ,agmRollsOrSheets: ["agm-separator-rolls-or-sheets-assembly-station", "buyerGuides", "2026-12-29", "2026-12-29"]
   ,agmSeparatorBetSurfaceArea: ["agm-separator-bet-specific-surface-area-cut-piece-area", "manufacturingQuality", "2026-12-18", "2026-12-18"]
   ,automotiveBatteryAhCca: ["car-battery-ah-cca-ratings-label-guide", "buyerGuides", "2026-11-24", "2026-11-24"]
   ,leadAcidChargingDischarge: ["lead-acid-battery-full-discharge-before-charging", "buyerGuides", "2026-11-17", "2026-11-17"]
 };
 
 const images = {
+  agmRollsOrSheets: ["/images/articles/agm-rolls-sheets-hero-1600.webp", 1600, 1200],
   agmSeparatorBetSurfaceArea: ["/images/articles/agm-bet-surface-area-hero-1600.webp", 1600, 1200],
   automotiveBatteryAhCca: ["/images/articles/automotive-battery-ah-cca-hero-1600.webp", 1600, 1200],
   positiveActiveMaterialSoftening: ["/images/articles/positive-active-material-softening-hero-1600.webp", 1600, 1200],
@@ -1311,6 +1315,7 @@ for (const locale of secondaryResourceLocales) {
 }
 
 for (const locale of secondaryResourceLocales) {
+  secondaryResourceData[locale].topics.agmRollsOrSheets = rollsOrSheetsTopics[locale];
   secondaryResourceData[locale].topics.agmSeparatorBetSurfaceArea = agmBetSurfaceAreaTopics[locale];
   secondaryResourceData[locale].topics.automotiveBatteryAhCca = ahCcaRatingsTopics[locale];
 }
@@ -1358,6 +1363,7 @@ const arabicReferences = {
 
 
 const generatedArticleVisuals = {
+  agmRollsOrSheets: "/images/articles/agm-rolls-sheets-hero-1600.webp",
   agmSeparatorBetSurfaceArea: "/images/articles/agm-bet-surface-area-hero-1600.webp",
   automotiveBatteryAhCca: "/images/articles/automotive-battery-ah-cca-hero-1600.webp",
   positiveActiveMaterialSoftening: "/images/articles/positive-active-material-softening-hero-1600.webp",
@@ -1414,7 +1420,7 @@ function buildArticle(locale, kind, localeData) {
   const topic = localeData.topics[kind];
   const common = localeData.common;
   const definitions = Object.entries(articleDefinitions);
-  const relatedKinds = kind === "agmSeparatorBetSurfaceArea"
+  const relatedKinds = kind === "agmRollsOrSheets" || kind === "agmSeparatorBetSurfaceArea"
     ? ["keyTechnicalParameters", "agmSeparatorBatchProcessControl"]
     : kind === "automotiveBatteryAhCca"
     ? ["batteryCapacityHourRates", "agmStartStopBatteryProcurement", "keyTechnicalParameters"]
@@ -1614,7 +1620,15 @@ function buildArticle(locale, kind, localeData) {
 ] };
   }
 
-  if (kind === "agmSeparatorBetSurfaceArea") {
+  if (kind === "agmRollsOrSheets") {
+    result.sections[1].image = topic.bodyImage;
+    result.related.items.unshift(
+      [common.roll[0], `/${locale}/products/agm-separator-rolls/`],
+      [common.sheet[0], `/${locale}/products/agm-separator-sheets/`]
+    );
+  }
+
+  if (kind === "agmRollsOrSheets" || kind === "agmSeparatorBetSurfaceArea") {
     result.references = {
       eyebrow: localeData.ui.reference,
       title: localeData.ui.source,

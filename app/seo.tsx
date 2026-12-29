@@ -2316,6 +2316,57 @@ const positiveActiveMaterialSofteningSeo = {
   }
 } as const;
 
+const agmRollsOrSheetsSeo = {
+  "en": {
+    "path": "/blog/agm-separator-rolls-or-sheets-assembly-station/",
+    "alternatePath": "/zh/blog/agm-separator-rolls-or-sheets-assembly-station/",
+    "locale": "en_US",
+    "language": "en",
+    "siteName": "Viking AGM",
+    "title": "AGM Separator Rolls or Sheets? A Sample Buying Guide | Viking AGM",
+    "description": "Before ordering samples, check the station’s feed format, who cuts the material and where finished sheets will be inspected.",
+    "keywords": [
+      "AGM Separator Rolls or Sheets? A Sample Buying Guide",
+      "AGM separator rolls",
+      "AGM separator sheets",
+      "Cutting responsibility and drawing revision"
+    ],
+    "pageName": "Choosing AGM Separator Rolls or Sheets Starts at the Assembly Station",
+    "articleDescription": "Before ordering samples, check the station’s feed format, who cuts the material and where finished sheets will be inspected.",
+    "breadcrumbs": [
+      "Home",
+      "Resources",
+      "Choosing AGM Separator Rolls or Sheets Starts at the Assembly Station"
+    ],
+    "datePublished": "2026-12-29",
+    "dateModified": "2026-12-29"
+  },
+  "zh": {
+    "path": "/zh/blog/agm-separator-rolls-or-sheets-assembly-station/",
+    "alternatePath": "/blog/agm-separator-rolls-or-sheets-assembly-station/",
+    "locale": "zh_CN",
+    "language": "zh-CN",
+    "siteName": "湖北维京AGM",
+    "title": "AGM 隔板卷材与片材选型及试样采购指南 | Viking AGM",
+    "description": "申请试样前，先确认工位能接收哪种来料、谁负责裁切，以及成品片在哪里验收。",
+    "keywords": [
+      "AGM 隔板卷材与片材选型及试样采购指南",
+      "AGM 隔板卷材",
+      "AGM 隔板片材",
+      "裁切责任方与图纸版本"
+    ],
+    "pageName": "AGM 隔板选卷材还是片材？先看装配工位怎么上料",
+    "articleDescription": "申请试样前，先确认工位能接收哪种来料、谁负责裁切，以及成品片在哪里验收。",
+    "breadcrumbs": [
+      "首页",
+      "资料",
+      "AGM 隔板选卷材还是片材？先看装配工位怎么上料"
+    ],
+    "datePublished": "2026-12-29",
+    "dateModified": "2026-12-29"
+  }
+} as const;
+
 const agmSeparatorBetSurfaceAreaSeo = {
   "en": {
     "path": "/blog/agm-separator-bet-specific-surface-area-cut-piece-area/",
@@ -3513,6 +3564,7 @@ function articleLocalePaths(kind: BlogArticleKind) {
 
 function localizedArticleSeo(lang: SiteLocale, kind: BlogArticleKind) {
   if (lang === "en" || lang === "zh") {
+    if (kind === "agmRollsOrSheets") return seoContent(kind, lang, agmRollsOrSheetsSeo[lang]);
     return seoContent("agmSeparatorBetSurfaceArea", lang, agmSeparatorBetSurfaceAreaSeo[lang]);
   }
   return buildSecondaryArticleSeo(lang, kind);
@@ -3523,6 +3575,10 @@ export function buildSecondaryArticleMetadata(
   kind: BlogArticleKind
 ): Metadata {
   return buildLocalizedArticleMetadata(lang, kind);
+}
+
+export function buildAgmRollsOrSheetsMetadata(lang: Lang): Metadata {
+  return buildLocalizedArticleMetadata(lang, "agmRollsOrSheets");
 }
 
 export function buildAgmSeparatorBetSurfaceAreaMetadata(lang: Lang): Metadata {
@@ -6753,6 +6809,10 @@ export function SecondaryArticleStructuredData({
   return <LocalizedArticleStructuredData lang={lang} kind={kind} />;
 }
 
+export function AgmRollsOrSheetsStructuredData({ lang }: { lang: Lang }) {
+  return <LocalizedArticleStructuredData lang={lang} kind="agmRollsOrSheets" />;
+}
+
 export function AgmSeparatorBetSurfaceAreaStructuredData({ lang }: { lang: Lang }) {
   return <LocalizedArticleStructuredData lang={lang} kind="agmSeparatorBetSurfaceArea" />;
 }
@@ -6761,7 +6821,7 @@ function LocalizedArticleStructuredData({ lang, kind }: { lang: SiteLocale; kind
   const current = localizedArticleSeo(lang, kind);
   const hero = generatedArticleImage(lang, kind, current.pageName);
   const url = `${SITE_URL}${current.path}`;
-  const betFaq = kind === "agmSeparatorBetSurfaceArea"
+  const articleFaq = kind === "agmRollsOrSheets" || kind === "agmSeparatorBetSurfaceArea"
     ? articleContent(kind, lang, {
         sections: lang === "en" || lang === "zh" ? [] : secondaryArticleCopy[lang][kind].sections
       }).sections.slice(6)
@@ -6795,11 +6855,11 @@ function LocalizedArticleStructuredData({ lang, kind }: { lang: SiteLocale; kind
         publisher: { "@id": `${SITE_URL}/#organization` },
         inLanguage: current.language
       },
-      ...(betFaq.length
+      ...(articleFaq.length
         ? [{
             "@type": "FAQPage",
             "@id": `${url}#faq`,
-            mainEntity: betFaq.map((section: { title: string; text: string }) => ({
+            mainEntity: articleFaq.map((section: { title: string; text: string }) => ({
               "@type": "Question",
               name: section.title,
               acceptedAnswer: { "@type": "Answer", text: section.text }

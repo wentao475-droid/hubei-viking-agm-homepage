@@ -16,6 +16,7 @@ export type BlogArticleKind =
   | "ebikeCccEvidenceScope"
   | "agmSeparatorIronPurity"
   | "positiveActiveMaterialSoftening"
+  | "agmRollsOrSheets"
   | "agmSeparatorBetSurfaceArea"
   | "automotiveBatteryAhCca"
   | "leadAcidChargingDischarge"
@@ -7286,6 +7287,373 @@ const positiveActiveMaterialSofteningCopy = {
   }
 } as const;
 
+const agmRollsOrSheetsCopy = {
+  "en": {
+    "nav": {
+      "company": "Company",
+      "products": "Products",
+      "applications": "Applications",
+      "quality": "Quality",
+      "resources": "Resources",
+      "contact": "Contact"
+    },
+    "language": "中文",
+    "homePath": "/",
+    "languagePath": "/zh/blog/agm-separator-rolls-or-sheets-assembly-station/",
+    "brandName": "Hubei Viking Technology Co., Ltd.",
+    "quote": "Request a Quote",
+    "hero": {
+      "eyebrow": "Buyer guide",
+      "title": "Choosing AGM Separator Rolls or Sheets Starts at the Assembly Station",
+      "subtitle": "Before ordering samples, check the station’s feed format, who cuts the material and where finished sheets will be inspected.",
+      "primary": "Request a Sample & Specification Match",
+      "secondary": "Review the buying checklist",
+      "image": {
+        "src": "/images/articles/agm-rolls-sheets-hero-1600.webp",
+        "alt": "AGM separator roll beside stacked precut sheets",
+        "width": 1600,
+        "height": 1200,
+        "caption": "AI-generated illustration"
+      }
+    },
+    "intro": [
+      "A trial bench accepts only precut sheets. Purchasing orders a roll that meets the material specification. The trial still needs an unwinder, a cutter and an operator to deliver acceptable pieces to the bench. Trace that path separately for the trial and the production line."
+    ],
+    "sections": [
+      {
+        "eyebrow": "Feed",
+        "title": "Start where the separator enters the equipment",
+        "text": "Does the station take a full roll, a narrower slit roll or a stack of individual sheets? Viking offers rolls for continuous feeding, in-house slitting or cutting to length, and precut sheets to agreed dimensions. Check the actual machine. One line may cut just before assembly, while another uses a separate cutting bench."
+      },
+      {
+        "eyebrow": "Cutting",
+        "title": "Specify the work left after delivery",
+        "text": "Slitting sets the width. Cutting to length makes individual pieces. A supplier can deliver a slit roll that still needs a crosscut. For supplier-cut sheets, agree on a drawing and test feeding on receipt. For in-house cutting, inspect both the incoming roll and the finished pieces. For outsourced cutting, record who accepts the roll and who retains the cut measurements.",
+        "image": {
+          "src": "/images/articles/agm-slitting-station-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "alt": "Roll and guide rollers at Viking’s slitting station.",
+          "caption": "Roll and guide rollers at Viking’s slitting station."
+        }
+      },
+      {
+        "eyebrow": "Drawing",
+        "title": "Use one approved drawing for cutting and acceptance",
+        "text": "Mark the measuring edges, notch or profile datums and the leading edge for feeding. H&V lists plate width and insertion clearance as inputs when customizing its all-glass AGM product. If only the plate drawing is available, have engineering confirm finished separator dimensions and locating datums. Trace any physical sample to its trial and flag hand trimming. Resolve conflicts between sample, drawing and machine setup before acceptance."
+      },
+      {
+        "eyebrow": "Inspection",
+        "title": "Agree how and where to measure",
+        "text": "Specify tolerances, features, measurement method, sampling and thickness test conditions. If results differ, compare methods before repeating tests. Check incoming width, core and outside diameter against the unwinder and record prior slitting. Put the supply format and drawing revision on the order. Link the incoming lot to first-piece and post-cut measurements so discrepancies can be traced to receiving, cutting or inspection."
+      },
+      {
+        "eyebrow": "Scale-up",
+        "title": "Moving from trial sheets to production rolls",
+        "text": "Hand placement can show how a sheet fits the plate group. To qualify production feeding, run the intended unwinder and cutter, measure the first pieces against the same drawing and check how they locate. Record which steps used production equipment and which an operator handled off-line."
+      },
+      {
+        "eyebrow": "Handover",
+        "title": "Switching to purchased sheets",
+        "text": "Replacing in-house cutting with delivered sheets adds unpacking, picking and positioning. Check incoming dimensions and observe the first feed cycle. Production tracks each handover, engineering checks alignment and quality records measurements. If the route is open, verify sheet position and actual cutting capability against the same criteria before specifying the production format."
+      },
+      {
+        "eyebrow": "FAQ 1",
+        "title": "Does a slit roll arrive ready for a sheet feeder?",
+        "text": "A slit roll has an agreed width. Confirm who cuts it to length and transfers the pieces to the feeder."
+      },
+      {
+        "eyebrow": "FAQ 2",
+        "title": "Can a plate drawing define the finished sheet?",
+        "text": "Engineering should confirm the sheet outline, tolerances, datums and feed direction before releasing the cutting drawing."
+      },
+      {
+        "eyebrow": "FAQ 3",
+        "title": "What needs retesting after a successful hand-fed trial?",
+        "text": "Run the planned feed process on production equipment and check first-piece dimensions and positioning."
+      }
+    ],
+    "parameters": [],
+    "formats": {
+      "eyebrow": "Roll vs Sheet",
+      "title": "Choose the supply format according to production workflow",
+      "items": [
+        [
+          "AGM separator rolls",
+          "Rolls are suitable for continuous production, further slitting and in-house cutting before assembly.",
+          "/images/viking-finished-separator-roll-900.webp",
+          "Finished AGM separator roll"
+        ],
+        [
+          "AGM separator sheets",
+          "Sheets are convenient for direct assembly, small batches, sample review and customized battery models.",
+          "/images/sheets1-900.webp",
+          "AGM separator sheets"
+        ]
+      ]
+    },
+    "checklist": {
+      "eyebrow": "Buyer Checklist",
+      "title": "Before placing a trial order",
+      "text": "Before ordering samples, check the station’s feed format, who cuts the material and where finished sheets will be inspected.",
+      "items": [
+        "Full roll, slit roll or precut sheets",
+        "Trial and production feed requirements",
+        "Cutting responsibility and drawing revision",
+        "Inspection point, method and sampling"
+      ]
+    },
+    "related": {
+      "eyebrow": "Related Pages",
+      "title": "Continue with product and quality details",
+      "items": [
+        [
+          "AGM separator rolls",
+          "/products/agm-separator-rolls/"
+        ],
+        [
+          "AGM separator sheets",
+          "/products/agm-separator-sheets/"
+        ],
+        [
+          "Key AGM Separator Parameters",
+          "/blog/key-technical-parameters-of-agm-separator/"
+        ],
+        [
+          "AGM Separator Batch Consistency & Process Control",
+          "/blog/agm-separator-batch-consistency-and-process-control/"
+        ]
+      ]
+    },
+    "inquiry": {
+      "eyebrow": "Inquiry",
+      "title": "Request AGM separator samples",
+      "text": "Send Viking Technology your dimensions, supply format and station requirements. Share the approved drawing with the team and identify the operation the trial should verify.",
+      "checklist": [
+        "Full roll, slit roll or precut sheets",
+        "Trial and production feed requirements",
+        "Cutting responsibility and drawing revision",
+        "Inspection point, method and sampling"
+      ],
+      "fields": {
+        "name": "Name",
+        "company": "Company",
+        "email": "Email",
+        "country": "Country",
+        "application": "Battery Application",
+        "message": "Message"
+      },
+      "placeholders": {
+        "message": "Full roll, slit roll or precut sheets / Trial and production feed requirements / Cutting responsibility and drawing revision / Inspection point, method and sampling"
+      },
+      "submit": "Send Inquiry",
+      "submitting": "Sending...",
+      "required": "Please complete all required fields before submitting.",
+      "success": "Thank you. Your inquiry has been received. Our team will review it and respond soon.",
+      "failure": "Sorry, the inquiry could not be sent right now. Please try again later.",
+      "emailFallback": "Your email client has been opened with the inquiry details. Please send the email to complete your inquiry."
+    },
+    "footer": {
+      "description": "AGM glass fiber separator manufacturer serving lead-acid battery producers and trading partners worldwide.",
+      "wechat": "Official WeChat account",
+      "mobile": "Mobile website"
+    },
+    "references": {
+      "eyebrow": "Public source and scope",
+      "title": "Supply formats and design inputs",
+      "text": "Viking describes the available supply formats. H&V’s design factors apply to its own product. Confirm machine compatibility and acceptance criteria for your line.",
+      "items": [
+        [
+          "Hollingsworth & Vose — AGM EnergyGlass™",
+          "https://www.hollingsworth-vose.com/products/energy/agm-all-glass/"
+        ]
+      ]
+    }
+  },
+  "zh": {
+    "nav": {
+      "company": "公司",
+      "products": "产品",
+      "applications": "应用",
+      "quality": "质量",
+      "resources": "资料",
+      "contact": "联系"
+    },
+    "language": "EN",
+    "homePath": "/zh/",
+    "languagePath": "/blog/agm-separator-rolls-or-sheets-assembly-station/",
+    "brandName": "湖北维京科技有限公司",
+    "quote": "获取报价",
+    "hero": {
+      "eyebrow": "采购指南",
+      "title": "AGM 隔板选卷材还是片材？先看装配工位怎么上料",
+      "subtitle": "申请试样前，先确认工位能接收哪种来料、谁负责裁切，以及成品片在哪里验收。",
+      "primary": "申请样品与规格匹配",
+      "secondary": "查看采购清单",
+      "image": {
+        "src": "/images/articles/agm-rolls-sheets-hero-1600.webp",
+        "alt": "AGM 隔板卷材和预裁片示意图",
+        "width": 1600,
+        "height": 1200,
+        "caption": "AI 示意图"
+      }
+    },
+    "intro": [
+      "试装台只能接收裁好的隔板，采购却订了一卷符合材料要求的卷材。试装前仍然需要有人安排放卷、裁切，再把合格片送到工位。试样设备与量产线应分别梳理这条路径。"
+    ],
+    "sections": [
+      {
+        "eyebrow": "上料方式",
+        "title": "从设备接收隔板的位置查起",
+        "text": "工位接收整卷、分切窄卷，还是逐片取料？维京提供适合连续供料、厂内分切或定长裁切的卷材，也可按约定尺寸供应预裁片。有的产线在装配前在线裁切，有的试装台由独立裁切工位供片。先确认哪台设备接卷。"
+      },
+      {
+        "eyebrow": "裁切分工",
+        "title": "把到货后还要做的工序写清楚",
+        "text": "纵向分切确定卷宽，横向定长裁切才得到单片。供应商交付窄卷后，电池厂可能仍需切长。由供应商裁片时，双方确认图纸，到货后验证上料。厂内自裁时，来卷和成品片分开检查。委外裁切时，在交接单写明谁验卷、谁保管裁后尺寸记录。",
+        "image": {
+          "src": "/images/articles/agm-slitting-station-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "alt": "维京分切工位的卷材和导辊。",
+          "caption": "维京分切工位的卷材和导辊。"
+        }
+      },
+      {
+        "eyebrow": "图纸基准",
+        "title": "裁切和验收共用同一版图纸",
+        "text": "标明长宽测量边、缺口或异形轮廓的基准，以及进料前缘。H&V 在全玻纤 AGM 产品定制说明中提到极板宽度和插入间隙。手头只有极板图时，请工程人员确认隔板成品尺寸和装配定位基准。实物样要注明试样批次和手工修边情况。图纸、样件与工位设置有差异时，先约定本次验收依据。"
+      },
+      {
+        "eyebrow": "质量验收",
+        "title": "约定量在哪里、怎么量",
+        "text": "双方确定公差、检查部位、量测方式、抽样方案和测厚条件。结果有差异时先比对方法，再决定是否复测。卷材还要核对来料宽度、卷芯、外径与放卷机的适配性，注明已完成的分切。采购单写明供货形态和图纸版本，将来料批号关联首件与裁后记录，便于定位收料、裁切或测量环节的偏差。"
+      },
+      {
+        "eyebrow": "片材转卷材",
+        "title": "在量产设备上验证放卷与裁切",
+        "text": "手工放片可以检查隔板在极群中的位置。量产改用卷材后，要在计划使用的放卷机和裁切设备上试跑，按同一图纸检查首件尺寸和上料定位。记录哪些步骤用量产设备完成，哪些由操作人员在线外临时处理。"
+      },
+      {
+        "eyebrow": "卷材转片材",
+        "title": "外购预裁片后重新检查交接",
+        "text": "厂内裁完直接送入设备的工序，改为外购片后可能增加拆包、取片和定位。首次上机要检查来片尺寸，观察取片和定位。生产记录各交接点，工程核对定位，质量留存实测值。路线待定时，分别验证装配位置和实际裁切能力，再由采购确定量产订单的供货形态。"
+      },
+      {
+        "eyebrow": "常见问题 1",
+        "title": "分切窄卷能直接给片材工位上料吗？",
+        "text": "窄卷已按约定宽度分切，还要确认由谁定长裁成单片、怎样送到上料工位。"
+      },
+      {
+        "eyebrow": "常见问题 2",
+        "title": "可以直接按极板图裁隔板吗？",
+        "text": "发出裁切图前，应由工程人员确认隔板成品轮廓、公差、定位基准和进料方向。"
+      },
+      {
+        "eyebrow": "常见问题 3",
+        "title": "手工试装通过后还要验证什么？",
+        "text": "在量产设备上运行计划采用的供料工序，核验首件尺寸和实际定位。"
+      }
+    ],
+    "parameters": [],
+    "formats": {
+      "eyebrow": "卷材与片材",
+      "title": "根据生产流程选择供应形式",
+      "items": [
+        [
+          "AGM 隔板卷材",
+          "卷材适合连续生产、进一步分切以及装配前的厂内裁切。",
+          "/images/viking-finished-separator-roll-900.webp",
+          "AGM 隔板成品卷"
+        ],
+        [
+          "AGM 隔板片材",
+          "片材适合直接装配、小批量需求、样品评估和定制电池型号。",
+          "/images/sheets1-900.webp",
+          "AGM 隔板片材"
+        ]
+      ]
+    },
+    "checklist": {
+      "eyebrow": "买家清单",
+      "title": "试样订单核对清单",
+      "text": "申请试样前，先确认工位能接收哪种来料、谁负责裁切，以及成品片在哪里验收。",
+      "items": [
+        "整卷、分切窄卷或预裁片",
+        "试装与量产工位的进料要求",
+        "裁切责任方与图纸版本",
+        "验收位置、测量方法和抽样方案"
+      ]
+    },
+    "related": {
+      "eyebrow": "相关页面",
+      "title": "继续查看产品和质量信息",
+      "items": [
+        [
+          "AGM 隔板卷材",
+          "/zh/products/agm-separator-rolls/"
+        ],
+        [
+          "AGM 隔板片材",
+          "/zh/products/agm-separator-sheets/"
+        ],
+        [
+          "AGM 隔板关键技术参数",
+          "/zh/blog/key-technical-parameters-of-agm-separator/"
+        ],
+        [
+          "AGM 隔板批次一致性与过程控制",
+          "/zh/blog/agm-separator-batch-consistency-and-process-control/"
+        ]
+      ]
+    },
+    "inquiry": {
+      "eyebrow": "询盘",
+      "title": "申请 AGM 隔板试样",
+      "text": "请向维京科技提供尺寸、供货形态和设备进料要求。沟通时请提供适用图纸，说明本次试样要验证的工序。",
+      "checklist": [
+        "整卷、分切窄卷或预裁片",
+        "试装与量产工位的进料要求",
+        "裁切责任方与图纸版本",
+        "验收位置、测量方法和抽样方案"
+      ],
+      "fields": {
+        "name": "姓名",
+        "company": "公司",
+        "email": "邮箱",
+        "country": "国家/地区",
+        "application": "电池应用",
+        "message": "留言"
+      },
+      "placeholders": {
+        "message": "整卷、分切窄卷或预裁片 / 试装与量产工位的进料要求 / 裁切责任方与图纸版本 / 验收位置、测量方法和抽样方案"
+      },
+      "submit": "发送询盘",
+      "submitting": "发送中...",
+      "required": "请先填写所有必填字段。",
+      "success": "谢谢，您的询盘信息已收到，我们会尽快评估并回复。",
+      "failure": "抱歉，询盘暂时未能发送，请稍后再试。",
+      "emailFallback": "已为您打开邮件客户端并填入询盘内容，请发送邮件完成询盘。"
+    },
+    "footer": {
+      "description": "AGM 玻璃纤维隔板制造商，服务全球铅酸电池生产企业和贸易合作伙伴。",
+      "wechat": "官方微信公众号",
+      "mobile": "移动官网"
+    },
+    "references": {
+      "eyebrow": "公开来源与边界",
+      "title": "供货形态与设计依据",
+      "text": "维京产品页说明可供形态。H&V 的定制条件针对其自身产品。设备适配性和验收要求需结合实际产线确认。",
+      "items": [
+        [
+          "Hollingsworth & Vose — AGM EnergyGlass™",
+          "https://www.hollingsworth-vose.com/products/energy/agm-all-glass/"
+        ]
+      ]
+    }
+  }
+} as const;
+
 const agmSeparatorBetSurfaceAreaCopy = {
   "en": {
     "nav": {
@@ -12254,7 +12622,9 @@ export function BlogArticlePage({
       ? null
       : secondaryArticleCopy[lang][page];
   const defaultArticle: any = secondaryArticle ?? (
-    page === "agmSeparatorBetSurfaceArea"
+    page === "agmRollsOrSheets"
+      ? agmRollsOrSheetsCopy[primaryLang]
+      : page === "agmSeparatorBetSurfaceArea"
       ? agmSeparatorBetSurfaceAreaCopy[primaryLang]
       : page === "agmVsGemGlassFiber"
       ? agmVsGemGlassFiberCopy[primaryLang]
@@ -12376,7 +12746,12 @@ export function BlogArticlePage({
       : null;
   const t = articleContent(page, lang, defaultArticle) as ArticlePageData;
   const sectionIds =
-    page === "agmSeparatorBetSurfaceArea"
+    page === "agmRollsOrSheets"
+      ? [
+          "station-feed", "cutting", "drawing", "inspection", "switch-to-rolls",
+          "switch-to-sheets", "faq-slit-roll", "faq-plate", "faq-feed"
+        ]
+      : page === "agmSeparatorBetSurfaceArea"
       ? [
           "cut-piece-area", "bet-test-basis", "measurement-units", "record-selection",
           "material-traceability", "wetting-validation", "faq-cut-size", "faq-piece-mass", "faq-wetting"
@@ -12518,7 +12893,7 @@ export function BlogArticlePage({
               <span className="min-w-0 flex-1 whitespace-normal break-words">{t.hero.eyebrow}</span>
             </div>
             <h1 className={`mt-8 break-words font-black tracking-normal text-ink sm:text-6xl lg:text-7xl ${
-              page === "agmSeparatorBetSurfaceArea"
+              page === "agmSeparatorBetSurfaceArea" || page === "agmRollsOrSheets"
                 ? "text-4xl leading-[1.08] sm:leading-[0.98]"
                 : "text-5xl leading-[0.98]"
             }`}>

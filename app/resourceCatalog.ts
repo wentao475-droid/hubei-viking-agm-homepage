@@ -114,6 +114,23 @@ export const resourceActions: ResourceAction[] = [
 
 export const resourceArticles: ResourceArticle[] = [
   {
+    "id": "agm-separator-rolls-or-sheets-assembly-station",
+    "category": "buyerGuides",
+    "publishedAt": "2026-12-29",
+    "title": {
+      "en": "Choosing AGM Separator Rolls or Sheets Starts at the Assembly Station",
+      "zh": "AGM 隔板选卷材还是片材？先看装配工位怎么上料"
+    },
+    "description": {
+      "en": "Before ordering samples, check the station’s feed format, who cuts the material and where finished sheets will be inspected.",
+      "zh": "申请试样前，先确认工位能接收哪种来料、谁负责裁切，以及成品片在哪里验收。"
+    },
+    "href": {
+      "en": "/blog/agm-separator-rolls-or-sheets-assembly-station/",
+      "zh": "/zh/blog/agm-separator-rolls-or-sheets-assembly-station/"
+    }
+  },
+  {
     "id": "agm-separator-bet-specific-surface-area-cut-piece-area",
     "category": "manufacturingQuality",
     "publishedAt": "2026-12-18",
@@ -898,6 +915,7 @@ export const resourceArticles: ResourceArticle[] = [
 ];
 
 const articleKindById: Record<string, string> = {
+  "agm-separator-rolls-or-sheets-assembly-station": "agmRollsOrSheets",
   "agm-separator-bet-specific-surface-area-cut-piece-area": "agmSeparatorBetSurfaceArea",
   "car-battery-ah-cca-ratings-label-guide": "automotiveBatteryAhCca",
   "positive-active-material-softening-shedding-lead-acid": "positiveActiveMaterialSoftening",
